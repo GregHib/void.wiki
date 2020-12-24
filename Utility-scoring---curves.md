@@ -1,41 +1,25 @@
-# Linear/Constant
+# [Linear/Constant](https://www.desmos.com/calculator/ucwghwlawq)
 ![](https://mcguirev10.com/assets/2019/01-03/linear.png)
 
-[Interactive Graph](https://www.desmos.com/calculator/ucwghwlawq)
-
-# Exponential
+# [Exponential](https://www.desmos.com/calculator/dvsqwyfjd4)
 ![](https://mcguirev10.com/assets/2019/01-03/exponential.png)
 
-[Interactive Graph](https://www.desmos.com/calculator/dvsqwyfjd4)
-
-# Sine
+# [Sine](https://www.desmos.com/calculator/iywenft729)
 ![](https://mcguirev10.com/assets/2019/01-03/sine.png)
 
-[Interactive Graph](https://www.desmos.com/calculator/iywenft729)
-
-# Cosine
+# [Cosine](https://www.desmos.com/calculator/p9kanbukwd)
 ![](https://mcguirev10.com/assets/2019/01-03/cosine.png)
 
-[Interactive Graph](https://www.desmos.com/calculator/p9kanbukwd)
-
-# Logistic
+# [Logistic](https://www.desmos.com/calculator/bspslggkhv)
 ![](https://mcguirev10.com/assets/2019/01-03/logistic.png)
 
-[Interactive Graph](https://www.desmos.com/calculator/bspslggkhv)
-
-# Logit
+# [Logit](https://www.desmos.com/calculator/fmz1hgplok)
 ![](https://mcguirev10.com/assets/2019/01-03/logit.png)
 
-[Interactive Graph](https://www.desmos.com/calculator/fmz1hgplok)
-
-# Smooth step
+# [Smooth step](https://www.desmos.com/calculator/fmvfxndlff)
 ![](https://mcguirev10.com/assets/2019/01-03/smoothstep.png)
 
-[Interactive Graph](https://www.desmos.com/calculator/fmvfxndlff)
-
-# Smoother step
+# [Smoother step](https://www.desmos.com/calculator/wanqbm1ygl)
 ![](https://mcguirev10.com/assets/2019/01-03/smootherstep.png)
-
-[Interactive Graph](https://www.desmos.com/calculator/wanqbm1ygl)
 
 [Credits Jon McGuire](https://mcguirev10.com/2019/01/03/ai-decision-making-with-utility-scores-part-1.html)
