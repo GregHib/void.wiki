@@ -1,1 +1,1 @@
-Welcome to the dusk wiki!
+Welcome to the void wiki!
