@@ -33,6 +33,8 @@ A string id should follow the following formatting rules to keep them standardis
 
 > `Magic potion (3)` -> `magic_potion_3`
 
+In cases where there is no string id the integer id can be used as a string.
+
 # Generating ids
 
 The majority of ids are generated from formatting their cache names.
