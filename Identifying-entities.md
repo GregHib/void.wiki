@@ -1,6 +1,6 @@
 In-game and during client-server communications most entity types are represented as an integer identifier e.g [17937 - Naïve bloodrager pouch](https://runescape.wiki/w/Na%C3%AFve_bloodrager_pouch)
 
-At the borders between these boundaries the integer is converted to a human-readable string equivalent.
+At the borders between these boundaries the integer is replaced by a human-readable string equivalent.
 
 Removing [magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming)) makes code immediately more readable and avoids the indexing overhead of having them stored as constants.
 
@@ -16,6 +16,8 @@ if (npc.id == 519 && option == 2) {
     player.openShop(1)
 }
 ```
+
+> Integer ids can still be obtained from the relevant definition class. `npc.def.id`
 
 # Formatting rules
 
