@@ -69,7 +69,7 @@ Reference links to evidence of exact wording.
 `You mix the water and flour to make some bread dough.`,
 `You mix the water and flour to make some pastry dough.`,
 `You put the pastry dough into the pie dish to make a pie shell.`,
-`You need to precook the meat` - use raw_beef on pie,
+`You need to precook the meat`,
 `You fill the pie with redberries.`,
 `Choose how many you wish to cook,<br>then click on the item to begin.`,
 `You accidentally burn the pie.`,
