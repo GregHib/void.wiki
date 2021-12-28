@@ -79,3 +79,4 @@ Reference links to evidence of exact wording.
 `You cook a piece of beef.`,
 `You accidentally burn the meat.` | [youtube](https://www.youtube.com/watch?v=jHE4srX51E8) |
 | `You dry a piece of beef and extract the sinew.` | [youtube](https://www.youtube.com/watch?v=5td2no57VPg&t=154s) |
+| `You fill the jug from the fountain`, `You squeeze the grapes into the jug. The wine begins to ferment.` | [youtube](https://youtu.be/FJOiEFGI6KA?t=27) |
