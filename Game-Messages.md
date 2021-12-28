@@ -1,0 +1,54 @@
+Reference links to evidence of exact wording.
+## Useful links
+* http://web.archive.org/web/20111005152247/https://www.runehq.com/
+* http://web.archive.org/web/20111105021117/https://www.tip.it/runescape
+* http://web.archive.org/web/20111104070233/http://www.zybez.net/
+* http://tipsforrs.blogspot.com/2011/11/introduction-welcome-to-runescape.html
+* https://twitter.com/TheCrazy0neTv/with_replies
+* Google - before:2011-10-10
+* Combat - [PurpleGod](https://www.youtube.com/channel/UCb2u2gwziN6I3gf7ejHUgKg/videos) https://www.youtube.com/watch?v=DX8lN3r3ALw [LOS](https://www.youtube.com/watch?v=vnyNLXTwjCE&t=1s)
+
+# Game message
+| Message | Link |
+|---|---|
+| `You get some willow logs.`, `You swing your hatchet at the tree`, `Logs cut from a willow tree.`, `You are not a high enough level to use this item.`, `You need to have an attack level of 40.`, `Nothing interesting happens.`, `You have correctly entered your PIN.` | [image](http://i1012.photobucket.com/albums/af249/Leobrocato/IEatsublevels.png) |
+| `Sending trade offer...` `X wishes to trade with you.` | [youtube](https://youtu.be/Z7ifeaiB8s4?t=53) |
+| `You eat the salmon.`, `It heals some health.`, `You don't have enough inventory space to hold that item.` | [image](http://i2.wp.com/dicerz.co.uk/wp-content/uploads/2015/02/hill-giant-bones.png) |
+| `X has joined the party.`, `X has left the party.`, `You leave the party.` | [image](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2086ea76-f680-4f83-bde9-8049a58656c3/d2njsc3-c8b0a0a8-a839-4b8d-af68-5258848b4484.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzIwODZlYTc2LWY2ODAtNGY4My1iZGU5LTgwNDlhNTg2NTZjM1wvZDJuanNjMy1jOGIwYTBhOC1hODM5LTRiOGQtYWY2OC01MjU4ODQ4YjQ0ODQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.hsO1Yg1jdw1D7Kr1MARV4WOegPuDRiCYsOAsXhFQS70) |
+| `You don't have enough inventory space.` | [image](http://junglebiscuit.com/images/runescapekqguide1.png) |
+| `Nothing interesting happens.`, `You can't reach that.` `<col=ff0000>You have unlocked a new music track: <name>` | [image](https://i.vimeocdn.com/video/277292676_1280x880.jpg) |
+| `Please close the interface you have open before setting your audio options.` | [image](https://lh3.googleusercontent.com/proxy/vjGlzD-QyTiPwC9L-v_qK_mmy5hbe0UIpYimCopESuaMZToITioyXuWPUnvddSlCBf-Z7GwngJp1xKvHshASQiRft7yUqvcbKhQz6WZHZ5wLUuxFQYE--aPBPlimDLq-Ntna) |
+| `On this particular world you can only chat using quickchat. If you want to chat freely then please change to a different world.` | [image](https://salsrealm-assets.salmoneus.net/images/tips/quick-chat/qchatreply.png) |
+|`You need a fire talisman to be able to access the Fire Altar.`|[image](https://external-preview.redd.it/sEMvbn-HECzRMQnG3TeUMK-P6frvseujSIya23fnEso.png?auto=webp&s=f0ff203050789245d03eb865759db07a4db55b36)|
+|`You don't have sufficient room in your inventory to take this item.` | [image](https://s1.dmcdn.net/v/4am3g1KDuqn2fJAwo/x1080) |
+
+## Assisting
+| Message| Link |
+|---|---|
+| `X is requesting your assistance.`, `Sending assistance response.`, `You are assisting X.`, `It has been 24 hours since you first helped someone using the Assist System.`, `You can now use it to gain the full amount of XP.`, `You have stopped assisting X.` | [youtube](https://www.youtube.com/watch?v=xKWxeZrPf_0) |
+| `You have earned 0Xp. The assist system is available to you.` | [youtube](https://www.youtube.com/watch?v=ypoa2_CPzfEP) |
+| `That assistance request has timed out.`, `The Assist System is available for you to use.`, `You've earned the maximum XP from the Assist System within a 24-hour period.\nYou can assist again in 24 hours.`, `An assist request has been refused. You can assist again in 24 hours.`, `You've earned the maximum XP (30,000 Xp) from the Assist System within a 24-hour\nperiod.\n You can assist again in 24 hours.` | [youtube](https://www.youtube.com/watch?v=NL8lGndvKOM) |
+| `You have only just made an assistance request` & `You have to wait X seconds before making a new request.` | [youtube](https://www.youtube.com/watch?v=OHU319BcjGw) |
+
+# Dialogue
+| Dialogue | Link |
+|---|---|
+| Hans | [youtube](https://www.youtube.com/watch?v=1VdE7naw0Ek) |
+
+# Grand exchange
+| Message | Link |
+|---|---|
+| | [image](https://i.ytimg.com/vi/RRYPXYi2j_A/maxresdefault.jpg) |
+
+# Soul wars
+| Message | Link |
+|---|---|
+| `The <col=ff0000>red<col=000000> team was victorious! You receive 1 Zeal for your participation in this game.`, `You spend 1 Zeal and receive 4200 Defence experience in return.` | [youtube](https://youtu.be/Us9E_DZT4xw?t=5) |
+| `The blue team has lost control of the soul obelisk.`, `The battle was drawn! You receive 2 Zeal for your participation in this game!`, `<col=ff0000>Warning:<col=000000> a game is currently in progress. If you enter to portal,<br> you will be added to the game as soon as possible.`, `Enter portal.<br>Stay outside.`, `Enter waiting area.<br>Stay outside.`, `The red team has taken control of the eastern graveyard.`, `The blue team has taken control of the soul obelisk.`, `The blue team has lost control of the western graveyard.`, `You can't attack players on your own team.`, `Oh dear, you are dead!` | [youtube](https://www.youtube.com/watch?v=Qbp2sNpmcGI) |
+| `You now have a higher priority to enter a game of Soul Wars.`, `That familiar's owner is on your side.`, `You have run out of Prayer points; you can recharge at an altar.`, `This is not your familiar.`, `If you die, you must wait 15 seconds before you can rejoin the battle.`, `You can only exit this sanctuary, not enter it.`, `A magical force stops you from moving.` | [youtube](https://youtu.be/JkBglTUArwI?t=28) |
+| `Thank you, your abuse report has been received.`, `Your familiar is too far away to use that scroll, or it cannot see you.`, `You have been poisoned!`, `The power of the light fades. Your resistance to melee attacks returns to normal.`, `That's all well and good, but what do I get out of all of<br> this?` | [youtube](https://youtu.be/zTWzmM-eKR4?t=1) |
+| `You left a game of Soul Wars early, and must wait 2 minutes<br> before you can join another.`, `The time is now! Crush their souls!` | [youtube](https://youtu.be/-uKPAUvkr7s?t=28) |
+| `This is a battleground, not a circus.`, `That player does not currently need bandaging.` | [youtube](https://youtu.be/GvchY9sCiRE?t=47) |
+| `Warning: Your activity bar is getting low! Help out in the battle to refill it!`, `You bury the bones and slightly restore your avatar's Slayer level.`, `You bury the bones, but they fail to restore your avatar's Slayer level.` | [youtube](https://youtu.be/orB2hiynjN0?t=41) |
+| `Your Slayer level is not high enough to attack this avatar.` | [youtube](https://youtu.be/F9-63V-ltpk?t=142) |
+| `You can get 5250 Strength experience for every Zeal you spend.`, `You spend 100 Zeal and receive 577500 Strength experience in return.`, `You've just advanced a Strength level! You have reached level 82.`, `Congratulations! You've just reached Combat level 98!` | [youtube](https://youtu.be/RZ_myxfDmAE?t=26) |
