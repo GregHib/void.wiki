@@ -52,3 +52,29 @@ Reference links to evidence of exact wording.
 | `Warning: Your activity bar is getting low! Help out in the battle to refill it!`, `You bury the bones and slightly restore your avatar's Slayer level.`, `You bury the bones, but they fail to restore your avatar's Slayer level.` | [youtube](https://youtu.be/orB2hiynjN0?t=41) |
 | `Your Slayer level is not high enough to attack this avatar.` | [youtube](https://youtu.be/F9-63V-ltpk?t=142) |
 | `You can get 5250 Strength experience for every Zeal you spend.`, `You spend 100 Zeal and receive 577500 Strength experience in return.`, `You've just advanced a Strength level! You have reached level 82.`, `Congratulations! You've just reached Combat level 98!` | [youtube](https://youtu.be/RZ_myxfDmAE?t=26) |
+
+# Cooking
+
+| Message | Link |
+|---|---|
+| `You fill the pie with meat.`, `You successfully bake a tasty meat pie.` | [youtube](https://youtu.be/BYVh29pUVGw?t=351) |
+| `You add the anchovies to the pizza.` | [youtube](https://youtu.be/8VNpKEoWWmg?t=30) |
+| `You add the tomato to the pizza.`,
+`You add the cheese to the pizza.`,
+`I need to cook this pizza before I can add meat to it.`,
+`You successfully bake a pizza.`,
+`You add the meat to the pizza.`,
+`You eat half of the meat pizza.` | [youtube](https://www.youtube.com/watch?v=q0-4XquOpio) |
+| `What type of dough would you like to make?<br>Choose a number, then click the dough to begin.`,
+`You mix the water and flour to make some bread dough.`,
+`You mix the water and flour to make some pastry dough.`,
+`You put the pastry dough into the pie dish to make a pie shell.`,
+`You need to precook the meat` - use raw_beef on pie,
+`You fill the pie with redberries.`,
+`Choose how many you wish to cook,<br>then click on the item to begin.`,
+`You accidentally burn the pie.`,
+`You successfully bake a delicious redberry pie.`,
+`You remove the burnt pie from the pie dish.`,
+`You fill the jug from the fountain.`,
+`You cook a piece of beef.`,
+`You accidentally burn the meat.` | [youtube](https://www.youtube.com/watch?v=jHE4srX51E8) |
