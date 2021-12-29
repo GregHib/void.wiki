@@ -82,6 +82,8 @@ Reference links to evidence of exact wording.
 | `You fill the jug from the fountain`, `You squeeze the grapes into the jug. The wine begins to ferment.` | [youtube](https://youtu.be/FJOiEFGI6KA?t=27) |
 
 # Castle wars
+| Message | Link |
+|---|---|
 |`You can't wear hats, capes or helms in the arena.`,
 `There isn't enough space on this team!`
 `You're wearing objects of my ignorant brothers and you come to<br>me? Such treachery must be rewarded! Enjoy some time in the most<br> mischievous of forms.`
