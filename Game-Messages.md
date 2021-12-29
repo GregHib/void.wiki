@@ -90,3 +90,14 @@ Reference links to evidence of exact wording.
 `It's shut, you'll have to break it down.`
 `You must spend at least 15 minutes in a game to earn tickets.` | [youtube](https://www.youtube.com/watch?v=zEIcPSe7WN0) |
 | `You put out the fire!` | [youtube](https://youtu.be/3EEZ49NasVw?t=98) |
+
+
+# Fist of guthix
+| Message | Link |
+|---|---|
+|`The first round of the game is about to begin.`
+`The effectiveness of your stats has been reduced.`
+`You take a magical stone from the dispenser.`
+`You cannot attack with the stone!`
+`You forfeit and lose the game.`
+`You can only attack your opponent!` |[youtube](https://www.youtube.com/watch?v=WoAI_a0Zw40)|
