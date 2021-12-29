@@ -80,3 +80,12 @@ Reference links to evidence of exact wording.
 `You accidentally burn the meat.` | [youtube](https://www.youtube.com/watch?v=jHE4srX51E8) |
 | `You dry a piece of beef and extract the sinew.` | [youtube](https://www.youtube.com/watch?v=5td2no57VPg&t=154s) |
 | `You fill the jug from the fountain`, `You squeeze the grapes into the jug. The wine begins to ferment.` | [youtube](https://youtu.be/FJOiEFGI6KA?t=27) |
+
+# Castle wars
+|`You can't wear hats, capes or helms in the arena.`,
+`There isn't enough space on this team!`
+`You're wearing objects of my ignorant brothers and you come to<br>me? Such treachery must be rewarded! Enjoy some time in the most<br> mischievous of forms.`
+`It's shut, you'll have to break it down.`
+`You must spend at least 15 minutes in a game to earn tickets.`
+` | [youtube](https://www.youtube.com/watch?v=zEIcPSe7WN0) |
+| `You put out the fire!` | [youtube](https://youtu.be/3EEZ49NasVw?t=98) |
