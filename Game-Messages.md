@@ -88,6 +88,5 @@ Reference links to evidence of exact wording.
 `There isn't enough space on this team!`
 `You're wearing objects of my ignorant brothers and you come to<br>me? Such treachery must be rewarded! Enjoy some time in the most<br> mischievous of forms.`
 `It's shut, you'll have to break it down.`
-`You must spend at least 15 minutes in a game to earn tickets.`
-` | [youtube](https://www.youtube.com/watch?v=zEIcPSe7WN0) |
+`You must spend at least 15 minutes in a game to earn tickets.` | [youtube](https://www.youtube.com/watch?v=zEIcPSe7WN0) |
 | `You put out the fire!` | [youtube](https://youtu.be/3EEZ49NasVw?t=98) |
