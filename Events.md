@@ -1,4 +1,4 @@
-Events form the building blocks for all Void's content, it follows a [publish-subscriber](https://github.com/dbacinski/Design-Patterns-In-Kotlin#observer--listener) model for transmitting information between entities.
+Events form the building blocks for all Void's content, it follows a [publish-subscriber](https://github.com/dbacinski/Design-Patterns-In-Kotlin#observer--listener) model for transmitting information between entities and content.
 
 # Publishing
 An event typically follows the following structure
