@@ -4,5 +4,5 @@
 # Systems
 * [Entity Ids](./identifying-entities)
 * [Events](./events)
+  * [Combat Lifecycle](./combat-lifecycle)
 * [Effects](./effects)
-* [Combat Lifecycle](./combat-lifecycle)
