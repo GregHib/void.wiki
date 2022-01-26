@@ -8,7 +8,7 @@ Maps are a naturally efficient way of storing information taking up no more memo
 
 # Strings are readable, special numbers are not
 
-All entities have replacement [unique string identifiers](../identifying-entities) as strings are human friendly not only for reading code but also when inputting data:
+All entities have replacement [unique string identifiers](./identifying-entities) as strings are human friendly not only for reading code but also when inputting data:
 Want a yellow whip? `::item abyssal_whip_yellow` no id look-up table required.
 
 Requiring unique strings forces contextal and relational information about entities which might otherwise be identical: `banker_lumbrdige`, `banker_varrock` which can simplify transformations `"${door.id}_closed".replace("closed", "open")` however be cautious with this as name changes could break these implicit relationships. And even if all else fails you can still use the integer id as a string "4151".
