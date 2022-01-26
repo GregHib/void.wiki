@@ -4,11 +4,11 @@ Keeping as much data as possible in files keeps the code clean and allows focus 
 # Flexibility with maps
 Maps are a naturally efficient way of storing information taking up no more memory than necessary both in RAM and on disk. Every entity has a [Values] map for storing temporary (discarded on logout) and persistant (saved) data instead of hundreds of individual variables causing account saves to gradually grow in size over time as players use more content.
 
-> [Definitions] which read static cache data all have an [Extras] map for storing custom values inside the `/data/definitions/` directory.
+> [Definitions](https://github.com/GregHib/void/tree/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/decoder) which read static cache data all have an [Extras](https://github.com/GregHib/void/blob/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/Extra.kt) map for storing custom values inside the [`/data/definitions/`](https://github.com/GregHib/void/tree/main/data/definitions) directory.
 
 # Strings are readable, special numbers are not
 
-All entities have replacement [unique string identifiers](#identifying-entities) as strings are human friendly not only for reading code but also when inputting data:
+All entities have replacement [unique string identifiers](../identifying-entities) as strings are human friendly not only for reading code but also when inputting data:
 Want a yellow whip? `::item abyssal_whip_yellow` no id look-up table required.
 
 Requiring unique strings forces contextal and relational information about entities which might otherwise be identical: `banker_lumbrdige`, `banker_varrock` which can simplify transformations `"${door.id}_closed".replace("closed", "open")` however be cautious with this as name changes could break these implicit relationships. And even if all else fails you can still use the integer id as a string "4151".
