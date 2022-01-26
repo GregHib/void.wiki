@@ -19,19 +19,4 @@ Tests are the proof that code written 6 months ago still works today and provide
 
 # Events
 
-Entities each have a publisher for emitting events, these events can be subscribed to at any time allowing content to interact with each other without interweaving code.
-
-```kotlin
-entity.events.emit(Event(data))
-
-// Global scope
-on<Entity, Event>({ condition && isMet }, Priority.HIGH) {
-}
-
-// Local scope
-val listener = entity.events.on<Entity, Event>({ condition && isMet }, Priority.HIGH) {
-}
-
-// Important to remove listeners in local scope to prevent leaking memory
-entity.events.remove(listener)
-```
+Entities each have a publisher for emitting [events](./events), these events can be subscribed to at any time allowing content to interact with each other without interweaving code.
