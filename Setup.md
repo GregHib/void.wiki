@@ -2,7 +2,9 @@
 
 Clone the main void project to your local computer, open in IntelliJ as a gradle project.
 
-Download 634 cache files from https://gregs.world/archive/rs2/cache/, https://www.displee.com/archive/rs2/634/ or https://archive.openrs2.org/caches/
+Download 634 cache files from https://gregs.world/archive/rs2/cache/, https://www.displee.com/archive/rs2/634/ or https://archive.openrs2.org/caches/ and extract the files into the `/data/cache/` directory.
+
+To add shops to the cache you'll also need to download a 718-742 cache and run the ContainerConvert.kt script in the Tools module to move the shop data into the 634 cache.
 
 ## Files
 
