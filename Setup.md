@@ -28,6 +28,8 @@ prefetchKeys=104,79328,55571,46770,24563,299978,44375,0,4177,2822,99906,617909,1
 
 Launch `rs2-file-server.jar`
 
+> The file server will not look like it's doing anything when you click as it runs in the background. Run with `java -jar rs2-file-server.jar` to see output
+
 ## Client
 Download the latest client jar from https://mega.nz/folder/lZcHDY7R#X0myX8SlXTI0BYYgh9-zpQ or ask for an invite if you wish to build your own https://github.com/GregHib/void-client
 
