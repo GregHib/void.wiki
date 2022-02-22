@@ -29,7 +29,7 @@ prefetchKeys=104,79328,55571,46770,24563,299978,44375,0,4177,2822,99906,617909,1
 Launch `rs2-file-server.jar`
 
 ## Client
-Download the latest client jar from https://github.com/GregHib/void-client (ask for invite) 
+Download the latest client jar from https://mega.nz/folder/lZcHDY7R#X0myX8SlXTI0BYYgh9-zpQ or ask for an invite if you wish to build your own https://github.com/GregHib/void-client
 
 Launch `void-client.jar`
 
