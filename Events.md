@@ -21,18 +21,6 @@ on<Entity, TestEvent> { entity: Entity ->
 }
 ```
 
-Events can also be subscribed at a local level allowing subscription at an individual entity level.
-Local subscriptions have to be carefully managed and removed when there are no longer needed to prevent leaking memory.
-
-```kotlin
-val handler = entity.events.on<Entity, TestEvent> { entity: Entity ->
-    val event = this
-    println("Only ${entity.name} says ${event.message}")
-}
-
-entity.events.remove(handler)
-```
-
 # Advanced
 
 Both global and local scope subscriptions can be filtered to further refine when a subscription is activated
