@@ -1,4 +1,4 @@
-## Default shops
+## Adding default shops
 
 Find the shop in containers.yml, or add if you know the container id
 ```yaml
@@ -24,7 +24,7 @@ Spawn the shopkeep in the right place in npc-spawns.yml
 - { id: bob, x: 3228, y: 3203, plane: 0, direction: SOUTH, members: false }
 ```
 
-## Opening a shop
+# Opening a shop
 
 Shops can be opened by a player using the `OpenShop` event
 
