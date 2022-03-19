@@ -16,7 +16,7 @@ bob:
   shop: bobs_brilliant_axes
   examine: "An expert on axes."
 ```
-Make sure `shop:` is set to the containers string id
+> `shop:` needs to be set to the containers string id for shops to open automatically when clicking the "Trade" option
 
 Spawn the shopkeep in the right place in npc-spawns.yml
 
