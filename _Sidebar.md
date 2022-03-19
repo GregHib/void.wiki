@@ -7,3 +7,5 @@
   * [Combat Lifecycle](./combat-lifecycle)
 * [Entity Values](./entity-values)
 * [Effects](./effects)
+# Guides
+* [Adding shops](./shops)
