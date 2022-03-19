@@ -1,0 +1,33 @@
+## Default shops
+
+Find the shop in containers.yml, or add if you know the container id
+```yaml
+bobs_brilliant_axes:
+  id: 1
+  shop: true
+```
+Make sure `shop: true` is set.
+
+Add the shopkeeper to npcs.yml
+```yaml
+bob:
+  id: 519
+  race: "human"
+  shop: bobs_brilliant_axes
+  examine: "An expert on axes."
+```
+Make sure `shop:` is set to the containers string id
+
+Spawn the shopkeep in the right place in npc-spawns.yml
+
+```yaml
+- { id: bob, x: 3228, y: 3203, plane: 0, direction: SOUTH, members: false }
+```
+
+## Opening a shop
+
+Shops can be opened by a player using the `OpenShop` event
+
+```kotlin
+player.events.emit(OpenShop("zekes_superior_scimitars"))
+```
