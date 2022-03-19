@@ -6,7 +6,7 @@ bobs_brilliant_axes:
   id: 1
   shop: true
 ```
-Make sure `shop: true` is set.
+> Make sure `shop: true` is set.
 
 Add the shopkeeper to npcs.yml
 ```yaml
