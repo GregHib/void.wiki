@@ -102,3 +102,44 @@ Reference links to evidence of exact wording.
 `You cannot attack with the stone!`
 `You forfeit and lose the game.`
 `You can only attack your opponent!` |[youtube](https://www.youtube.com/watch?v=WoAI_a0Zw40)|
+
+
+# Canoes
+| Message | Link |
+|---|---|
+| `You arrive at the Champions' Guild.`
+`The canoe sinks into the water after the hard journey.` |[youtube](https://youtu.be/OQQMUhTRG74?t=135)|
+
+
+# Pets
+| Message | Link |
+|---|---|
+|`The kitten gobbles up the fish.` |[youtube](https://youtu.be/FqD5LXcPyoY?t=1)|
+
+# Light sources
+| Message | Link |
+|---|---|
+| `You extinguish the lantern.`
+`You extinguish the helmet.`
+`You extinguish the candle.`
+`You light the helmet's lamp.`
+`You light the lantern.`
+No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5LXcPyoY)|
+
+# Crafting
+## Glassblowing
+| Message | Link |
+|---|---|
+| `You make a fishbowl.` |[youtube](https://youtu.be/55wh8vQOh_I?t=116)|
+| `You make a light orb.` |[youtube](https://youtu.be/wwLYPZg_VmY?t=130)|
+| `You make an orb.` |[youtube](https://youtu.be/_tljj6hB93c?t=149)|
+| `You make a lantern lens.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=247)|
+
+# Lantern
+| Message | Link |
+|---|---|
+| `You make a bullseye lantern.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=90)|
+| `You build the Bullseye lantern.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=269)|
+| `You refine some swamp tar into lamp oil.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=379) [youtube](https://youtu.be/o6nntpveh6Y?t=279)|
+| `You need to add lamp oil before you can use it.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=393)|
+| `You put some oil in the lantern.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=398) [youtube](https://youtu.be/o6nntpveh6Y?t=279)|
