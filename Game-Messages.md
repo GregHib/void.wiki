@@ -146,6 +146,13 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You chisel the carapace into a helmet.`, `You chisel the claw into a gauntlet.` | [youtube](https://youtu.be/qecGjcWRTPg?t=217) |
 | `Oops! You accidentally break the shell.` | [youtube](https://youtu.be/5hK1vaHG5EM?t=352) |
 
+## Misc
+| Message | Link |
+|---|---|
+| `You use the wool with the rabbit foot to make a lucky necklace.` | [youtube](https://youtu.be/n5t7C28-2eI?t=555) |
+| `You add the feathers to the coif to make a feathered headdress.` | [youtube](https://youtu.be/9f-rKKzABT8?t=29) |
+
+
 # Lantern
 | Message | Link |
 |---|---|
