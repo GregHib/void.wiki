@@ -147,3 +147,4 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | Message | Link |
 |---|---|
 | `You chisel the carapace into a helmet.`, `You chisel the claw into a gauntlet.` | [youtube](https://youtu.be/qecGjcWRTPg?t=217) |
+| `Oops! You accidentally break the shell.` | [youtube](https://youtu.be/5hK1vaHG5EM?t=352) |
