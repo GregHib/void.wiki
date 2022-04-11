@@ -135,6 +135,17 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You make an orb.` |[youtube](https://youtu.be/_tljj6hB93c?t=149)|
 | `You make a lantern lens.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=247)|
 
+## Snelm
+| Message | Link |
+|---|---|
+| `You chisel the shell into a helmet.` | [youtube](https://youtu.be/149b40qPzrE?t=38) |
+
+## Crab armour
+| Message | Link |
+|---|---|
+| `You chisel the carapace into a helmet.`, `You chisel the claw into a gauntlet.` | [youtube](https://youtu.be/qecGjcWRTPg?t=217) |
+| `Oops! You accidentally break the shell.` | [youtube](https://youtu.be/5hK1vaHG5EM?t=352) |
+
 # Lantern
 | Message | Link |
 |---|---|
@@ -143,8 +154,3 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You refine some swamp tar into lamp oil.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=379) [youtube](https://youtu.be/o6nntpveh6Y?t=279)|
 | `You need to add lamp oil before you can use it.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=393)|
 | `You put some oil in the lantern.` |[youtube](https://youtu.be/d0Y0O2Hbcfg?t=398) [youtube](https://youtu.be/o6nntpveh6Y?t=279)|
-
-| Message | Link |
-|---|---|
-| `You chisel the carapace into a helmet.`, `You chisel the claw into a gauntlet.` | [youtube](https://youtu.be/qecGjcWRTPg?t=217) |
-| `Oops! You accidentally break the shell.` | [youtube](https://youtu.be/5hK1vaHG5EM?t=352) |
