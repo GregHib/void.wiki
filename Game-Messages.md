@@ -151,6 +151,7 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |---|---|
 | `You use the wool with the rabbit foot to make a lucky necklace.` | [youtube](https://youtu.be/n5t7C28-2eI?t=555) |
 | `You add the feathers to the coif to make a feathered headdress.` | [youtube](https://youtu.be/9f-rKKzABT8?t=29) |
+| `You put some string on your amulet.` | [youtube](https://www.youtube.com/watch?v=xRUFAP3taHk) |
 
 
 # Lantern
