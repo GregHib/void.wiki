@@ -36,3 +36,9 @@ Download the latest client jar from https://mega.nz/folder/lZcHDY7R#X0myX8SlXTI0
 Launch `void-client.jar`
 
 Login with any username & password.
+
+## Tests
+
+If you try running the unit tests and recieve an error similar to `Execution failed for task ''. No tests found`
+
+Go to `File | Settings | Build, Execution, Deployment | Build Tools | Gradle` and change `Run tests using:` from `Gradle (Default)` to `IntelliJ IDEA`
