@@ -4,7 +4,7 @@ Clone the main void project to your local computer, open in IntelliJ as a gradle
 
 ## Cache
 
-Pre-modified cache can be downloaded from: TODO MEGA LINK
+Pre-modified cache can be downloaded from: https://mega.nz/folder/ZMN2AQaZ#4rJgfzbVW0_mWsr1oPLh1A
 
 Extract the files into the `/data/cache/` directory.
 
