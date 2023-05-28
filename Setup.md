@@ -8,19 +8,19 @@ Pre-modified cache can be downloaded from: https://mega.nz/folder/ZMN2AQaZ#4rJgf
 
 Extract the files into the `/data/cache/` directory.
 
-### Build from scratch
+### How to build from scratch
 
 1. Download an original 634 cache from: [My archive](https://gregs.world/archive/rs2/cache/), [Displee's archive](https://www.displee.com/archive/rs2/634/) or [OpenRS2 Caches](https://archive.openrs2.org/caches)
 
 2. Extract into `/data/cache/` directory
 
-### Add shops
+#### Add shops
 
 3. Download 718-742 cache
 
 4. Run ContainerConverter.kt with modified paths
 
-### Add missing maps
+#### Add missing maps
 
 5. Download "727 with most xteas" cache and [681 cache](https://archive.openrs2.org/caches/runescape/280)
 
