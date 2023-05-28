@@ -22,9 +22,11 @@ Extract the files into the `/data/cache/` directory.
 
 #### Add missing maps
 
-5. Download "727 with most xteas" cache and [681 cache](https://archive.openrs2.org/caches/runescape/280)
+5. Download "727 with most xteas" cache, [681 cache](https://archive.openrs2.org/caches/runescape/280) and [537cache](https://archive.openrs2.org/caches/runescape/257)
 
 6. RunMapPacker.kt with modified paths
+
+7. Optionally run XteaValidator.kt to verify the cache has 100% map coverage.
 
 ## Files
 
