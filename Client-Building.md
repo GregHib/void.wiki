@@ -1,10 +1,16 @@
 # Build your own client.jar
 
-> Ask for an invite to https://github.com/GregHib/void-client
+1. Checkout https://github.com/GregHib/void-client in IntelliJ
+2. Project Structure | Artifacts | Add | Jar -> From Modules with Dependencies
+3. Set Main Class: Loader
+4. Change MANIFEST.MF directory to ./void-client/ (default will be ./void-client/client/src)
+5. OK
+6. File | Build | Artifacts | void-client:jar | build
+
+`void-client.jar` will be located in /out/artifacts/void_client_jar/
 
 # Modify an existing 634 deob
 
-To make another 634 compatible you'll neeed to:
 1. update the RSA keys
 2. Use debug ports 50015 by setting "modewhere" property to "1"
 3. Split the game and file-server ports by adding false to `loginType == 2` in the first login stage
