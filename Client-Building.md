@@ -1,5 +1,9 @@
 # Build your own client.jar
 
+> Ask for an invite to https://github.com/GregHib/void-client
+
+# Modify an existing 634 deob
+
 To make another 634 compatible you'll neeed to:
 1. update the RSA keys
 2. Use debug ports 50015 by setting "modewhere" property to "1"
