@@ -2,30 +2,31 @@
 
 Clone the main void project to your local computer, open in IntelliJ as a gradle project.
 
-## Cache
+## Download list
 
-Pre-modified cache can be downloaded from: https://mega.nz/folder/ZMN2AQaZ#4rJgfzbVW0_mWsr1oPLh1A
+Pre-modified cache files - https://mega.nz/folder/ZMN2AQaZ#4rJgfzbVW0_mWsr1oPLh1A
+File server jar and propertiers - https://github.com/GregHib/rs2-file-server/releases
+Client jar - https://mega.nz/folder/lZcHDY7R#X0myX8SlXTI0BYYgh9-zpQ
 
-Extract the files into the `/data/cache/` directory.
+## Game Cache
+
+Extract the `active-cache` files into the `/data/cache/active/` directory.
 
 [Build your own](cache-building)
 
-## Files
+## File Server
 
-Extract cache to `/data/cache/`
+Download `rs2-file-server.jar` and `file-server.properties` into the same folder.
 
-Build and launch the server.
+Extract cache to a folder (e.g. `/data/cache/`)
 
-Download the latest file server jar https://github.com/GregHib/rs2-file-server/releases and move it into the top level `void` directory next to `file-server.properties`
-
-> Make sure `cachePath` points to the correct relative directory.
+> Make sure `cachePath` in file-server.properties points to the correct relative directory.
 
 Launch `rs2-file-server.jar`
 
-> The file server will not look like it's doing anything when you click as it runs in the background. Run with `java -jar rs2-file-server.jar` to see output
+> The file server has no UI so will look like it's not doing anything when you click it. Run with `java -jar rs2-file-server.jar` to see output.
 
 ## Client
-Download the latest client jar from https://mega.nz/folder/lZcHDY7R#X0myX8SlXTI0BYYgh9-zpQ or ask for an invite if you wish to build your own https://github.com/GregHib/void-client
 
 Launch `void-client.jar`
 
