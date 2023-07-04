@@ -8,7 +8,7 @@ Pre-modified cache can be downloaded from: https://mega.nz/folder/ZMN2AQaZ#4rJgf
 
 Extract the files into the `/data/cache/` directory.
 
-[Build your own](#cache-building)
+[Build your own](cache-building)
 
 ## Files
 
@@ -31,7 +31,7 @@ Launch `void-client.jar`
 
 Login with any username & password.
 
-[Build your own](#client-building)
+[Build your own](client-building)
 
 ## Tests
 
