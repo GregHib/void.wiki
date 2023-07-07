@@ -31,6 +31,11 @@ Reference links to evidence of exact wording.
 | `That assistance request has timed out.`, `The Assist System is available for you to use.`, `You've earned the maximum XP from the Assist System within a 24-hour period.\nYou can assist again in 24 hours.`, `An assist request has been refused. You can assist again in 24 hours.`, `You've earned the maximum XP (30,000 Xp) from the Assist System within a 24-hour\nperiod.\n You can assist again in 24 hours.` | [youtube](https://www.youtube.com/watch?v=NL8lGndvKOM) |
 | `You have only just made an assistance request` & `You have to wait X seconds before making a new request.` | [youtube](https://www.youtube.com/watch?v=OHU319BcjGw) |
 
+## Lending
+| Message| Link |
+|---|---|
+| `Your item has been lent to <name>. It will be sent to your Returned Items box if<br> either you or <name> logs out.`, `Speak to a banker to view your Returned Items box.`, `Demanding return of item.`, `Your item has been returned.` | [youtube](https://www.youtube.com/watch?v=5t-Jw3GDxSs) |
+
 # Dialogue
 | Dialogue | Link |
 |---|---|
