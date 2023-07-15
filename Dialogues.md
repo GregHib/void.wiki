@@ -2,7 +2,7 @@
 
 ### Players
 
-Player dialogues are the simplist and you only need to provide the text and expression used.
+Player dialogues only need the text and facial expression used.
 
 ```kotlin
 player<Unsure>("I'd like to trade.")
