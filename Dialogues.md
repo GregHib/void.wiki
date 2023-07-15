@@ -25,7 +25,7 @@ item("""
     You have some runes in your bank. Climb the stairs in
     Lumbridge Castle until you see this icon on your
     minimap. There you will find a bank.
-""", "bank_icon", 1200)
+""", item = "bank_icon", zoom = 1200)
 ```
 ![image](https://github.com/GregHib/void/assets/5911414/b02777fd-c70a-4542-8b87-807fb72edf90)
 
