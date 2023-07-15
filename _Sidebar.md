@@ -9,3 +9,4 @@
 * [Effects](./effects)
 # Guides
 * [Adding shops](./shops)
+* [Adding dialogues](./dialogues)
