@@ -5,7 +5,7 @@
 * [Entity Ids](./identifying-entities)
 * [Events](./events)
   * [Combat Lifecycle](./combat-lifecycle)
-* [Entity Values](./entity-values)
+* [Variables](./character-variables)
 * [Effects](./effects)
 # Guides
 * [Adding shops](./shops)
