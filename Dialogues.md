@@ -2,6 +2,15 @@
 
 ### Players
 
+Player dialogues are the simplist and you only need to provide the text and expression used.
+
+```kotlin
+player<Unsure>("I'd like to trade.")
+```
+
+![image](https://github.com/GregHib/void/assets/5911414/c8b424df-0f1c-4889-b46a-490d863c6108)
+
+
 ### NPCs
 
 To start a dialogue with an NPC `player.talkWith(npc)` must first be called.
