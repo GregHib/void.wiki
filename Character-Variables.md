@@ -31,7 +31,7 @@ giantMole["burrow"] = true
 Variables which a player has often need to be sent to the client to change something or display the value. Client variables are split into one of 4 categories:
 
 * varp - Player Variable
-* varbit - Variable Bit (a part of a varp)
+* varbit - Variable Bit (part of a varp)
 * varc - Client Variable
 * varcstr - Client String Variable
 
