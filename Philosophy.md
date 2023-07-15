@@ -4,7 +4,7 @@ There's several key themes followed throughout the code base which aren't necess
 Keeping as much data as possible in files keeps the code clean and allows focus to be kept on the flow of logic. Data can also be easily re-loaded at runtime allowing for faster fixes and prototyping.
 
 # Flexibility with maps
-Maps are a naturally efficient way of storing information taking up no more memory than necessary both in RAM and on disk. Every entity has a [Values](./entity-values) map for storing temporary (discarded on logout) and persistent (saved) data instead of hundreds of individual variables which often leads to messy Player class files. It also means account saves only store data of content the player has accessed and player saves will start small and gradually grow in size over time.
+Maps are a naturally efficient way of storing information taking up no more memory than necessary both in RAM and on disk. Most entities have a [Variables](./entity-values) map for storing temporary (discarded on logout) and persistent (saved) data instead of hundreds of individual variables which often leads to messy Player class files. It also means account saves only store data of content the player has accessed and player saves will start small and gradually grow in size over time.
 
 > [Definitions](https://github.com/GregHib/void/tree/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/decoder) which read static cache data all have an [Extras](https://github.com/GregHib/void/blob/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/Extra.kt) map for storing custom values inside the [`/data/definitions/`](https://github.com/GregHib/void/tree/main/data/definitions) directory.
 
