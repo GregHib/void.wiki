@@ -1,3 +1,35 @@
+## Statements
+
+Statements are the simplist dialogue type and show only text
+
+```kotlin
+statement("""
+    You can't use this emote yet. Visit the Stronghold of Player Safety to
+    unlock it.
+""")
+```
+
+Line breaks can also be specified with the `<br>` tag.
+```kotlin
+statement("You can't use this emote yet. Visit the Stronghold of Player Safety to<br>unlock it.")
+```
+
+![image](https://github.com/GregHib/void/assets/5911414/6b8909c1-0e87-4569-90b6-4b3b48bcc10a)
+
+## Items
+
+Item dialogues show an inventory item next to text, some items exist only to be shown as icons on this dialogue.
+
+```kotlin
+item("""
+    You have some runes in your bank. Climb the stairs in
+    Lumbridge Castle until you see this icon on your
+    minimap. There you will find a bank.
+""", "bank_icon", 1200)
+```
+![image](https://github.com/GregHib/void/assets/5911414/b02777fd-c70a-4542-8b87-807fb72edf90)
+
+
 ## Characters
 
 ### Players
