@@ -1,8 +1,26 @@
 ## Characters
 
+### Players
+
+### NPCs
+
+To start a dialogue with an NPC `player.talkWith(npc)` must first be called.
+
+This is automatically done when interacting with an npc via an NPCOption such as ItemOnNPC.
+
+All future npc dialogues will refer back to the npc being interacted with.
+
+```kotlin
+npc<Talk>("Sorry I don't have any quests for you at the moment.")
+```
+![image](https://github.com/GregHib/void/assets/5911414/05d22201-eeb8-47fa-926c-967731cb8807)
+
+For dialogues with multiple npcs, the npcs ids can be provided
 ```kotlin
 npc<Furious>(npcId = "wally", text = "Die, foul demon!", clickToContinue = false)
 ```
+![image](https://github.com/GregHib/void/assets/5911414/e6b9514c-9ec1-4dd7-bbd9-81c7c3bc33f1)
+
 
 ## Choices
 
