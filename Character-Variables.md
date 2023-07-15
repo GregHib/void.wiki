@@ -27,11 +27,28 @@ giantMole["burrow"] = true
 ```
 
 ### Player variables
-For players an optional `persist` parameter can be passed to save the value in the player's json file when they next logout.
+
+Variables which a player has often need to be sent to the client to change something or display the value. Client variables are split into one of 4 categories:
+
+* varp - Player Variable
+* varbit - Variable Bit (a part of a varp)
+* varc - Client Variable
+* varcstr - Client String Variable
+
+For more details read [Runelites page on the subject](https://github.com/runelite/runelite/wiki/VarPlayers,-VarBits,-and-VarClients)
+
+These variables will need specifiying in the relevant `variables-` yaml file in [./data/definitions/](https://github.com/GregHib/void/tree/main/data/definitions). Along with their id and type.
 
 ```kotlin
-// normal
-giantMole.variables.set("burrow", persist = true, value = true)
-// simplified
-giantMole["burrow", true] = true
+cooks_assistant:      # The string name of the variable
+  id: 29              # The variable id to send to the cleint
+  persist: true       # Save the value on logout
+  format: map         # The format the value is stored in (might differ from the format sent to the client)
+  default: unstarted  # The default value if left unset
+  values:             # Map for converting values before sending to client
+    unstarted: 0
+    started: 1
+    completed: 2
 ```
+
+Any variables which need storing but don't have a known id should be stored in `variables-custom.yml`
