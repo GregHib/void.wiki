@@ -28,10 +28,9 @@ item("""
 """, item = "bank_icon", zoom = 1200)
 ```
 
-> Some items exist only as icons for this dialogue.
-
 ![image](https://github.com/GregHib/void/assets/5911414/b02777fd-c70a-4542-8b87-807fb72edf90)
 
+> Some items exist only as icons for this dialogue.
 
 ## Characters
 
