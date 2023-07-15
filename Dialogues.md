@@ -18,7 +18,7 @@ statement("You can't use this emote yet. Visit the Stronghold of Player Safety t
 
 ## Items
 
-Item dialogues show an inventory item next to text, some items exist only to be shown as icons on this dialogue.
+Item dialogues show an inventory item next to text.
 
 ```kotlin
 item("""
@@ -27,6 +27,9 @@ item("""
     minimap. There you will find a bank.
 """, item = "bank_icon", zoom = 1200)
 ```
+
+> some items exist only to be shown as icons on this dialogue
+
 ![image](https://github.com/GregHib/void/assets/5911414/b02777fd-c70a-4542-8b87-807fb72edf90)
 
 
