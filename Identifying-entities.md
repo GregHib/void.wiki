@@ -4,7 +4,7 @@ At the borders between these boundaries the integer is replaced by a human-reada
 
 Removing [magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming)) makes code immediately more readable and avoids the indexing overhead of having them stored as constants.
 
-## Do ✔️
+## Do ✅ 
 ```kotlin
 if (npc.id == "bob" && option == "Trade") {
     player.openShop("bobs_brilliant_axes")
