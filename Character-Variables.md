@@ -4,7 +4,7 @@ By default variables are only stored temporarily and will be lost/reset when the
 
 Variable names should use lower camel case. e.g. `"in_combat"` not `"inCombat"`
 
-## Getting
+## Getters
 
 Characters have [extension functions](https://kotlinlang.org/docs/extensions.html) to simplify accessing Variables
 
@@ -19,7 +19,7 @@ val burrow = giantMole["burrow", false]
 ```
 This is the recommended way of accessing values.
 
-## Setting
+## Setters
 Setting a value is straight-forward, it's important to use descriptive names to make sure values don't conflict with other content.
 
 ```kotlin
