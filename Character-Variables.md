@@ -26,7 +26,7 @@ Setting a value is straight-forward, it's important to use descriptive names to 
 giantMole["burrow"] = true
 ```
 
-### Player variables
+## Player variables
 
 Variables which a player has often need to be sent to the client to change something or display the value. Client variables are split into one of 4 categories:
 
