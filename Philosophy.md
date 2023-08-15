@@ -18,7 +18,7 @@ Even if all else fails you can still use the integer id as a string "4151".
 
 # Events
 
-All entities each have a publisher for emitting [events](./events), these events can be subscribed to at any time allowing content to interact without creating complex interweaving code.
+Important entities each have a publisher for emitting [events](./events), these events can be subscribed to at any time allowing content to interact without creating complex interweaving code.
 
 # Test content as well as systems
 
