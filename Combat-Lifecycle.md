@@ -12,4 +12,4 @@ To help understand when the combat events are used and how they all work togethe
 
 
 ## Lifecycle
-![flowchart of combat stages and events](https://i.imgur.com/9Vnxfhv.png)
+![flowchart of combat stages and events](https://i.imgur.com/PTe5v3w.png)
