@@ -159,7 +159,7 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You put some string on your amulet.` | [youtube](https://www.youtube.com/watch?v=xRUFAP3taHk) |
 | `You have no food equipped for the salamander to use.` | in-game |
 | `You need to know barbarian hasta skills to equip this weapon.` | in-game |
-| `This isn't a good time to try to scry.` | in-game scrying orb while in combat |
+| `This isn't a good time to try to scry.` | in-game scrying orb while in combat (anim 5354) |
 
 
 # Lantern
