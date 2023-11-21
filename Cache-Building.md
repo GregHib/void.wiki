@@ -9,11 +9,12 @@
 3. Download 718-742 cache
 
 4. Run InventoryConverter.kt with modified paths
+5. Run ItemDefinitionsParamConverter.kt with modified paths
 
 ## Add missing maps
 
-5. Download "727 with most xteas" cache, [681 cache](https://archive.openrs2.org/caches/runescape/280) and [537cache](https://archive.openrs2.org/caches/runescape/257)
+6. Download "727 with most xteas" cache, [681 cache](https://archive.openrs2.org/caches/runescape/280) and [537cache](https://archive.openrs2.org/caches/runescape/257)
 
-6. RunMapPacker.kt with modified paths
+7. RunMapPacker.kt with modified paths
 
-7. Optionally run XteaValidator.kt to verify the cache has 100% map coverage.
+8. Optionally run XteaValidator.kt to verify the cache has 100% map coverage.
