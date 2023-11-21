@@ -8,7 +8,7 @@
 
 3. Download 718-742 cache
 
-4. Run ContainerConverter.kt with modified paths
+4. Run InventoryConverter.kt with modified paths
 
 ## Add missing maps
 
