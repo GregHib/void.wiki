@@ -16,7 +16,7 @@
 
 ## Add missing maps
 
-6. Download "727 with most xteas" cache, [681 cache](https://archive.openrs2.org/caches/runescape/280) and [537cache](https://archive.openrs2.org/caches/runescape/257)
+6. Download "727 with most xteas" cache, [681 cache](https://archive.openrs2.org/caches/runescape/280) and [537 cache](https://archive.openrs2.org/caches/runescape/257)
 
 7. Run `MapPacker.kt` with modified paths
 
