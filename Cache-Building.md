@@ -12,7 +12,7 @@
 
 ## Add item equip data
 
-5. Run `ItemDefinitionsParamConverter.kt` with modified paths
+5. Run `DefinitionsParameterConverter.kt` with modified paths
 
 ## Add missing maps
 
