@@ -176,5 +176,4 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |---|---|
 |`Warning! Pulling the lever will teleport you deep into the Wilderness.`,`Are you sure you wish to pull it?`,`Yes I'm brave`,`Eeep! The Wilderness... No thank you.`,`Yes please, don't show this message again.`|[youtube](https://youtu.be/4QrNJgJPiUY?si=OuRd3EOZl2eNKzX4&t=16)|
 | `... and teleport into the Wilderness.`, `... and teleport out of the Wilderness.` |[youtube](https://youtu.be/4QrNJgJPiUY?si=bqtB8KJGp6m4-gJZ&t=24)|
-| `... and teleport into the lair of the King Black Dragon!` |[youtube](https://youtu.be/_t6Q2URu3ho?si=HEORIceQaeRpovdj&t=10)|
-| `... and teleport out of the dragon's lair.` |[youtube](https://youtu.be/_t6Q2URu3ho?si=e0XI2ofxSHzhaCIn&t=378)|
+| `... and teleport into the lair of the King Black Dragon!`, `... and teleport out of the dragon's lair.`, `Your shield absorbs most of the dragon's toxic breath.`, `Your shield absorbs most of the dragon's fiery breath.`, `Your shield absorbs most of the dragon's shocking breath.` |[youtube](https://www.youtube.com/watch?v=_t6Q2URu3ho)|
