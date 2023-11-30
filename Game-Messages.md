@@ -151,16 +151,6 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You chisel the carapace into a helmet.`, `You chisel the claw into a gauntlet.` | [youtube](https://youtu.be/qecGjcWRTPg?t=217) |
 | `Oops! You accidentally break the shell.` | [youtube](https://youtu.be/5hK1vaHG5EM?t=352) |
 
-## Misc
-| Message | Link |
-|---|---|
-| `You use the wool with the rabbit foot to make a lucky necklace.` | [youtube](https://youtu.be/n5t7C28-2eI?t=555) |
-| `You add the feathers to the coif to make a feathered headdress.` | [youtube](https://youtu.be/9f-rKKzABT8?t=29) |
-| `You put some string on your amulet.` | [youtube](https://www.youtube.com/watch?v=xRUFAP3taHk) |
-| `You have no food equipped for the salamander to use.` | in-game 2023-11-10 |
-| `You need to know barbarian hasta skills to equip this weapon.` | in-game 2023-11-10 |
-| `This isn't a good time to try to scry.` | in-game scrying orb while in combat (anim 5354) 2023-11-10 |
-
 
 # Lantern
 | Message | Link |
@@ -177,3 +167,14 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |`Warning! Pulling the lever will teleport you deep into the Wilderness.`,`Are you sure you wish to pull it?`,`Yes I'm brave`,`Eeep! The Wilderness... No thank you.`,`Yes please, don't show this message again.`|[youtube](https://youtu.be/4QrNJgJPiUY?si=OuRd3EOZl2eNKzX4&t=16)|
 | `... and teleport into the Wilderness.`, `... and teleport out of the Wilderness.` |[youtube](https://youtu.be/4QrNJgJPiUY?si=bqtB8KJGp6m4-gJZ&t=24)|
 | `... and teleport into the lair of the King Black Dragon!`, `... and teleport out of the dragon's lair.`, `Your shield absorbs most of the dragon's toxic breath.`, `Your shield absorbs most of the dragon's fiery breath.`, `Your shield absorbs most of the dragon's shocking breath.` |[youtube](https://www.youtube.com/watch?v=_t6Q2URu3ho)|
+
+## Misc
+| Message | Link |
+|---|---|
+| `You use the wool with the rabbit foot to make a lucky necklace.` | [youtube](https://youtu.be/n5t7C28-2eI?t=555) |
+| `You add the feathers to the coif to make a feathered headdress.` | [youtube](https://youtu.be/9f-rKKzABT8?t=29) |
+| `You put some string on your amulet.` | [youtube](https://www.youtube.com/watch?v=xRUFAP3taHk) |
+| `You have no food equipped for the salamander to use.` | in-game 2023-11-10 |
+| `You need to know barbarian hasta skills to equip this weapon.` | in-game 2023-11-10 |
+| `This isn't a good time to try to scry.` | in-game scrying orb while in combat (anim 5354) 2023-11-10 |
+| `Only a sharp blade can cut through this sticky web.`, `You slash teh web apart.` | osrs 2023-11-30 |
