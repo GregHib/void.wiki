@@ -177,4 +177,4 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You have no food equipped for the salamander to use.` | in-game 2023-11-10 |
 | `You need to know barbarian hasta skills to equip this weapon.` | in-game 2023-11-10 |
 | `This isn't a good time to try to scry.` | in-game scrying orb while in combat (anim 5354) 2023-11-10 |
-| `Only a sharp blade can cut through this sticky web.`, `You slash teh web apart.` | osrs 2023-11-30 |
+| `Only a sharp blade can cut through this sticky web.`, `You slash the web apart.`, `You fail to cut through it.` | osrs 2023-11-30 |
