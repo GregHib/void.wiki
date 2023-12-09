@@ -1,6 +1,6 @@
 # ❗ Deprecated - Awaiting re-write❗
 
-[Effects](thttps://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/event/Priority.kt) are a sub-system on top of [Values](./philosophy#flexibility-with-maps) for easily modifying entity flags over time. A flag in this context is a unique string id. e.g. "frozen".
+[Effects](thttps://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/event/Priority.kt) are a sub-system on top of [Variables](./philosophy#flexibility-with-maps) for easily modifying entity flags over time. A flag in this context is a unique string id. e.g. "frozen".
 
 # Manual effects
 Effects can be manually started and stopped and checked at any time
