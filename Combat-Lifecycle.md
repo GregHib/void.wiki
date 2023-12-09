@@ -12,4 +12,4 @@ To help understand when combat modifiers are applied to calculations and how the
 
 
 ## Lifecycle
-![flowchart of combat stages and events](https://i.imgur.com/PTe5v3w.png)
+![flowchart of combat stages and events](https://i.imgur.com/DDfgmxm.png)
