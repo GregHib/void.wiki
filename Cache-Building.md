@@ -10,7 +10,7 @@
 
 4. Run `InventoryConverter.kt` with modified paths
 
-## Add item equip data
+## Add item equip and other parameter data
 
 5. Run `DefinitionsParameterConverter.kt` with modified paths
 
