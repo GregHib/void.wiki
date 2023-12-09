@@ -5,7 +5,7 @@ Clone the main void project to your local computer, open in IntelliJ as a gradle
 ## Download list
 
 * Pre-modified cache files - https://mega.nz/folder/ZMN2AQaZ#4rJgfzbVW0_mWsr1oPLh1A
-* File server jar and propertiers - https://github.com/GregHib/rs2-file-server/releases
+* File server jar and properties - https://github.com/GregHib/rs2-file-server/releases
 * Client jar - https://mega.nz/folder/lZcHDY7R#X0myX8SlXTI0BYYgh9-zpQ
 
 ## Game Cache
