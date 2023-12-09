@@ -1,6 +1,6 @@
 Both Players and NPCs have a [Variables](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/variable/Variables.kt) container for storing variables and information.
 
-By default variables are only stored temporarily and will be lost/reset when the npc dies, player logs out or the game restarts.
+By default variables are only stored temporarily and will be lost/reset when the npc dies, player logs out, or the game restarts.
 
 Variable names should use lower camel case. e.g. `"in_combat"` not `"inCombat"`
 
