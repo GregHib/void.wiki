@@ -174,7 +174,13 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |---|---|
 |`Your games necklace has seven uses left.`|[youtube](https://youtu.be/qoidNIWXq2Q?si=4w2ZlVCaolrctGNK&t=57)|
 |`Your games necklace crumbles to dust.`|[youtube](https://youtu.be/_ULvKAJO8kM?si=QWYmPJ2nspXJmyY_&t=48)|
+|`You rub the necklace...`, `Your skills necklace has three charges left.`|[youtube](https://youtu.be/_hMk0QwhTzs?si=yIkEyMpE-4oFQZfQ&t=114)|
+|`Your ring of duelling has one use left.`|[youtube](https://youtu.be/nKZ_Vq78fIQ?si=_AZREc98KoqGPwug&t=85)|
 
+# Runecrafting
+| Message | Link |
+|---|---|
+|`Your pouch is full.`, `You feel a powerful force take hold of you...`, `You bind the temple's power into Nature runes.`, `Your pouch has no essence left in it.`|[youtube](https://youtu.be/kesE3bv9uRA?si=Wyy_tJlL9WXhOiOu&t=35)|
 
 
 ## Misc
