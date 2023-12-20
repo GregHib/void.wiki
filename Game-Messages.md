@@ -176,11 +176,12 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |`Your games necklace crumbles to dust.`|[youtube](https://youtu.be/_ULvKAJO8kM?si=QWYmPJ2nspXJmyY_&t=48)|
 |`You rub the necklace...`, `Your skills necklace has three charges left.`|[youtube](https://youtu.be/_hMk0QwhTzs?si=yIkEyMpE-4oFQZfQ&t=114)|
 |`Your ring of duelling has one use left.`|[youtube](https://youtu.be/nKZ_Vq78fIQ?si=_AZREc98KoqGPwug&t=85)|
+| `You use your skills necklace's last charge.`, `Your ring of duelling crumbles to dust.` |[youtube](https://youtu.be/2wgWB9U5Ju8?si=gq6LT778sbGAzt8b&t=148)|
 
 # Runecrafting
 | Message | Link |
 |---|---|
-|`Your pouch is full.`, `You feel a powerful force take hold of you...`, `You bind the temple's power into Nature runes.`, `Your pouch has no essence left in it.`|[youtube](https://youtu.be/kesE3bv9uRA?si=Wyy_tJlL9WXhOiOu&t=35)|
+|`Your pouch is full.`, `You feel a powerful force take hold of you...`, `You bind the temple's power into Nature runes.`, `Your pouch has no essence left in it.`, `You need a hatchet to chop down this tree.`, `You do not have a hatchet that you have the Woodcutting level to use.` |[youtube](https://youtu.be/kesE3bv9uRA?si=Wyy_tJlL9WXhOiOu&t=35)|
 
 # Farming
 | Message | Link |
@@ -197,4 +198,4 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You need to know barbarian hasta skills to equip this weapon.` | in-game 2023-11-10 |
 | `This isn't a good time to try to scry.` | in-game scrying orb while in combat (anim 5354) 2023-11-10 |
 | `Only a sharp blade can cut through this sticky web.`, `You slash the web apart.`, `You fail to cut through it.` | osrs 2023-11-30 |
-| `A root springs from the ground by your feet. What could have caused that?` | [youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56)
+| `A root springs from the ground by your feet. What could have caused that?`, `The trip to Karamja will cost you 30 coins.` | [youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56)
