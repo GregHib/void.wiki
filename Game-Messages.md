@@ -177,6 +177,7 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |`You rub the necklace...`, `Your skills necklace has three charges left.`|[youtube](https://youtu.be/_hMk0QwhTzs?si=yIkEyMpE-4oFQZfQ&t=114)|
 |`Your ring of duelling has one use left.`|[youtube](https://youtu.be/nKZ_Vq78fIQ?si=_AZREc98KoqGPwug&t=85)|
 | `You use your skills necklace's last charge.`, `Your ring of duelling crumbles to dust.` |[youtube](https://youtu.be/2wgWB9U5Ju8?si=gq6LT778sbGAzt8b&t=148)|
+|`You rub the pendant...`, `Your Dig Site pendant crumbles to dust.`|[youtube](https://youtu.be/EMbozBewf04?si=LGLRvtsSXBNt_R8W&t=122)|
 
 # Runecrafting
 | Message | Link |
@@ -198,4 +199,5 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You need to know barbarian hasta skills to equip this weapon.` | in-game 2023-11-10 |
 | `This isn't a good time to try to scry.` | in-game scrying orb while in combat (anim 5354) 2023-11-10 |
 | `Only a sharp blade can cut through this sticky web.`, `You slash the web apart.`, `You fail to cut through it.` | osrs 2023-11-30 |
-| `A root springs from the ground by your feet. What could have caused that?`, `The trip to Karamja will cost you 30 coins.` | [youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56)
+| `A root springs from the ground by your feet. What could have caused that?`, `The trip to Karamja will cost you 30 coins.` | [youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56) |
+| `You hand your Shantay pass to the guard and pass through the gate.`, `You have started The Temple at Senntisten quest.` | [youtube](https://youtu.be/EMbozBewf04?si=DKViC_YH0v5blpYc&t=108)|
