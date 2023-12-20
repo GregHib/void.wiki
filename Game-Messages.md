@@ -184,7 +184,6 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `Your combat bracelet has three charges left.` | [youtube](https://youtu.be/53Z9rXjnkEA?si=zR4RlJTEL-RCZLoW&t=276) |
 | `You dip the amulet in the fountain...`, `You feel a power emanating from the fountain as it<br>recharges your amulet. You can now rub the amulet to<br>teleport and wear it to get more gems whilst mining.`, `You rub the amulet...`, `Your amulet has three charges left.` | [youtube](https://youtu.be/-uG0_53wk0E?si=2iMmgsyvsKIhPcYZ&t=61) |
 | `You rub the ring...`, `Your ring of slaying has one use left.` | [youtube](https://youtu.be/K_bUKpYX5xs?si=BF6-xOmDPsg7b-K9&t=172) |
-| All messages are filtered | [youtube](https://youtu.be/rCRFJidx0xs?si=TRrJo2-GtzbDuRME&t=82) |
 
 # Runecrafting
 | Message | Link |
