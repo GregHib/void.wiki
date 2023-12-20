@@ -46,6 +46,7 @@ Reference links to evidence of exact wording.
 |---|---|
 | | [image](https://i.ytimg.com/vi/RRYPXYi2j_A/maxresdefault.jpg) |
 | `Abort request acknowledged. Please be aware that your offer may have already been completed.` | [youtube](https://youtu.be/53Z9rXjnkEA?si=8w1RC8ePTKwEIpLc&t=67) |
+| `You have items from the Grand Exchange waiting in your collection box.` | [youtube](https://youtu.be/K_bUKpYX5xs?si=CE3ylZfl8jkr0sez&t=71) |
 
 # Soul wars
 | Message | Link |
@@ -181,6 +182,9 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |`You rub the pendant...`, `Your Dig Site pendant crumbles to dust.`|[youtube](https://youtu.be/EMbozBewf04?si=LGLRvtsSXBNt_R8W&t=122)|
 | `Your Dig Site pendant has three uses left.` | [youtube](https://youtu.be/Cpblc8LILg4?si=esGWVbr3Ym8uYBeK&t=29)|
 | `Your combat bracelet has three charges left.` | [youtube](https://youtu.be/53Z9rXjnkEA?si=zR4RlJTEL-RCZLoW&t=276) |
+| `You dip the amulet in the fountain...`, `You feel a power emanating from the fountain as it<br>recharges your amulet. You can now rub the amulet to<br>teleport and wear it to get more gems whilst mining.`, `You rub the amulet...`, `Your amulet has three charges left.` | [youtube](https://youtu.be/-uG0_53wk0E?si=2iMmgsyvsKIhPcYZ&t=61) |
+| `You rub the ring...`, `Your ring of slaying has one use left.` | [youtube](https://youtu.be/K_bUKpYX5xs?si=BF6-xOmDPsg7b-K9&t=172) |
+| All messages are filtered | [youtube](https://youtu.be/rCRFJidx0xs?si=TRrJo2-GtzbDuRME&t=82) |
 
 # Runecrafting
 | Message | Link |
@@ -192,6 +196,7 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |---|---|
 |`You need a gardening trowel to do that.`, `This is a herb patch. The soil has not been treated. The patch is empty and weeded.`, `The leprechaun exchanges your items for banknotes.` |[youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56)|
 |`You examine the tree for signs of disease and find that it is in perfect health.`, `You examine the bush for signs of disease and find that it is in perfect health.`, `This is a bush patch. The soil has not been treated. The patch is fully grown.`, `Are you sure you want to dig up this patch?`, `Yes, I want to clear it for new crops.`, `No, I want to leave it as it is.` |[youtube](https://youtu.be/53Z9rXjnkEA?si=8w1RC8ePTKwEIpLc&t=67)|
+|`You open the compost bin.`, `You begin to harvest the allotment.`, `The allotment is now empty.`, `You treat the allotment with supercompost.`, `You plant 3 watermelon seeds in the allotment.`, `You begin to harvest the herb patch.`, `You plant a snapdragon seed in the herb patch.`, `You don't have that many buckets!`, `You pick some deadly nightshade.`, `You plant a belladonna seed in the belladonna patch.`, `You pick a Bittercap mushroom.`, `You carefully pick a spine from the cactus.`, `You start digging the farming patch...`, `You have successfully cleared this patch for new crops.` | [youtube](https://youtu.be/K_bUKpYX5xs?si=UMR51FNxTBcNQeZs&t=122)|
 
 ## Misc
 | Message | Link |
@@ -205,3 +210,4 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `Only a sharp blade can cut through this sticky web.`, `You slash the web apart.`, `You fail to cut through it.` | osrs 2023-11-30 |
 | `A root springs from the ground by your feet. What could have caused that?`, `The trip to Karamja will cost you 30 coins.` | [youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56) |
 | `You hand your Shantay pass to the guard and pass through the gate.`, `You have started The Temple at Senntisten quest.` | [youtube](https://youtu.be/EMbozBewf04?si=DKViC_YH0v5blpYc&t=108)|
+|`You have recharged your Summoning points.` | [youtube](https://youtu.be/TKIKxekhrEk?si=ND2HKYs1PbBnA659&t=2)|
