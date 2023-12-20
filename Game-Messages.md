@@ -182,6 +182,10 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |---|---|
 |`Your pouch is full.`, `You feel a powerful force take hold of you...`, `You bind the temple's power into Nature runes.`, `Your pouch has no essence left in it.`|[youtube](https://youtu.be/kesE3bv9uRA?si=Wyy_tJlL9WXhOiOu&t=35)|
 
+# Farming
+| Message | Link |
+|---|---|
+|`You need a gardening trowel to do that.`, `This is a herb patch. The soil has not been treated. The patch is empty and weeded.`, `The leprechaun exchanges your items for banknotes.` |[youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56)|
 
 ## Misc
 | Message | Link |
@@ -193,3 +197,4 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You need to know barbarian hasta skills to equip this weapon.` | in-game 2023-11-10 |
 | `This isn't a good time to try to scry.` | in-game scrying orb while in combat (anim 5354) 2023-11-10 |
 | `Only a sharp blade can cut through this sticky web.`, `You slash the web apart.`, `You fail to cut through it.` | osrs 2023-11-30 |
+| `A root springs from the ground by your feet. What could have caused that?` | [youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56)
