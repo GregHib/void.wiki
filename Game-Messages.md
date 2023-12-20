@@ -180,6 +180,7 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You use your skills necklace's last charge.`, `Your ring of duelling crumbles to dust.` |[youtube](https://youtu.be/2wgWB9U5Ju8?si=gq6LT778sbGAzt8b&t=148)|
 |`You rub the pendant...`, `Your Dig Site pendant crumbles to dust.`|[youtube](https://youtu.be/EMbozBewf04?si=LGLRvtsSXBNt_R8W&t=122)|
 | `Your Dig Site pendant has three uses left.` | [youtube](https://youtu.be/Cpblc8LILg4?si=esGWVbr3Ym8uYBeK&t=29)|
+| `Your combat bracelet has three charges left.` | [youtube](https://youtu.be/53Z9rXjnkEA?si=zR4RlJTEL-RCZLoW&t=276) |
 
 # Runecrafting
 | Message | Link |
