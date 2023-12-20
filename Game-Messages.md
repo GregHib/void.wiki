@@ -45,6 +45,7 @@ Reference links to evidence of exact wording.
 | Message | Link |
 |---|---|
 | | [image](https://i.ytimg.com/vi/RRYPXYi2j_A/maxresdefault.jpg) |
+| `Abort request acknowledged. Please be aware that your offer may have already been completed.` | [youtube](https://youtu.be/53Z9rXjnkEA?si=8w1RC8ePTKwEIpLc&t=67) |
 
 # Soul wars
 | Message | Link |
@@ -189,6 +190,7 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | Message | Link |
 |---|---|
 |`You need a gardening trowel to do that.`, `This is a herb patch. The soil has not been treated. The patch is empty and weeded.`, `The leprechaun exchanges your items for banknotes.` |[youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56)|
+|`You examine the tree for signs of disease and find that it is in perfect health.`, `You examine the bush for signs of disease and find that it is in perfect health.`, `This is a bush patch. The soil has not been treated. The patch is fully grown.` |[youtube](https://youtu.be/53Z9rXjnkEA?si=8w1RC8ePTKwEIpLc&t=67)|
 
 ## Misc
 | Message | Link |
