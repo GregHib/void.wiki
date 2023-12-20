@@ -47,6 +47,7 @@ Reference links to evidence of exact wording.
 | | [image](https://i.ytimg.com/vi/RRYPXYi2j_A/maxresdefault.jpg) |
 | `Abort request acknowledged. Please be aware that your offer may have already been completed.` | [youtube](https://youtu.be/53Z9rXjnkEA?si=8w1RC8ePTKwEIpLc&t=67) |
 | `You have items from the Grand Exchange waiting in your collection box.` | [youtube](https://youtu.be/K_bUKpYX5xs?si=CE3ylZfl8jkr0sez&t=71) |
+| `One or more of your Grand Excahnge offers have been updated.` |[youtube](https://youtu.be/nlfH9Wpvvtw?si=q6M9cI_F-ZfvLdQg&t=76)
 
 # Soul wars
 | Message | Link |
@@ -198,6 +199,7 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |`You need a gardening trowel to do that.`, `This is a herb patch. The soil has not been treated. The patch is empty and weeded.`, `The leprechaun exchanges your items for banknotes.` |[youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56)|
 |`You examine the tree for signs of disease and find that it is in perfect health.`, `You examine the bush for signs of disease and find that it is in perfect health.`, `This is a bush patch. The soil has not been treated. The patch is fully grown.`, `Are you sure you want to dig up this patch?`, `Yes, I want to clear it for new crops.`, `No, I want to leave it as it is.` |[youtube](https://youtu.be/53Z9rXjnkEA?si=8w1RC8ePTKwEIpLc&t=67)|
 |`You open the compost bin.`, `You begin to harvest the allotment.`, `The allotment is now empty.`, `You treat the allotment with supercompost.`, `You plant 3 watermelon seeds in the allotment.`, `You begin to harvest the herb patch.`, `You plant a snapdragon seed in the herb patch.`, `You don't have that many buckets!`, `You pick some deadly nightshade.`, `You plant a belladonna seed in the belladonna patch.`, `You pick a Bittercap mushroom.`, `You carefully pick a spine from the cactus.`, `You start digging the farming patch...`, `You have successfully cleared this patch for new crops.` | [youtube](https://youtu.be/K_bUKpYX5xs?si=UMR51FNxTBcNQeZs&t=122)|
+|`The sceptre has one charge left.`|[youtube](https://youtu.be/nlfH9Wpvvtw?si=q6M9cI_F-ZfvLdQg&t=76)|
 
 ## Misc
 | Message | Link |
