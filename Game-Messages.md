@@ -168,6 +168,15 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `... and teleport into the Wilderness.`, `... and teleport out of the Wilderness.` |[youtube](https://youtu.be/4QrNJgJPiUY?si=bqtB8KJGp6m4-gJZ&t=24)|
 | `... and teleport into the lair of the King Black Dragon!`, `... and teleport out of the dragon's lair.`, `Your shield absorbs most of the dragon's toxic breath.`, `Your shield absorbs most of the dragon's fiery breath.`, `Your shield absorbs most of the dragon's shocking breath.` |[youtube](https://www.youtube.com/watch?v=_t6Q2URu3ho)|
 
+
+# Item teleports
+| Message | Link |
+|---|---|
+|`Your games necklace has seven uses left.`|[youtube](https://youtu.be/qoidNIWXq2Q?si=4w2ZlVCaolrctGNK&t=57)|
+|`Your games necklace crumbles to dust.`|[youtube](https://youtu.be/_ULvKAJO8kM?si=QWYmPJ2nspXJmyY_&t=48)|
+
+
+
 ## Misc
 | Message | Link |
 |---|---|
