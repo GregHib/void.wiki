@@ -184,11 +184,13 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `Your combat bracelet has three charges left.` | [youtube](https://youtu.be/53Z9rXjnkEA?si=zR4RlJTEL-RCZLoW&t=276) |
 | `You dip the amulet in the fountain...`, `You feel a power emanating from the fountain as it<br>recharges your amulet. You can now rub the amulet to<br>teleport and wear it to get more gems whilst mining.`, `You rub the amulet...`, `Your amulet has three charges left.` | [youtube](https://youtu.be/-uG0_53wk0E?si=2iMmgsyvsKIhPcYZ&t=61) |
 | `You rub the ring...`, `Your ring of slaying has one use left.` | [youtube](https://youtu.be/K_bUKpYX5xs?si=BF6-xOmDPsg7b-K9&t=172) |
+| `You use your amulet's last charge.`, `Your amulet has three charges left.` | [youtube](https://youtu.be/BLfNqdkXgNw?si=VTJdWbi2pDDK1cTx&t=12) |
 
 # Runecrafting
 | Message | Link |
 |---|---|
 |`Your pouch is full.`, `You feel a powerful force take hold of you...`, `You bind the temple's power into Nature runes.`, `Your pouch has no essence left in it.`, `You need a hatchet to chop down this tree.`, `You do not have a hatchet that you have the Woodcutting level to use.` |[youtube](https://youtu.be/kesE3bv9uRA?si=Wyy_tJlL9WXhOiOu&t=35)|
+|`You fail to distract them enough to get past.`, `You are not agile enough to get through the gap.`, `Your pouch has decayed through use.`, `Can you repair my pouches?<br> I think they might be degrading.`, `A simple transfiguration spell should resolve that for<br>you.<br>Now leave me be!` | [youtube](https://youtu.be/BLfNqdkXgNw?si=VTJdWbi2pDDK1cTx&t=12) |
 
 # Farming
 | Message | Link |
