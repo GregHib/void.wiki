@@ -216,3 +216,4 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `A root springs from the ground by your feet. What could have caused that?`, `The trip to Karamja will cost you 30 coins.` | [youtube](https://youtu.be/2wgWB9U5Ju8?si=Vxqqw6bD7uIjwk7L&t=56) |
 | `You hand your Shantay pass to the guard and pass through the gate.`, `You have started The Temple at Senntisten quest.` | [youtube](https://youtu.be/EMbozBewf04?si=DKViC_YH0v5blpYc&t=108)|
 |`You have recharged your Summoning points.` | [youtube](https://youtu.be/TKIKxekhrEk?si=ND2HKYs1PbBnA659&t=2)|
+| `You don't have any jewellery that the totem can recharge.` | [youtube](https://youtu.be/T9lD_ui9p9o?si=r1cKBUdzssTHFall&t=26)|
