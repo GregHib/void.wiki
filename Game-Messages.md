@@ -188,7 +188,8 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You use your amulet's last charge.`, `Your amulet has three charges left.` | [youtube](https://youtu.be/BLfNqdkXgNw?si=VTJdWbi2pDDK1cTx&t=12) |
 | `The sceptre has run out of charges. Talk to the Guardian Mummy in the Jalsavrah Pyramid to recharge it.` | [youtube](https://youtu.be/HnQS5NGAp4g?si=NP9Ar5as8K300rXF&t=202) |
 | `You rub the bracelet...`, `Your combat bracelet has three charges left.`, `Your ring of wealth has no use left.`, `You dip the ring in the fountain...`, `You feel a power emanating from the fountain as it<br>recharges your ring. You can now rub the ring to<br>activate a teleport, you can wear it to get luckier<br> from certain loots and drops.`, `The guards salute you as you walk past.`, `You feel a power emanating from the totem pole as it<be>recharges your bracelet. You can now rub the bracelet<br>to teleport and wear it to get information while on a<br>Slayer assignment.`, `You touch the jewellery against the totem pole...`, `Your ring of wealth has on use left.` | [youtube](https://youtu.be/2Tmp37z3rUs?si=puNMLFNp-MB6DPO7&t=245) |
-| `You empty the ectoplasm onto the ground around your feet...`, `You refill the ectophial from the Ectofuntus.` | [youtube](https://youtu.be/RF2unpk6X_M?si=96i2KFHN9pTC5Yt5&t=85)
+| `You empty the ectoplasm onto the ground around your feet...`, `You refill the ectophial from the Ectofuntus.` | [youtube](https://youtu.be/RF2unpk6X_M?si=96i2KFHN9pTC5Yt5&t=85) |
+| `Your Camulet has run out of teleport charges. You can renew them<br>by applying camel dung.`, `You rub the amulet...`, `Your Camulet has no charges left.` `You can recharge it by applying camel dung.`, `You recharge the Camulet using camel dung. Yuck!` | [youtube](https://youtu.be/An8-QZnFEhY?si=QgIOkIu9cVwlph7L&t=99) |
 
 # Runecrafting
 | Message | Link |
