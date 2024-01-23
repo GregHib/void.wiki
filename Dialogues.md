@@ -38,7 +38,7 @@ item(item = "bank_icon", zoom = 1200, text = "You have some runes in your bank. 
 
 ### Players
 
-Player dialogues only need the text and facial expression used.
+Player dialogues need a facial expression to go with the text displayed.
 
 ```kotlin
 player<Unsure>("I'd like to trade.")
@@ -46,6 +46,8 @@ player<Unsure>("I'd like to trade.")
 
 ![image](https://github.com/GregHib/void/assets/5911414/c8b424df-0f1c-4889-b46a-490d863c6108)
 
+> [!NOTE]
+> [Full list of facial expressions](https://github.com/GregHib/void/blob/main/game/src/main/kotlin/world/gregs/voidps/world/interact/dialogue/Expression.kt)
 
 ### NPCs
 
