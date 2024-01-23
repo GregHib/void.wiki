@@ -1,5 +1,5 @@
 # Info
-* [Setup](./setup)
+* [Getting Started](https://github.com/GregHib/void#installation)
 * [Troubleshooting](./troubleshooting)
 * [Philosophy](./philosophy)
 # Systems
