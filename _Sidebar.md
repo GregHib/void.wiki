@@ -1,5 +1,6 @@
 # Info
 * [Setup](./setup)
+* [Troubleshooting](./troubleshooting)
 * [Philosophy](./philosophy)
 # Systems
 * [Entity Ids](./identifying-entities)
