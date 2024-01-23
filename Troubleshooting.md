@@ -28,4 +28,4 @@ org.gradle.java.home=C:/Users/Greg/.jdks/openjdk-19.0.1/
 
 
 > [!IMPORTANT]
-> If you run into any problems create a [New Issue](https://github.com/GregHib/void/issues/new) with the problem described, what you have tried, and any errors or logs you have and I'll try to help you out.
+> I you have tried all of the above steps and still are having problems please create a [New Issue](https://github.com/GregHib/void/issues/new) with the problem described, what you have tried, and any errors or logs you have and I'll try to help you out.
