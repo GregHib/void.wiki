@@ -32,6 +32,7 @@ item(item = "bank_icon", zoom = 1200, text = "You have some runes in your bank. 
 
 ![image](https://github.com/GregHib/void/assets/5911414/b02777fd-c70a-4542-8b87-807fb72edf90)
 
+> [!NOTE]
 > Some items exist only as icons for this dialogue.
 
 ## Characters
