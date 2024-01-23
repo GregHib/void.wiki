@@ -27,11 +27,7 @@ statement("""
 Item dialogues show an inventory item next to text.
 
 ```kotlin
-item("""
-    You have some runes in your bank. Climb the stairs in
-    Lumbridge Castle until you see this icon on your
-    minimap. There you will find a bank.
-""", item = "bank_icon", zoom = 1200)
+item(item = "bank_icon", zoom = 1200, text = "You have some runes in your bank. Climb the stairs in Lumbridge Castle until you see this icon on your minimap. There you will find a bank.")
 ```
 
 ![image](https://github.com/GregHib/void/assets/5911414/b02777fd-c70a-4542-8b87-807fb72edf90)
