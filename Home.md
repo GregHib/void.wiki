@@ -5,6 +5,13 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 # Writing your own content
 
+## Basics
+
+* [Entities](identifying-entities)
+* [Events](identifying-entities)
+* [Variables](character-variables)
+* [Dialogues](dialogues)
+
 ## Guides
 
 * [Adding shops](shops)
