@@ -1,18 +1,20 @@
-# Opening the project in IntelliJ
+# Setup
 
-## Incorrect JDK
+## Opening the project in IntelliJ
+
+### Incorrect JDK
 
 `File | Project Structure | Project Settings | Project`
 
 `SDK:` and `Language level:` are set to a valid jdk (19+)
 
-## Broken Gradle
+### Broken Gradle
 
 `View | Tool Windows | Gradle` (also the elephant icon on the right-hand bar)
 
 Press the `Reload All Gradle Project` button.
 
-# Running with Gradle Wrapper
+## Running with Gradle Wrapper
 
 ```bash
 > Kotlin could not find the required JDK tools in the Java installation. Make sure Kotlin compilation is running on a JDK, not JRE.
