@@ -1,8 +1,9 @@
-# Info
+# Intro
+* [Home](./home)
 * [Getting Started](https://github.com/GregHib/void#installation)
 * [Troubleshooting](./troubleshooting)
 * [Philosophy](./philosophy)
-# Systems
+# Documentation
 * [Entity Ids](./identifying-entities)
 * [Events](./events)
   * [Combat Lifecycle](./combat-lifecycle)
