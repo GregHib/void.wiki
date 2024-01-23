@@ -3,15 +3,21 @@
 Statements are the simplist dialogue type and show only text
 
 ```kotlin
+statement("You can't use this emote yet. Visit the Stronghold of Player Safety to unlock it.")
+```
+
+Line of text that are too long will automatically be wrapped around onto a new line.
+
+Line breaks can also be specified manually with the `<br>` tag or with [multi-line string literals](https://kotlinlang.org/docs/strings.html#multiline-strings).
+```kotlin
+statement("You can't use this emote yet. Visit the Stronghold of Player Safety to<br>unlock it.")
+```
+
+```kotlin
 statement("""
     You can't use this emote yet. Visit the Stronghold of Player Safety to
     unlock it.
 """)
-```
-
-Line breaks can also be specified with the `<br>` tag.
-```kotlin
-statement("You can't use this emote yet. Visit the Stronghold of Player Safety to<br>unlock it.")
 ```
 
 ![image](https://github.com/GregHib/void/assets/5911414/6b8909c1-0e87-4569-90b6-4b3b48bcc10a)
