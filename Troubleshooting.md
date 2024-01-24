@@ -1,5 +1,3 @@
-# Setup
-
 ## Running without cache
 
 ```
@@ -46,4 +44,4 @@ Press the `Reload All Gradle Project` button.
 
 
 > [!IMPORTANT]
-> I you have tried all of the above steps and still are having problems please create a [New Issue](https://github.com/GregHib/void/issues/new) with the problem described, what you have tried, and any errors or logs you have and I'll try to help you out.
+> If you have tried all of the above steps and still are having problems please create a [New Issue](https://github.com/GregHib/void/issues/new) with the problem described, what you have tried, and any errors or logs you have and I'll try to help you out.
