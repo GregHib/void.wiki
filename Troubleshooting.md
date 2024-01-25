@@ -1,3 +1,30 @@
+## Port used by another process
+
+```
+Exception in thread "main" java.net.BindException: Address already in use: bind
+        at java.base/sun.nio.ch.Net.bind0(Native Method)
+        at java.base/sun.nio.ch.Net.bind(Net.java:555)
+        at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+        at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+        at io.ktor.network.sockets.ConnectUtilsJvmKt.bind(ConnectUtilsJvm.kt:35)
+        at io.ktor.network.sockets.TcpSocketBuilder.bind(TcpSocketBuilder.kt:45)
+        at io.ktor.network.sockets.TcpSocketBuilder.bind(TcpSocketBuilder.kt:29)
+        at io.ktor.network.sockets.TcpSocketBuilder.bind$default(TcpSocketBuilder.kt:25)
+        at world.gregs.voidps.network.GameServer$start$1.invokeSuspend(GameServer.kt:47)
+        at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+        at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+        at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:280)
+        at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:85)
+        at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:59)
+        at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)
+        at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:38)
+        at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)
+        at world.gregs.voidps.network.GameServer.start(GameServer.kt:30)
+        at world.gregs.voidps.Main.main(Main.kt:65)
+```
+
+Another application is currently using that port. Possibly another copy of the server which hasn't closed correctly. Check Task Manager for unexcpeted Java Applications running in the background.
+
 ## Missing cache files
 
 ```
