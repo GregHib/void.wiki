@@ -35,7 +35,7 @@ Caused by: java.io.FileNotFoundException: .\data\definitions\animations.yml (The
         ... 13 more
 ```
 
-Some config files could not be found. Double check that the file name is correct, and the relative directory inside `game.properties` is correct.
+A config file could not be found. Double check that the file name and the relative directory inside `game.properties` is correct.
 
 ## Startup error
 
