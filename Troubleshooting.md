@@ -1,4 +1,4 @@
-## Running without cache
+## Missing cache files
 
 ```
 Exception in thread "main" java.io.FileNotFoundException: Main file not found at '\void\data\cache\main_file_cache.dat2'.
@@ -15,6 +15,27 @@ Exception in thread "main" java.io.FileNotFoundException: Main file not found at
 
 Cache files couldn't be found. Make sure you correctly extracted the cache files into `/data/cache/`
 
+## Missing config files
+
+```
+Caused by: java.io.FileNotFoundException: .\data\definitions\animations.yml (The system cannot find the file specified)
+        at java.base/java.io.FileInputStream.open0(Native Method)
+        at java.base/java.io.FileInputStream.open(FileInputStream.java:219)
+        at java.base/java.io.FileInputStream.<init>(FileInputStream.java:158)
+        at world.gregs.yaml.Yaml.load(Yaml.kt:31)
+        at world.gregs.voidps.engine.data.definition.DefinitionsDecoder.decode(DefinitionsDecoder.kt:53)
+        at world.gregs.voidps.engine.data.definition.AnimationDefinitions$load$1.invoke(AnimationDefinitions.kt:19)
+        at world.gregs.voidps.engine.data.definition.AnimationDefinitions$load$1.invoke(AnimationDefinitions.kt:18)
+        at world.gregs.voidps.engine.TimedLoaderKt.timedLoad(TimedLoader.kt:18)
+        at world.gregs.voidps.engine.data.definition.AnimationDefinitions.load(AnimationDefinitions.kt:18)
+        at world.gregs.voidps.engine.data.definition.AnimationDefinitions.load$default(AnimationDefinitions.kt:17)
+        at world.gregs.voidps.Main$cache$1$6.invoke(Main.kt:101)
+        at world.gregs.voidps.Main$cache$1$6.invoke(Main.kt:101)
+        at org.koin.core.instance.InstanceFactory.create(InstanceFactory.kt:50)
+        ... 13 more
+```
+
+Some config files could not be found. Double check that the file name is correct, and the relative directory inside `game.properties` is correct.
 
 ## Startup error
 
