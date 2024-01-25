@@ -36,7 +36,7 @@ Exception in thread "main" org.koin.core.error.InstanceCreationException: Could 
         at world.gregs.voidps.Main.main(Main.kt:50)
 ```
 
-This is a generic error in the preload step in setup. Scroll down for the real error.
+This is a generic error in the preload step in setup. Scroll down further for the real error.
 
 
 ## Running with Gradle Wrapper
