@@ -16,6 +16,29 @@ Exception in thread "main" java.io.FileNotFoundException: Main file not found at
 Cache files couldn't be found. Make sure you correctly extracted the cache files into `/data/cache/`
 
 
+## Startup error
+
+```
+Exception in thread "main" org.koin.core.error.InstanceCreationException: Could not create instance for '[Singleton:'world.gregs.voidps.engine.data.definition.Definition']'
+        at org.koin.core.instance.InstanceFactory.create(InstanceFactory.kt:57)
+        at org.koin.core.instance.SingleInstanceFactory.create(SingleInstanceFactory.kt:46)
+        at org.koin.core.instance.SingleInstanceFactory$get$1.invoke(SingleInstanceFactory.kt:55)
+        at org.koin.core.instance.SingleInstanceFactory$get$1.invoke(SingleInstanceFactory.kt:53)
+        at org.koin.mp.KoinPlatformTools.synchronized(KoinPlatformTools.kt:36)
+        at org.koin.core.instance.SingleInstanceFactory.get(SingleInstanceFactory.kt:53)
+        at org.koin.core.registry.InstanceRegistry.createEagerInstances(InstanceRegistry.kt:91)
+        at org.koin.core.registry.InstanceRegistry.createAllEagerInstances$koin_core(InstanceRegistry.kt:62)
+        at org.koin.core.Koin.createEagerInstances(Koin.kt:330)
+        at org.koin.core.KoinApplication.createEagerInstances(KoinApplication.kt:74)
+        at org.koin.core.context.GlobalContext.startKoin(GlobalContext.kt:65)
+        at org.koin.core.context.DefaultContextExtKt.startKoin(DefaultContextExt.kt:40)
+        at world.gregs.voidps.Main.preload(Main.kt:82)
+        at world.gregs.voidps.Main.main(Main.kt:50)
+```
+
+This is a generic error in the preload step in setup. Scroll down for the real error.
+
+
 ## Running with Gradle Wrapper
 
 ```bash
