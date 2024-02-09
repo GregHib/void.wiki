@@ -7,6 +7,7 @@ Reference links to evidence of exact wording.
 * https://twitter.com/TheCrazy0neTv/with_replies
 * Google - before:2011-10-10
 * Combat - [PurpleGod](https://www.youtube.com/channel/UCb2u2gwziN6I3gf7ejHUgKg/videos) https://www.youtube.com/watch?v=DX8lN3r3ALw [LOS](https://www.youtube.com/watch?v=vnyNLXTwjCE&t=1s)
+* RS3 OSRS Item, NPC, Object databases https://chisel.weirdgloop.org/gazproj/
 
 # Game message
 | Message | Link |
