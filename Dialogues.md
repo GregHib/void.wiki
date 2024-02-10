@@ -124,7 +124,7 @@ option<Unsure>("I'd like to trade.") {
 
 Options be filtered so they are only displayed when the condition is met.
 ```kotlin
-option("Can you teleport me to the Rune Essence?", { player["rune_mysteries"] == "completed" }) {
+option("Can you teleport me to the Rune Essence?", { player.questComplete("rune_mysteries") }) {
     player.tele(2910, 4830)
 }
 ```
