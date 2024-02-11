@@ -9,7 +9,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 ## Basics
 
-* [Entities](identifying-entities)
+* [Entity Ids](identifying-entities)
 * [Variables](character-variables)
 * [Events](identifying-entities)
 * [Dialogues](dialogues)
