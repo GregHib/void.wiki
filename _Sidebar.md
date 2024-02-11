@@ -9,6 +9,7 @@
   * [Combat Lifecycle](./combat-lifecycle)
 * [Variables](./character-variables)
 * [Dialogues](./dialogues)
-* ~~[Effects](./effects)~~
+* [Clocks](./clocks)
+* [Timers](./timers)
 # Guides
 * [Adding shops](./shops)
