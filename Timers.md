@@ -6,10 +6,10 @@ There are two types of [Timers](https://github.com/GregHib/void/blob/main/engine
 | Timer type | Applies to | Stops counting down |
 |---|---|---|
 | Soft | Player, NPC | Never |
-| Regular | Player | When busy |
+| Regular | Player | When busy (delayed or interface open) |
 
-NPC's are also limited to one timer at a time, Player's have no such limits.
-> Busy - When delayed or has a menu interface open.
+> [!WARNING]
+> NPC's are limited to one timer at a time, Player's have no such limits.
 
 ## Basic Timer
 
