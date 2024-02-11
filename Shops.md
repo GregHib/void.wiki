@@ -1,10 +1,18 @@
 ## Adding default shops
 
-Find the shop in containers.yml, or add if you know the container id
+Find the shop in inventories.yml, or add if you know the container id
 ```yaml
 bobs_brilliant_axes:
   id: 1
   shop: true
+  defaults:
+    - bronze_pickaxe: 10
+    - bronze_hatchet: 10
+    - iron_hatchet: 10
+    - steel_hatchet: 10
+    - iron_battleaxe: 10
+    - steel_battleaxe: 10
+    - mithril_battleaxe: 10
 ```
 > Make sure `shop: true` is set.
 
