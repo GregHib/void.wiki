@@ -1,6 +1,6 @@
 # Intro
 * [Home](./home)
-* [Getting Started](https://github.com/GregHib/void#installation)
+* [Getting Started](https://github.com/GregHib/void#development)
 * [Troubleshooting](./troubleshooting)
 * [Philosophy](./philosophy)
 # Documentation
