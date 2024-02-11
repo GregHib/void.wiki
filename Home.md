@@ -11,6 +11,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Events](identifying-entities)
 * [Variables](character-variables)
 * [Dialogues](dialogues)
+* [Clocks](clocks)
 
 ## Guides
 
