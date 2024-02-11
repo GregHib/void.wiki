@@ -6,7 +6,7 @@ Keeping as much data as possible in files keeps the code clean and allows focus 
 # Flexibility with maps
 Maps are a naturally efficient way of storing information taking up no more memory than necessary both in RAM and on disk. Both Players and NPC have [Variables](./character-variables) for storing temporary (discarded on logout) and persistent (saved) data instead of hundreds of individual variables which often leads to messy Player class files. It also means account saves only store data of content the player has accessed and player saves will start small and gradually grow in size over time.
 
-> [Definitions](https://github.com/GregHib/void/tree/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/decoder) which read static cache data all have an [Extras](https://github.com/GregHib/void/blob/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/Extra.kt) map for storing custom values inside the [`/data/definitions/`](https://github.com/GregHib/void/tree/main/data/definitions) directory.
+> [Definitions](https://github.com/GregHib/void/tree/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/decoder) which read static cache data all have an [Extras](https://github.com/GregHib/void/blob/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/Extra.kt) map for storing custom values provided by the files inside the [`/data/definitions/`](https://github.com/GregHib/void/tree/main/data/definitions) directory.
 
 # Strings are readable, special numbers are not
 
