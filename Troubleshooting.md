@@ -23,7 +23,7 @@ Exception in thread "main" java.net.BindException: Address already in use: bind
         at world.gregs.voidps.Main.main(Main.kt:65)
 ```
 
-Another application is currently using that port. Possibly another copy of the server which hasn't closed correctly. Check Task Manager for unexcpeted Java Applications running in the background.
+Another application is currently using that port. Possibly another copy of the server which hasn't closed correctly. Check Task Manager for unexpected Java Applications running in the background.
 
 ## Missing cache files
 
