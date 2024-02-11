@@ -18,7 +18,7 @@ if (npc.id == 519 && option == 2) {
 ```
 
 > [!NOTE]
-> Integer ids can still be obtained from the relevant definition class. `npc.def.id`
+> Integer ids can still be obtained from the relevant definition class: `npc.def.id`
 
 # Formatting rules
 
