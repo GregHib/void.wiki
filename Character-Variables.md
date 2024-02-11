@@ -8,17 +8,20 @@ Variable names should use lower camel case. e.g. `"in_combat"` not `"inCombat"`
 
 Characters have [extension functions](https://kotlinlang.org/docs/extensions.html) to simplify accessing Variables
 
+The following safe version will return `false` if the value is unset.
+
+```kotlin
+val burrow = giantMole["burrow", false]
+```
+
+> [!TIP]
+> Providing a default is the recommended way of accessing values.
+
 ```kotlin
 val burrow: Boolean = giantMole["burrow"]
 ```
 > [!WARNING]
 > This is the unsafe version and will throw an exception is the value hasn't previously been set and doesn't have a default listed in the [variables](#player-variables) config file.
-
-The following safe version will return `false` if the value is unset.
-```kotlin
-val burrow = giantMole["burrow", false]
-```
-This is the recommended way of accessing values.
 
 ## Setters
 Setting a value is straight-forward, it's important to use descriptive names to make sure values don't conflict with other content.
