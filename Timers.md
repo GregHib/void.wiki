@@ -1,7 +1,7 @@
 Timers count down every X number of ticks; where X is an `interval` specified on the start of the Timer.
 Timers are used in situations where *something* must occur at the start, during or end of the countdown, otherwise a [Clock](clocks) is better suited.
 
-There are two types of [Timer](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/timer/Timers.kt):
+There are two types of [Timers](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/timer/Timers.kt):
 
 | Timer type | Applies to | Stops counting down |
 |---|---|---|
