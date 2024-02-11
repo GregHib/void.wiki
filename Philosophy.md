@@ -1,4 +1,4 @@
-There's several key themes followed throughout the code base which aren't necessary standard, this page provides reasoning behind many of the main choices and the benefits they bring.
+There's several key themes followed throughout the code base which aren't necessarily standard, this page provides reasoning behind many of the main choices and the benefits they bring.
 
 # Data in files, logic in code
 Keeping as much data as possible in files keeps the code clean and allows focus to be kept on the flow of logic. Data can also be easily re-loaded at runtime allowing for faster fixes and prototyping.
