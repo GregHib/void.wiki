@@ -2,8 +2,8 @@ Void is a RuneScape private game server emulating revision 634/Janurary 2011.
 It's designed to be fast, lighweight and easy to write content for, a modern base for everyone.
 
 # Getting setup
-* [Playing the name](README.md#quick-setup)
-* Developer Setup
+* [Playing the name](https://github.com/GregHib/void#quick-setup)
+* [Developer Setup](https://github.com/GregHib/void#development)
 
 # Writing your own content
 
