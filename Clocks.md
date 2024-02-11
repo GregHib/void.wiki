@@ -1,5 +1,5 @@
 [Clocks](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/variable/Clocks.kt) are used for tracking a future point in time either in game ticks or in seconds.
-Unlike a [Timer](Timers) a clock does not count down and are only removed when a clocks time is checked.
+Unlike [Timers](Timers) a clock does not count down and is only removed when stopped or a clocks time is checked and finished.
 This means clocks measured in seconds that are saved to a player's file can continue tracking even when the game is offline. Clocks measured in game ticks however should not be saved.
 
 ## Game ticks
