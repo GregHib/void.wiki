@@ -11,7 +11,8 @@ Characters have [extension functions](https://kotlinlang.org/docs/extensions.htm
 ```kotlin
 val burrow: Boolean = giantMole["burrow"]
 ```
-> ❗ Note that this is the unsafe version and will throw an exception is the value hasn't previously been set and doesn't have a default listed in the [variables](#player-variables) config file.
+> [!WARNING]
+> This is the unsafe version and will throw an exception is the value hasn't previously been set and doesn't have a default listed in the [variables](#player-variables) config file.
 
 The following safe version will return `false` if the value is unset.
 ```kotlin
