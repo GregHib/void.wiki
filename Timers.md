@@ -9,7 +9,7 @@ There are two types of [Timers](https://github.com/GregHib/void/blob/main/engine
 | Regular | Player | When busy (delayed or interface open) |
 
 > [!WARNING]
-> NPC's are limited to one timer at a time, Player's have no such limits.
+> NPC's are limited to one soft timer at a time, Player's have no such limits.
 
 ## Basic Timer
 
