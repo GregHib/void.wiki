@@ -12,6 +12,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Variables](character-variables)
 * [Dialogues](dialogues)
 * [Clocks](clocks)
+* [Timers](timers)
 
 ## Guides
 
