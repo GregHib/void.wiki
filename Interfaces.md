@@ -12,6 +12,7 @@ Interfaces are used to display information to a player, whether that's a picture
 | Line | Thin or thick with a colour. |
 
 Due to the nested nature of containers, interfaces can be inserted into one another to create a hierarchy. The majority of interfaces are used inside one another, one that are not we will refer to as full-screen interfaces.
+
 ![Screenshot 2024-02-16 175117](https://github.com/GregHib/void/assets/5911414/df6e3a45-1bd3-403e-b716-df28430bde84)
 
 ## Fullscreen
