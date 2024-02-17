@@ -74,3 +74,79 @@ Tab interfaces are always avaiable for players to use and interact with their pl
 * Logout
 
 ![Screenshot 2024-02-17 173446](https://github.com/GregHib/void/assets/5911414/bc564d3e-48c0-45ee-845a-244573ffdd1d)
+
+## Context menus
+
+The pop-up menu displayed when right click on interfaces is known as the context or right-click menu, it is the list of potential actions the player can take.
+
+![Screenshot 2024-02-17 175012](https://github.com/GregHib/void/assets/5911414/d51de257-fbdb-4a9e-b941-70bc82751f95)
+
+# Implementation
+
+Interfaces are defined in `interfaces.yml` and types in `interface-types.yml`.
+
+```yaml
+price_checker:                # Name of the interface to be used as an id
+  id: 206                     # The interface id
+  type: main_screen           # The type of interface - location to attach the interface - interface-types.yml
+  components:                 # List of named components
+    overall: 20               # Text component name and it's id
+    total: 21
+    limit: 22
+    items:                    # A container component
+      id: 18                  # Components id
+      inventory: trade_offer  # The id of the item container linked to this component
+      options:                # Item right click options
+        Remove-1: 0           # Option and the index in the context menu
+        Remove-5: 1
+        Remove-10: 2
+        Remove-All: 3
+        Remove-X: 4
+        Examine: 9
+```
+
+## Clicking
+
+
+```kotlin
+//               Option, component, interface
+interfaceOption("Remove-*", "items", "price_checker") {
+  // ...
+}
+```
+
+## Opening
+
+Interfaces can be opened for a player using the interface id
+
+```kotlin
+player.open("price_checker")
+```
+
+You can also subscribe using [events](Events) in order to do things when interfaces are opened
+
+```kotlin
+interfaceOpen("price_checker") {
+  // ...
+}
+```
+
+## Closing
+
+Closing an specific interface can be done, however it's normally done by type
+```kotlin
+player.close("price_checker")
+```
+
+```kotlin
+player.closeMenu() // Close whatever menu is open (if any)
+player.closeDialogue() // Close any dialogues open
+player.closeInterfaces() // Both menu and dialogues
+```
+
+Code can also be executed on closing an interface
+```kotlin
+interfaceClose("price_checker") {
+  // ...
+}
+```
