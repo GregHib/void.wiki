@@ -150,3 +150,26 @@ interfaceClose("price_checker") {
   // ...
 }
 ```
+
+## Modifying
+
+* Model Animations
+* Text
+* Visibility (show/hide)
+* Sprite
+* Colour
+* Item
+
+```kotlin
+// Interface, component, hidden
+player.interfaces.sendVisibility("price_checker", "limit", false)
+```
+
+* Send inventory
+* Unlock inventory options
+* Lock inventory options
+
+```kotlin
+// Interface, component, item slot range
+player.interfaceOptions.unlockAll("price_checker", "items", 0 until 28)
+```
