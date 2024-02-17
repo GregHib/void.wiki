@@ -21,10 +21,54 @@ Examples of fullscreen interfaces would be:
 * Fixed or resizable Gameframe
 * World map
 
+![Screenshot 2024-02-16 174825](https://github.com/GregHib/void/assets/5911414/64a58a52-c891-40e2-9263-ce854568568c)
+
 ## Gameframe interfaces
 
-### Menus
+The majority of gameplay resolves around the fixed and resizable "gameframe" interfaces, known by jagex as `toplevel` and `toplevel_full` respectively.
 
-### Dialogues
+The Gameframe interface is split up into multiple areas to place other interfaces into:
 
-### Tabs
+![Screenshot 2024-02-16 174118](https://github.com/GregHib/void/assets/5911414/c647b385-6228-4e3f-b35a-b590b495c602)
+
+### Main screen & Menus (Blue)
+
+The main game screen is used primarily for displaying large interfaces which block the players view.
+
+* Settings
+* Bank
+* Equipment bonuses
+
+![Screenshot 2024-02-17 172526](https://github.com/GregHib/void/assets/5911414/6dd25bed-91a7-497d-8b89-9691f9b5a09f)
+
+
+#### Overlays
+
+Overlays are smaller interfaces for displaying contextual information during activities and minigames.
+
+* Godwars kills
+* Bounty hunter info
+* Wilderness level
+
+![Screenshot 2024-02-17 173211](https://github.com/GregHib/void/assets/5911414/75b8878c-b01a-4324-acba-24b3ef96aaf7)
+
+### Chat screen & Dialogues (Green)
+
+The chat screen is where communication and input interfaces are displayed
+
+* Chat
+* Quick chat
+* Text input
+
+![Screenshot 2024-02-17 173310](https://github.com/GregHib/void/assets/5911414/64a24cfc-9ef5-4b2d-a404-e9d443fe30af)
+
+
+### Tabs & Side interfaces (Orange)
+
+Tab interfaces are always avaiable for players to use and interact with their player
+
+* Inventory
+* Spellbook
+* Logout
+
+![Screenshot 2024-02-17 173446](https://github.com/GregHib/void/assets/5911414/bc564d3e-48c0-45ee-845a-244573ffdd1d)
