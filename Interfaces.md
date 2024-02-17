@@ -111,7 +111,7 @@ Execute code when a player clicks on a certain components option
 
 ```kotlin
 //               Option, component, interface
-interfaceOption("Remove-*", "items", "price_checker") {
+interfaceOption("Remove-5", "items", "price_checker") {
   // ...
 }
 ```
