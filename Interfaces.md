@@ -107,6 +107,7 @@ price_checker:                # Name of the interface to be used as an id
 
 ## Clicking
 
+Execute code when a player clicks on a certain components option
 
 ```kotlin
 //               Option, component, interface
