@@ -13,5 +13,5 @@
 * [Timers](./timers)
 * [Interfaces](./interfaces)
 * [Inventories](./inventories)
-  * [Shops](./shops)
   * [Transactions](./transactions)
+  * [Shops](./shops)
