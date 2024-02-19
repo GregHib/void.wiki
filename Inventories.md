@@ -1,6 +1,6 @@
 # Inventories
 
-Inventories are a fixed size grid of slots capable of holding items. Each slot can hold one type and an amount of the item. e.g. `Item("bucket_noted", 15)`. Inventories are used by players for the backpack (confusingly known as *the* inventory), equipment etc.. and by npcs for [Shops](shops).
+Inventories are a fixed size grid of slots capable of holding items. Each slot can hold one type and an amount of the item. e.g. `Item("bucket_noted", 15)`. Inventories are used by players for the backpack (confusingly known as *the* inventory), equipment etc.. and by npcs for [Shops](shops). Inventory definitions are found in [`inventories.yml`](https://github.com/GregHib/void/blob/main/data/definitions/inventories.yml)
 
 ## Item stack behaviour
 
