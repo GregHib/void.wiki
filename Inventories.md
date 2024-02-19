@@ -161,4 +161,4 @@ There are plenty of other helper functions to explore that should cover the majo
 | `removeToLimit` | Remove as many items as possible until an amount given. |
 
 > [!IMPORTANT]
-> For advanced modifications including combining multiple and cross-inventory operations see [Transactions](transactions)
+> For advanced modifications including combining multiple and cross-inventory operations see [Transactions](transactions).
