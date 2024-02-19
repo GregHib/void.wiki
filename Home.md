@@ -2,12 +2,11 @@ Void is a RuneScape private game server emulating revision 634/Janurary 2011.
 It's designed to be fast, lighweight and easy to write content for, a modern base for everyone.
 
 # Getting setup
+
 * [Playing the game](https://github.com/GregHib/void#quick-setup)
 * [Developer Setup](https://github.com/GregHib/void#development)
 
 # Writing your own content
-
-## Basics
 
 * [Entity Ids](identifying-entities)
 * [Variables](character-variables)
@@ -17,11 +16,8 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Timers](timers)
 * [Interfaces](interfaces)
 * [Inventories](inventories)
+  * [Adding shops](shops)
   * [Transactions](transactions)
-
-## Guides
-
-* [Adding shops](shops)
 
 # Contributing
 
