@@ -159,3 +159,6 @@ There are plenty of other helper functions to explore that should cover the majo
 | `moveToLimit` | Move as many items as possible until an amount given. |
 | `shift` | Move an item along a row; used in banking |
 | `removeToLimit` | Remove as many items as possible until an amount given. |
+
+> [!INFO]
+> For advanced modifications including combining multiple and cross-inventory operations see [Transactions](transactions)
