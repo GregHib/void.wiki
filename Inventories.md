@@ -1,1 +1,1 @@
-Inventories are a fixed size grid of slots capable of holding items. Each slot can hold one type and an amount of the item. e.g. `Item("bucket_noted", 15)`. Inventories can be used by the player [Shops](shops)
+Inventories are a fixed size grid of slots capable of holding items. Each slot can hold one type and an amount of the item. e.g. `Item("bucket_noted", 15)`. Inventories are used by players and by some npcs for [Shops](shops).
