@@ -52,6 +52,37 @@ val equipment = player.inventories.inventory("worn_equipment")
 >     get() = inventories.inventory("worn_equipment")
 > ```
 
+## Finding an item
+
+You can check if an inventory has an item or a number of items using `contains`
+
+```kotlin
+if (!inventory.contains("tinderbox")) {
+    message("You don't have the required items to light this.")
+    return
+}
+```
+
+And count exactly how many of an item is in an inventory, regardless of stack behaviour.
+
+```kotlin
+val goldBars = player.inventory.count("gold_bar")
+```
+
+## Free space
+
+There are a number of functions to help manage the free slots in an inventory.
+
+| Function | Description |
+|---|---|
+| `inventory.isEmpty()` | Check if an inventory has no items inside. |
+| `inventory.spaces` | The number of empty slots. |
+| `inventory.isFull()` | Check if an inventory has no empty slots. |
+| `inventory.count` | The number of item slots in use. |
+| `inventory.freeIndex()` | Get the index of an empty slot. |
+| `item.isEmpty()` | Check if an item slot is empty. |
+| `item.isNotEmpty()` | Check if an item slot is not empty. |
+
 # Inventory Modifications
 
 ## Adding items
@@ -82,3 +113,49 @@ Removing items is much the same as adding, the `remove` item will return true wh
 ```kotlin
 player.inventory.remove("coins", 123)
 ```
+
+## Clearing items
+
+Clearing will remove an item from a given slot, regardless of amount
+
+```kotlin
+player.inventory.clear(4)
+```
+
+Clear without a slot will remove all items from an inventory
+
+```kotlin
+player.loan.clear()
+```
+
+## Replacing items
+
+Replace is commonly used to switch one non-stackable item for another of a different type
+
+```kotlin
+inventoryItem("Empty", "pot_of_flour", "inventory") {
+    player.inventory.replace("pot_of_flour", "empty_pot")
+}
+```
+
+## Moving items
+
+Move will take all of the items on one slot add it to another slot in the same or a different inventory only if the target slot is empty.
+
+```kotlin
+inventoryOption("Remove", "worn_equipment") {
+    val success = player.equipment.move(slot, player.inventory) // true
+}
+```
+
+## Other modifications
+
+There are plenty of other helper functions to explore that should cover the majority of use-cases, for a full list see [InventoryOperations.kt](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/inv/InventoryOperations.kt).
+
+| Function name | Description |
+|---|---|
+| `swap` | Swap the items in two slots, in the same or different inventories. |
+| `moveAll` | Move all items to another inventory |
+| `moveToLimit` | Move as many items as possible until an amount given. |
+| `shift` | Move an item along a row; used in banking |
+| `removeToLimit` | Remove as many items as possible until an amount given. |
