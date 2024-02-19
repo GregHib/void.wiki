@@ -12,5 +12,6 @@
 * [Clocks](./clocks)
 * [Timers](./timers)
 * [Interfaces](./interfaces)
-# Guides
-* [Adding shops](./shops)
+* [Inventories](./inventories)
+  * [Shops](./shops)
+  * [Transactions](./transactions)
