@@ -16,8 +16,8 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Timers](timers)
 * [Interfaces](interfaces)
 * [Inventories](inventories)
-  * [Adding shops](shops)
   * [Transactions](transactions)
+  * [Adding shops](shops)
 
 # Contributing
 
