@@ -32,8 +32,10 @@ Player Data includes:
 | Client | The network connection between the persons Game Client and the game server. |
 | Viewport | A store of the entities in the visibile surrounding area. |
 | Body | The players appearance with/without equipment. |
+| Mode | The players current style of movement. |
 | Visuals | The players general appearance. |
 | Instructions | Instructions send by the Client or Bot controller. |
+| [Events](events) | Updates sent about the player to other systems. |
 | Options | Possible interactions other entities can have with this player. |
 | [Interfaces](interfaces) | All the [Interfaces](interfaces) the player's Client currently has opened. |
 | Collision | Strategy for how the player can move about the game world. |
@@ -82,7 +84,53 @@ There should be no need to add new players as it is already handled by the Login
 
 # Non-Player Characters
 
-NPCs are characters in the game for [Players](#players) to interact with, talk to for quests, information or [shops](shops), and fight. NPCs that can be attacked and fought in [combat](combat-scripts) are typically referred to as Monsters.
+NPCs are characters in the game for [Players](#players) to interact with, talk to for quests, information or [shops](shops), and fight in [combat](combat-scripts) although these are typically referred to as Monsters.
+
+While NPCs have a lot of similarities with [Players](#players) as both are [`Characters`](), NPCs have a lot less data:
+
+
+| Data | Description |
+|---|---|
+| Id | The type of npc as a [String identifier](string-identifiers). |
+| Index | The number between 1-32768 a particular npc is in the current game world. |
+| Tile | The current position of the npc represented as an x, y, level coordinate. |
+| Levels | Fixed levels used in [Combat calculations](combat-scripts). |
+| Mode | The npcs current style of movement. |
+| [Events](events) | Updates sent about the npc to other systems. |
+| Definition | Definition data about this particular type of npc. |
+| [ActionQueue](queues) | List of [Queues](queues) currently in progress for the npc. |
+| [Soft Timer](timers) | The one [Timer](timers) that is currently counting down for the npc. |
+| [Variables](character-variables) | Progress and tracking data for different types of content. |
+| Steps | List of tiles the player plans on walking to in the future. |
+| Collision | Strategy for how the npc can move about the game world. |
+| Visuals | The npcs general appearance. |
+
+## Finding NPCs
+
+Much like [Players](players#finding-players) NPCs can be found using the world [`NPCs`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/npc/NPCs.kt) list which can be access from scripts with:
+
+
+```kotlin
+val npcs: NPCs by inject()
+```
+
+Or in functions with:
+
+```kotlin
+val npcs: NPCs = get()
+```
+
+And the also can be searched for by id, index, `Tile` or `Zone`:
+
+```kotlin
+val npc = npcs.get(42) // Get npc at an index
+
+val npc = npcs.get("chicken") // Get a specific npc by id
+
+val npcsUnder = npcs[Tile(3200, 3200)] // Get all npcs under a tile
+
+val npcsNearby = npcs[Zone(402, 403)] // Get all npcs in 8x8 area
+```
 
 # Game Objects
 
