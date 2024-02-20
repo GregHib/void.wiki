@@ -1,5 +1,5 @@
-Void is a RuneScape private game server emulating revision 634/Janurary 2011.
-It's designed to be fast, lighweight and easy to write content for, a modern base for everyone.
+Void is a RuneScape private game server emulating Janurary 2011 (revision 634).
+It's designed to be fast, lighweight and easy to write content for, a modern base that anyone can use.
 
 # Getting setup
 
