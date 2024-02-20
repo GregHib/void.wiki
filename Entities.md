@@ -82,6 +82,8 @@ There should be no need to add new players as it is already handled by the Login
 
 # Non-Player Characters
 
+NPCs are characters in the game for [Players](#players) to interact with, talk to for quests, information or [shops](shops), and fight. NPCs that can be attacked and fought in [combat](combat-scripts) are typically referred to as Monsters.
+
 # Game Objects
 
 # Floor Items
