@@ -1,4 +1,4 @@
-In-game and during client-server communications most entity types are represented as an integer identifier e.g [17937 - Naïve bloodrager pouch](https://runescape.wiki/w/Na%C3%AFve_bloodrager_pouch)
+In-game and during client-server communications most [entity](entities) types are represented as an integer identifier e.g [17937 - Naïve bloodrager pouch](https://runescape.wiki/w/Na%C3%AFve_bloodrager_pouch)
 
 At the borders between these boundaries the integer is replaced by a human-readable string equivalent.
 
