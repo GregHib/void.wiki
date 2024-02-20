@@ -24,7 +24,7 @@ Player Data includes:
 | Index | The number between 1-2048 a particular player is in the current game world. |
 | Tile | The current position of the player represented as an x, y, level coordinate. |
 | [Inventory](inventories) | Various stores of Items from equipment to shops. |
-| [Variables](variables) | Progress and tracking data for all types of content. |
+| [Variables](character-variables) | Progress and tracking data for all types of content. |
 | Experience | Progress gained in skilling towards a Level. |
 | Levels | Boundaries of skilling experience which unlock new content. |
 | Friends | List of befriended players that can be messaged directly. |
