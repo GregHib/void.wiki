@@ -20,6 +20,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
   * [Adding shops](shops)
 * [Combat](combat-scripts)
   * [Combat lifecycle](combat-lifecycle)
+* [Monster Drops](drop-tables)
 
 # Contributing
 
