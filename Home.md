@@ -29,5 +29,5 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 # Guides
 
-* [Building your own client](client-building)
-* [Building your own cache](cache-building)
+* [Build your own client](client-building)
+* [Build your own cache](cache-building)
