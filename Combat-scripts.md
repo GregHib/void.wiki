@@ -76,9 +76,6 @@ npcSwing("dark_wizard_water*", Priority.HIGHEST) { npc ->
 
 Hit calculations are separated into two parts [Hit](https://github.com/GregHib/void/blob/a4af3f90fdc33c890935abc9531f903e06b1a6d0/game/src/main/kotlin/world/gregs/voidps/world/interact/entity/combat/hit/Hit.kt#L19) and [Damage](https://github.com/GregHib/void/blob/a4af3f90fdc33c890935abc9531f903e06b1a6d0/game/src/main/kotlin/world/gregs/voidps/world/interact/entity/combat/hit/Damage.kt#L27).
 
-> [!NOTE]
-> For further details see the [Combat Lifecycle](combat-lifecycle).
-
 ### Hit
 
 Hit calculates a number between 0.0 and 1.0 which represents the chance of successfully dealing damage, 1.0 being 100%, and 0.0 - 0% chance. Hit chance combines the attackers offensive rating against the targets defensive rating, both of which combine the combat levels, equipment and bonuses of the respective characters.
@@ -86,6 +83,9 @@ Hit calculates a number between 0.0 and 1.0 which represents the chance of succe
 ### Damage
 
 Damage calculates the maximum and minimum hit the attacker is able to deal on the target, maximum hits are often fixed for magic spells or combines levels and bonuses in other cases. A number between the min and max hit will then be randomly selected to be used. Damage is only calculated if the Hit roll was successful.
+
+> [!NOTE]
+> For further calculation details see the [Combat Lifecycle](combat-lifecycle).
 
 ## Attack
 
