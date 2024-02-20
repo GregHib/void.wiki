@@ -18,6 +18,8 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Inventories](inventories)
   * [Transactions](transactions)
   * [Adding shops](shops)
+* [Combat](combat-scripts)
+  * [Combat lifecycle](combat-lifecycle)
 
 # Contributing
 
