@@ -213,3 +213,6 @@ objectOperate("Slash", "web*") {
 ```
 
 # Floor Items
+
+Floor items are items that are either spawned with `item-spawns.yml`, [dropped](drop-tables) by [Monsters](#npcs) or by other [Players](#players). They can be picked up to move them into a [Players](#players) [Inventory](inventories).
+
