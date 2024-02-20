@@ -3,8 +3,8 @@
 * [Getting Started](https://github.com/GregHib/void#development)
 * [Troubleshooting](./troubleshooting)
 * [Philosophy](./philosophy)
-# Documentation
 * [String Ids](./string-identifiers)
+# Documentation
 * [Events](./events)
 * [Variables](./character-variables)
 * [Dialogues](./dialogues)
