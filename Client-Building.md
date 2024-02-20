@@ -11,9 +11,9 @@
 
 # Modify an existing 634 deob
 
-1. update the RSA keys
+1. Update the RSA keys to match
 3. Disable the lobby by setting the initial login stage to 2
 4. Fix the area sound packet from (id = 5, size = 6) to size = 8
-5. Support java 6+
+5. Support java 6+ by disabling reflection calls (
 
 > [Code changes can be found here](https://gist.github.com/GregHib/900e90082314f949b04ff5c0d3e4d8ab) however naming will likely differ in your deob client.
