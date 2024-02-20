@@ -74,7 +74,7 @@ npcSwing("dark_wizard_water*", Priority.HIGHEST) { npc ->
 
 ## Calculations
 
-Hit calculations are separated into two parts [Hit](https://github.com/GregHib/void/blob/a4af3f90fdc33c890935abc9531f903e06b1a6d0/game/src/main/kotlin/world/gregs/voidps/world/interact/entity/combat/hit/Hit.kt#L19) and [Damage](https://github.com/GregHib/void/blob/a4af3f90fdc33c890935abc9531f903e06b1a6d0/game/src/main/kotlin/world/gregs/voidps/world/interact/entity/combat/hit/Damage.kt#L27).
+Hit calculations are separated into two parts [Hit](https://github.com/GregHib/void/blob/a4af3f90fdc33c890935abc9531f903e06b1a6d0/game/src/main/kotlin/world/gregs/voidps/world/interact/entity/combat/hit/Hit.kt#L19) and [Damage](https://github.com/GregHib/void/blob/a4af3f90fdc33c890935abc9531f903e06b1a6d0/game/src/main/kotlin/world/gregs/voidps/world/interact/entity/combat/hit/Damage.kt#L27):
 
 ### Hit
 
