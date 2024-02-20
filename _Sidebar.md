@@ -20,3 +20,4 @@
   * [Combat Lifecycle](./combat-lifecycle)
 * [Drops](./drops)
 * [Queues](./queues)
+* [Instances](./instances)
