@@ -3,7 +3,7 @@
 1. Checkout https://github.com/GregHib/void-client in IntelliJ
 2. `Project Structure | Artifacts | Add | Jar` -> From Modules with Dependencies
 3. Set Main Class: Loader
-4. Change MANIFEST.MF directory to ./void-client/ (default will be ./void-client/client/src)
+4. Change MANIFEST.MF directory to `./void-client/` (default will be `./void-client/client/src`)
 5. OK
 6. File | Build | Artifacts | void-client:jar | build
 
