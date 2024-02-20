@@ -47,6 +47,39 @@ Player Data includes:
 
 As Void is not currently hosted online and have other people playing it suppliments players with a number of bot controlled players to make the world feel more alive and active even when playing offline and locally.
 
+
+## Finding players
+
+Most code used throughout the game will already have access to the Player in question, in the situations where one player needs to find or reference another player they can be searched for in the worlds list of [`Players`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/player/Players.kt#L9).
+
+The `Players` list can be accessed from any script using:
+
+```kotlin
+val players: Players by inject()
+```
+
+Or from any function using:
+
+```kotlin
+val players: Players = get()
+```
+
+You can search for a player by name, index, `Tile` or `Zone`:
+
+```kotlin
+val player = players.get(42) // Get player at an index
+
+val player = players.get("Cow31337Killer") // Get a specific player by name
+
+val playersUnder = players[Tile(3200, 3200)] // Get all players under a tile
+
+val playersNearby = players[Zone(402, 403)] // Get all players in 8x8 area
+```
+
+## Adding players
+
+There should be no need to add new players as it is already handled by the LoginServer, if you do happen to need access, see [PlayerAccountLoader](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/PlayerAccountLoader.kt).
+
 # Non-Player Characters
 
 # Game Objects
