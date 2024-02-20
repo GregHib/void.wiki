@@ -18,7 +18,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Entities](entities)
 * [Definitions and Config files](definitions)
 * [Variables](character-variables)
-* [Events](identifying-entities)
+* [Events](events)
 * [Dialogues](dialogues)
 * [Clocks](clocks)
 * [Timers](timers)
