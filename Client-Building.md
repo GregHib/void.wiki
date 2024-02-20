@@ -7,7 +7,7 @@
 5. OK
 6. File | Build | Artifacts | void-client:jar | build
 
-`void-client.jar` will be located in /out/artifacts/void_client_jar/
+`void-client.jar` will be located in `/out/artifacts/void_client_jar/`
 
 # Modify an existing 634 deob
 
