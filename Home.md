@@ -6,9 +6,14 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Playing the game](https://github.com/GregHib/void#quick-setup)
 * [Developer Setup](https://github.com/GregHib/void#development)
 
+# Guidelines
+
+* [Philosophy](philosophy)
+* [String Ids](string-identifiers)
+* [Contributing guidelines](https://github.com/GregHib/void/blob/main/CONTRIBUTING.md)
+
 # Writing your own content
 
-* [String Ids](string-identifiers)
 * [Variables](character-variables)
 * [Events](identifying-entities)
 * [Dialogues](dialogues)
@@ -21,7 +26,3 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Combat](combat-scripts)
   * [Combat lifecycle](combat-lifecycle)
 * [Monster Drops](drop-tables)
-
-# Contributing
-
-Please read through our [contributing guidelines](https://github.com/GregHib/void/blob/main/CONTRIBUTING.md).
