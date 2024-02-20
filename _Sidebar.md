@@ -6,7 +6,6 @@
 # Documentation
 * [Entity Ids](./identifying-entities)
 * [Events](./events)
-  * [Combat Lifecycle](./combat-lifecycle)
 * [Variables](./character-variables)
 * [Dialogues](./dialogues)
 * [Clocks](./clocks)
@@ -15,3 +14,5 @@
 * [Inventories](./inventories)
   * [Transactions](./transactions)
   * [Shops](./shops)
+* [Combat](./combat)
+  * [Combat Lifecycle](./combat-lifecycle)
