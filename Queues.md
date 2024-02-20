@@ -1,15 +1,17 @@
 Queues are a way of executing some code after a set amount of time, unlike [Timers](timers) a Queue only runs once. Some queues allow being paused by [delays](https://osrs-docs.com/docs/mechanics/delays/) which means they are often used in interface interactions where delays/suspending is required.
 
 There are 4 types of [Queues](https://github.com/GregHib/void/blob/a4af3f90fdc33c890935abc9531f903e06b1a6d0/engine/src/main/kotlin/world/gregs/voidps/engine/queue/ActionPriority.kt#L3): 
-* Weak - Removed by interuptions and String queues
-* Normal - Skipped if interface is open
-* Strong - Closes interfaces and cancels Weak actions
-* Soft - Closes interfaces and paused by suspensions but not by other queues
+* [Weak](#weak-queues) - Removed by interuptions and String queues
+* [Normal](#normal-queues) - Skipped if interface is open
+* [Strong](#strong-queues) - Closes interfaces and cancels Weak actions
+* [Soft](#soft-queues) - Closes interfaces and paused by suspensions but not by other queues
 
 > [!NOTE]
 > Read more details about queues and how they work on [osrs-docs/queues](https://osrs-docs.com/docs/mechanics/queues/).
 
 Queues are easy enough to start and can be started on any [Character](entities), they only require a unique name and an initial delay in ticks:
+
+## Normal queues
 
 Normal queues are for regular, do something in a few ticks or do something suspendable now
 ```kotlin
@@ -17,6 +19,9 @@ player.queue("welcome") {
         statement("Welcome to Lumbridge! To get more help, simply click on the Lumbridge Guide or one of the Tutors - these can be found by looking for the question mark icon on your minimap. If you find you are lost at any time, look for a signpost or use the Lumbridge Home Teleport spell.")
     }
 ```
+
+## Weak queues
+
 Weak queues are often used for item-on-item interactions and other interruptable skills
 ```kotlin
 player.weakQueue("cast_silver", 3) {
@@ -26,6 +31,8 @@ player.weakQueue("cast_silver", 3) {
 }
 ```
 
+## Strong queues
+
 Strong queues are mainly used for non-interruptable events such as [Hits](combat-scripts#calculations), emotes and dieing:
 
 ```kotlin
@@ -34,6 +41,8 @@ player.strongQueue("lumbridge_flag") {
     player.playAnimation("lumbridge_flag_raise")
 }
 ```
+
+## Soft queues
 
 Soft queues are used for things that have to happen and nothing short of death will stop them.
 ```kotlin
