@@ -82,6 +82,20 @@ val playersNearby = players[Zone(402, 403)] // Get all players in 8x8 area
 
 There should be no need to add new players as it is already handled by the LoginServer, if you do happen to need access, see [PlayerAccountLoader](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/PlayerAccountLoader.kt).
 
+## Events
+
+Scripts can execute code when players are added and removed with the spawn and despawn functions:
+
+```kotlin
+playerSpawn { player ->
+    player.message("Welcome to Void.", ChatType.Welcome)
+}
+
+playerDespawn { player ->
+    player.cancelQuickPrayers()
+}
+```
+
 # Non-Player Characters
 
 NPCs are characters in the game for [Players](#players) to interact with, talk to for quests, information or [shops](shops), and fight in [combat](combat-scripts) although these are typically referred to as Monsters.
@@ -132,6 +146,20 @@ val npcsUnder = npcs[Tile(3200, 3200)] // Get all npcs under a tile
 val npcsNearby = npcs[Zone(402, 403)] // Get all npcs in 8x8 area
 ```
 
+## Events
+
+Scripts can execute code when npcs are added and removed with the spawn and despawn functions:
+
+```kotlin
+npcSpawn("cow*") { npc ->
+    npc.softTimers.start("eat_grass")
+}
+
+npcDespawn { npc ->
+    npc.softTimers.stopAll()
+}
+```
+
 # Game Objects
 
 Game objects make up the entire game world from scenery rocks on the floor, to castle walls and trees there are over 3.5 million game objects across the world. The majority of objects are inactive and never change, other objects are active and can be interacted with by [Players](#players).
@@ -146,7 +174,6 @@ Due to the shear number of objects in the world they are stored with little info
 | [Definition](definitions) | Definition data about this particular type of object. |
 | [Shape](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/ObjectShape.kt) | The type of object, used for layering and interaction path finding. |
 | Rotation | A number between 0-3 which represents the direction the object is facing. |
-
 
 
 Objects are all stored in the [`GameObjects`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/GameObjects.kt) map which can be access from scripts with:
@@ -176,7 +203,6 @@ val gameObject = objects.getShape(tile, ObjectShape.WALL_CORNER) // Get specific
 
 val gameObject = objects.getLayer(tile, ObjectLayer.WALL_DECORATION) // Get specific object by layer
 ```
-
 
 ## Adding objects
 
@@ -216,3 +242,59 @@ objectOperate("Slash", "web*") {
 
 Floor items are items that are either spawned with `item-spawns.yml`, [dropped](drop-tables) by [Monsters](#npcs) or by other [Players](#players). They can be picked up to move them into a [Players](#players) [Inventory](inventories).
 
+An item that is dropped will only be shown to the person it was dropped by/for and after `revealTicks` it will be shown to all [Players](#players), `disappearTicks` after that it will be permenantly deleted from the world.
+
+| Data | Description |
+|---|---|
+| Id | The type of item as a [String identifier](string-identifiers). |
+| Amount | The amount of the item in this [stack](inventories#item-stack-behaviour). |
+| [Definition](definitions) | Definition data about this particular type of item. |
+| Tile | The position of the item represented as an x, y, level coordinate. |
+| Reveal ticks | Number of ticks before an item is made public for everyone. |
+| Disappear ticks | Number of ticks before the item is permenantly deleted. |
+| Owner | The original owner of the item. |
+| [Events](events) | Updates sent about the item to other systems. |
+
+
+Much the same as other entities, `FloorItems` contains and can be used to control all the floor items in the world, it can be accessed from scripts with:
+
+```kotlin
+val floorItems: FloorItems by inject()
+```
+
+Or in functions with:
+
+```kotlin
+val floorItems: FloorItems = get()
+```
+
+## Find floor items
+
+Floor items can be found searched for by `Tile` or `Zone`:
+
+```kotlin
+val itemsUnder = floorItems[Tile(3200, 3200)] // Get all items on a tile
+
+val itemsNearby = floorItems[Zone(402, 403)] // Get all items in 8x8 area
+```
+
+## Add floor items
+
+Items can be spawned onto the floor with:
+
+```kotlin
+val floorItem = floorItems.add(tile, "ashes", revealTicks = 90, disappearTicks = 60)
+```
+
+> [!NOTE]
+> Reoccuring floor items should be added to `item-spawns.yml`
+
+## Remove floor items
+
+Floor items can also be removed with:
+
+```kotlin
+npcFloorItemOperate("Take") {
+    floorItems.remove(target)
+}
+```
