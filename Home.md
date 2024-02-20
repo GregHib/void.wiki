@@ -30,6 +30,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Monster Drops](drop-tables)
 * [Queues](queues)
 * [Instances](instances)
+* [Hunt Modes](hunt-modes)
 
 # Guides
 
