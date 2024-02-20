@@ -21,3 +21,4 @@
 * [Drops](./drops)
 * [Queues](./queues)
 * [Instances](./instances)
+* [Hunt Modes](./hunt-modes)
