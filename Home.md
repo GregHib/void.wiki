@@ -28,6 +28,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Combat](combat-scripts)
   * [Combat lifecycle](combat-lifecycle)
 * [Monster Drops](drop-tables)
+* [Queues](queues)
 
 # Guides
 
