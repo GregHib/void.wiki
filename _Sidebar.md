@@ -4,7 +4,7 @@
 * [Troubleshooting](./troubleshooting)
 * [Philosophy](./philosophy)
 # Documentation
-* [Entity Ids](./identifying-entities)
+* [String Ids](./string-identifiers)
 * [Events](./events)
 * [Variables](./character-variables)
 * [Dialogues](./dialogues)
