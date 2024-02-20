@@ -8,6 +8,7 @@
 * [Entities](./entities)
 * [Events](./events)
 * [Variables](./character-variables)
+* [Definitions](./definitions)
 * [Dialogues](./dialogues)
 * [Clocks](./clocks)
 * [Timers](./timers)
