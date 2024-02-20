@@ -8,7 +8,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 # Writing your own content
 
-* [Entity Ids](identifying-entities)
+* [String Ids](string-identifiers)
 * [Variables](character-variables)
 * [Events](identifying-entities)
 * [Dialogues](dialogues)
