@@ -270,11 +270,16 @@ val obj = objects.add("fire", tile, shape = ObjectShape.CENTRE_PIECE_STRAIGHT, r
 ```
 > [!WARNING]
 > Adding a object will override existing objects with the same `ObjectLayer`.
-> Permenant changes should be added to `object-spawns.yaml` to be spawned every time the world loads.
+
+Permanent changes should be added to [`/data/spawns/object-spawns.yaml`](https://github.com/GregHib/void/blob/main/data/spawns/object-spawns.yml) to be spawned every time the world loads:
+
+```yaml
+- { id: crate, x: 3081, y: 3488, type: 10, rotation: 1 }
+```
 
 ## Removing objects
 
-Objects can also be removed temporarily or permenantly
+Objects can also be removed temporarily or permanently
 
 ```kotlin
 objectOperate("Pick", "wheat") {
@@ -285,7 +290,7 @@ objectOperate("Pick", "wheat") {
 
 ## Replacing objects
 
-One object can also be replaced with another temporarily or permenantly
+One object can also be replaced with another temporarily or permanently
 
 ```kotlin
 objectOperate("Slash", "web*") {
@@ -298,7 +303,7 @@ objectOperate("Slash", "web*") {
 
 Floor items are items that are either spawned with `item-spawns.yml`, [dropped](drop-tables) by [Monsters](#npcs) or by other [Players](#players). They can be picked up to move them into a [Players](#players) [Inventory](inventories).
 
-An item that is dropped will only be shown to the person it was dropped by/for and after `revealTicks` it will be shown to all [Players](#players), `disappearTicks` after that it will be permenantly deleted from the world.
+An item that is dropped will only be shown to the person it was dropped by/for and after `revealTicks` it will be shown to all [Players](#players), `disappearTicks` after that it will be permanently deleted from the world.
 
 | Data | Description |
 |---|---|
@@ -307,7 +312,7 @@ An item that is dropped will only be shown to the person it was dropped by/for a
 | [Definition](definitions) | Definition data about this particular type of item. |
 | Tile | The position of the item represented as an x, y, level coordinate. |
 | Reveal ticks | Number of ticks before an item is made public for everyone. |
-| Disappear ticks | Number of ticks before the item is permenantly deleted. |
+| Disappear ticks | Number of ticks before the item is permanently deleted. |
 | Owner | The original owner of the item. |
 | [Events](events) | Updates sent about the item to other systems. |
 
