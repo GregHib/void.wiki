@@ -32,7 +32,12 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Queues](queues)
 * [Instances](instances)
 * [Hunt Modes](hunt-modes)
+
+TODO:
 * Movement Modes
+* Degrading
+* Charges
+* Scripts
 
 # Guides
 
