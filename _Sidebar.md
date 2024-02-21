@@ -5,6 +5,7 @@
 * [Philosophy](./philosophy)
 * [String Ids](./string-identifiers)
 # Documentation
+* [Scripts](./scripts)
 * [Entities](./entities)
 * [Events](./events)
 * [Variables](./character-variables)
