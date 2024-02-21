@@ -1,4 +1,4 @@
-A lot of [Entities](entities) are interactable, allowing other entities to perform actions on them like Talk-to, Follow, Attack, Trade etc... [Interact]() is a [Movement Mode](movement-mode) which moves a character in range of a target entity before performing an interaction.
+A lot of [Entities](entities) are interactable, allowing other entities to perform actions on them like Talk-to, Follow, Attack, Trade etc... [Interact](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/mode/interact/Interact.kt) is a [Movement Mode](movement-mode) which moves a character in range of a target entity before performing an interaction.
 
 ```kotlin
 val interaction = FloorItemOption(player, floorItem, "Light")
@@ -20,15 +20,15 @@ There are many types of interactions:
 
 | Interaction | Description |
 |---|---|
-| `InterfaceOption` | Clicking [Interfaces](interfaces) or Item . |
-| `Command` | A command typed into the client console. |
-| `ItemOn...` | Using an item on a type of [Entity](entities). |
-| `NPCOption` | An option on an [NPC](entities#npcs). |
-| `PlayerOption` | An option on a [Player](entities#players). |
-| `FloorItemOption` | An option on a [Floor item](entities#floor-items). |
-| `ObjectOption` | An option on a [Game object](entities#game-objects). |
-| `CombatInteraction` | In [combat](combat-scripts) with a target. |
-| `InventoryOption` | An option on an [Inventory item](inventories) on an Interface. |
+| [`InterfaceOption`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/ui/InterfaceOption.kt) | Clicking [Interfaces](interfaces) or Item . |
+| [`Command`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/ui/event/Command.kt) | A command typed into the client console. |
+| [`ItemOn...`](https://github.com/GregHib/void/tree/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/ui/interact) | Using an item on a type of [Entity](entities). |
+| [`NPCOption`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/npc/NPCOption.kt) | An option on an [NPC](entities#npcs). |
+| [`PlayerOption`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/player/PlayerOption.kt) | An option on a [Player](entities#players). |
+| [`FloorItemOption`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/item/floor/FloorItemOption.kt) | An option on a [Floor item](entities#floor-items). |
+| [`ObjectOption`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/ObjectOption.kt) | An option on a [Game object](entities#game-objects). |
+| [`CombatInteraction`](https://github.com/GregHib/void/blob/main/game/src/main/kotlin/world/gregs/voidps/world/interact/entity/combat/CombatInteraction.kt) | In [combat](combat-scripts) with a target. |
+| [`InventoryOption`](https://github.com/GregHib/void/blob/main/game/src/main/kotlin/world/gregs/voidps/world/interact/entity/player/equip/InventoryOption.kt) | An option on an [Inventory item](inventories) on an Interface. |
 
 ## Entity interactions
 
