@@ -171,7 +171,7 @@ One off npc spawns can be added using NPCs:
 val cow = npcs.add("cow_brown", Tile(3200, 3200), Direction.NORTH)
 ```
 
-Where permanent npcs and respawning monsters should be added to `npc-spawns.yml`
+Where permanent npcs and respawning monsters should be added to [`/data/spawns/npc-spawns.yml`](https://github.com/GregHib/void/blob/main/data/spawns/npc-spawns.yml)
 
 ```yaml
 - { id: cow_brown, x: 2921, y: 3287 }
@@ -342,8 +342,11 @@ Items can be spawned onto the floor with:
 val floorItem = floorItems.add(tile, "ashes", revealTicks = 90, disappearTicks = 60)
 ```
 
-> [!NOTE]
-> Reoccuring floor items should be added to `item-spawns.yml`
+Reoccuring floor items should be added to [`/data/spawns/item-spawns.yml`](https://github.com/GregHib/void/blob/main/data/spawns/item-spawns.yml):
+
+```yaml
+- { id: spade, x: 1951, y: 4964, delay: 100, members: true }
+```
 
 ## Remove floor items
 
