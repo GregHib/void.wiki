@@ -103,10 +103,15 @@ playerDespawn { player ->
 
 ## Player options
 
+[Scripts](scripts) can subscribe to player options with:
 
 ```kotlin
-
+playerOperate("Req Assist") {
+}
 ```
+
+> [!TIP]
+> See [interactions](interactions) for more info including the difference between operate and approach interactions.
 
 # Non-Player Characters
 
@@ -158,19 +163,58 @@ val npcsUnder = npcs[Tile(3200, 3200)] // Get all npcs under a tile
 val npcsNearby = npcs[Zone(402, 403)] // Get all npcs in 8x8 area
 ```
 
-## Events
+## Adding NPCs
 
-Scripts can execute code when npcs are added and removed with the spawn and despawn functions:
+One off npc spawns can be added using NPCs:
+
+```kotlin
+val cow = npcs.add("cow_brown", Tile(3200, 3200), Direction.NORTH)
+```
+
+Where permanent npcs and respawning monsters should be added to `npc-spawns.yml`
+
+```yaml
+- { id: cow_brown, x: 2921, y: 3287 }
+```
+
+[Scripts](scripts) can subscribe to npc spawns with:
 
 ```kotlin
 npcSpawn("cow*") { npc ->
     npc.softTimers.start("eat_grass")
 }
+```
 
+## Removing NPCs
+
+NPCs can be removed easily with:
+
+```kotlin
+npcs.remove(cow)
+```
+
+And [Scripts](scripts) can subscribe to despawns using:
+
+```kotlin
 npcDespawn { npc ->
     npc.softTimers.stopAll()
 }
 ```
+
+## NPC options
+
+NPC [interactions](interaction) can be subscribed to as well:
+
+```kotlin
+npcApproach("Talk-to", "banker*") {
+}
+npcOperate("Talk-to", "zeke") {
+}
+```
+
+> [!TIP]
+> See [interactions](interactions) for more info including the difference between operate and approach interactions.
+
 
 # Game Objects
 
