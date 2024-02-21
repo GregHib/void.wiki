@@ -41,7 +41,7 @@ As the transaction wasn't successful nothing will have changed, `backpack` will 
 
 ## Operations
 
-Much like [inventory helper functions](inventories#inventory-modifications) there are a lot of different types of ways of modifying an inventory. Every operation used during a transaction is only applied if all operations are successful, and each individual change made to an inventory is tracked.
+Much like [inventory helper functions](inventories#inventory-modifications) there are a lot of different ways of modifying an inventory. Every operation used during a transaction is only applied if all operations are successful, and each individual change made to an inventory is tracked.
 
 > [!NOTE]
 > See the full list of operations with descriptions in [`/inv/transact/operation`](https://github.com/GregHib/void/tree/main/engine/src/main/kotlin/world/gregs/voidps/engine/inv/transact/operation).
