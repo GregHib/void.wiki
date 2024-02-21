@@ -113,7 +113,7 @@ playerOperate("Req Assist") {
 > [!TIP]
 > See [interactions](interactions) for more info including the difference between operate and approach interactions.
 
-# Non-Player Characters
+# NPCs
 
 NPCs are characters in the game for [Players](#players) to interact with, talk to for quests, information or [shops](shops), and fight in [combat](combat-scripts) although these are typically referred to as Monsters.
 
