@@ -82,18 +82,30 @@ val playersNearby = players[Zone(402, 403)] // Get all players in 8x8 area
 
 There should be no need to add new players as it is already handled by the LoginServer, if you do happen to need access, see [PlayerAccountLoader](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/PlayerAccountLoader.kt).
 
-## Events
-
-Scripts can execute code when players are added and removed with the spawn and despawn functions:
-
+You can subscribe to new players being spawned with:
 ```kotlin
 playerSpawn { player ->
     player.message("Welcome to Void.", ChatType.Welcome)
 }
+```
 
+## Removing players
+
+Again for most situations removing players is already handled, `player.logout()` is enough for other scenarios. 
+
+You can subscribe to removed players with:
+
+```kotlin
 playerDespawn { player ->
     player.cancelQuickPrayers()
 }
+```
+
+## Player options
+
+
+```kotlin
+
 ```
 
 # Non-Player Characters
