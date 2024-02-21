@@ -15,6 +15,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 # Writing your own content
 
+* [Scripts](scripts)
 * [Entities](entities)
 * [Definitions and Config files](definitions)
 * [Variables](character-variables)
@@ -32,11 +33,11 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Queues](queues)
 * [Instances](instances)
 * [Hunt Modes](hunt-modes)
+* [Interactions](interaction)
 
 TODO:
 * Movement Modes
 * Degrading/Charges
-* Scripts
 
 # Guides
 
