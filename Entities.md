@@ -334,7 +334,7 @@ val itemsUnder = floorItems[Tile(3200, 3200)] // Get all items on a tile
 val itemsNearby = floorItems[Zone(402, 403)] // Get all items in 8x8 area
 ```
 
-## Add floor items
+## Adding floor items
 
 Items can be spawned onto the floor with:
 
@@ -348,7 +348,7 @@ Reoccuring floor items should be added to [`/data/spawns/item-spawns.yml`](https
 - { id: spade, x: 1951, y: 4964, delay: 100, members: true }
 ```
 
-## Remove floor items
+## Removing floor items
 
 Floor items can also be removed with:
 
