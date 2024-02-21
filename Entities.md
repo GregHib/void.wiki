@@ -362,3 +362,27 @@ npcFloorItemOperate("Take") {
     floorItems.remove(target)
 }
 ```
+
+# World
+Although only an entity due to technicality the World also has a number of operations the same as other entities.
+
+World spawn and despawn are called on server startup and shutdown:
+
+```kotlin
+worldSpawn {
+}
+
+worldDespawn {
+}
+```
+
+And world timers work the same as other entities:
+
+```kotlin
+worldTimerStart("timer_name") {
+}
+worldTimerTick("timer_name") {
+}
+worldTimerStop("timer_name") {
+}
+```
