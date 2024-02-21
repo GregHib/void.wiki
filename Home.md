@@ -41,5 +41,10 @@ TODO:
 
 # Guides
 
+* [Creating a Script](https://github.com/GregHib/void/wiki/scripts#creating-a-script)
+* [Adding an npc](entities#adding-npcs)
+* [Adding an object](entities#adding-object)
+* [Adding a item spawn](entities#adding-floor-items)
 * [Build your own client](client-building)
 * [Build your own cache](cache-building)
+* [Adding a shop](shops#adding-default-shops)
