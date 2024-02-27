@@ -41,6 +41,7 @@ TODO:
 
 # Guides
 
+* [How do I make myself admin?](player-rights#modifying-rights)
 * [Creating a Script](https://github.com/GregHib/void/wiki/scripts#creating-a-script)
 * [Adding an npc](entities#adding-npcs)
 * [Adding an object](entities#adding-object)
