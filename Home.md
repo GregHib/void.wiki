@@ -38,6 +38,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 TODO:
 * Movement Modes
 * Degrading/Charges
+* Sounds
 
 # Guides
 
