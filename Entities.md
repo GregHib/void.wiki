@@ -46,7 +46,7 @@ Player Data includes:
 
 ## Bots
 
-As Void is not currently hosted online and have other people playing it suppliments players with a number of bot controlled players to make the world feel more alive and active even when playing offline and locally.
+As Void is not currently hosted online and have other people playing it supplements players with a number of bot controlled players to make the world feel more alive and active even when playing offline and locally.
 
 
 ## Finding players
@@ -126,7 +126,6 @@ While NPCs have a lot of similarities with [Players](#players) as both are [`Cha
 | Tile | The current position of the npc represented as an x, y, level coordinate. |
 | Levels | Fixed levels used in [Combat calculations](combat-scripts). |
 | Mode | The npcs current style of movement. |
-| [Events](events) | Updates sent about the npc to other systems. |
 | [Definition](definitions) | Definition data about this particular type of npc. |
 | [ActionQueue](queues) | List of [Queues](queues) currently in progress for the npc. |
 | [Soft Timer](timers) | The one [Timer](timers) that is currently counting down for the npc. |
@@ -313,7 +312,6 @@ An item that is dropped will only be shown to the person it was dropped by/for a
 | Reveal ticks | Number of ticks before an item is made public for everyone. |
 | Disappear ticks | Number of ticks before the item is permanently deleted. |
 | Owner | The original owner of the item. |
-| [Events](events) | Updates sent about the item to other systems. |
 
 
 Much the same as other entities, `FloorItems` contains and can be used to control all the floor items in the world, it can be accessed from scripts with:
