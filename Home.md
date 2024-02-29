@@ -40,7 +40,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Instances](instances)
 * [Hunt Modes](hunt-modes)
 * [Events](events)
-* Degrading
+* Item Charges & Degrading
 * Movement Modes
 
 # Guides
