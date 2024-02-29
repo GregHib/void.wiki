@@ -40,8 +40,8 @@ Player Data includes:
 | [Interfaces](interfaces) | All the [Interfaces](interfaces) the player's Client currently has opened. |
 | Collision | Strategy for how the player can move about the game world. |
 | [ActionQueue](queues) | List of [Queues](queues) currently in progress for the player. |
-| [Soft Timer](timers) | [Timers](timers) that are current counting down for the player. |
-| [Timers](timers) | Pausable [Timer](timers) that is counting down for the player. |
+| [Soft Timer](timers) | [Timers](timers) that are always counting down for the player. |
+| [Timers](timers) | Pausable [Timers](timers) that are counting down for the player. |
 | Steps | List of tiles the player plans on walking to in the future. |
 
 
