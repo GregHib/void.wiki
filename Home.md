@@ -18,6 +18,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 ### Basic concepts
 * [Scripts](scripts)
 * [Entities](entities)
+* [Interactions](interaction)
 * [Interfaces](interfaces)
 * [Dialogues](dialogues)
 * [Inventories](inventories)
@@ -26,7 +27,6 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Definitions and Config files](definitions)
 
 ### Data
-* [Interactions](interaction)
 * [Variables](character-variables)
 * [Clocks](clocks)
 * [Timers](timers)
