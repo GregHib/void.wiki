@@ -35,7 +35,6 @@ Player Data includes:
 | Mode | The players current style of movement. |
 | Visuals | The players general appearance. |
 | Instructions | Instructions send by the Client or Bot controller. |
-| [Events](events) | Updates sent about the player to other systems. |
 | Options | Possible interactions other entities can have with this player. |
 | [Interfaces](interfaces) | All the [Interfaces](interfaces) the player's Client currently has opened. |
 | Collision | Strategy for how the player can move about the game world. |
