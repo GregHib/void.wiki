@@ -6,9 +6,9 @@ An event typically follows the following structure
 data class TestEvent(val message: String) : Events
 ```
 
-Event instances are created for one-time use and can be emitted using any entities [Events](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/event/Events.kt) class. Any type of event can be emitted to any entity.
+Event instances are created for one-time use and can be emitted using any entity. Any type of event can be emitted to any entity.
 ```kotlin
-entity.events.emit(TestEvent("Hello World!"))
+entity.emit(TestEvent("Hello World!"))
 ```
 
 # Subscribing
