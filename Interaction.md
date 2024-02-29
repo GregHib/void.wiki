@@ -72,6 +72,20 @@ inventoryItem("Rub", "amulet_of_glory_#", "inventory") {
 }
 ```
 
+### Operation Arrival
+
+Most cases you'll want to wait until the player is right next to the target before interaction. 
+
+- todo pic
+
+However when an interaction pops up an [interfaces](interfaces) to begin with interactions should start sooner by specifying `arrive = false` in the interaction parameters:
+
+```kotlin
+itemOnObjectOperate("*_mould", "furnace*", arrive = false) {
+    player.open("make_mould${if (World.members) "_slayer" else ""}")
+}
+```
+
 ## Wildcards
 
 When interacting with entities often times you'll want to write code to interact with more than one at a time, for example bankers all have the same [dialogues](dialogues) so instead of writing an npc approach script for `banker_al_kharid`, `banker_zanaris`, `banker_shilo_village` etc.. individually you can write one script with a [wildcard character](https://support.microsoft.com/en-gb/office/examples-of-wildcard-characters-939e153f-bd30-47e4-a763-61897c87b3f4) to match a pattern.
