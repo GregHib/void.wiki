@@ -15,6 +15,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 # Writing your own content
 
+### Basic concepts
 * [Scripts](scripts)
 * [Entities](entities)
 * [Interfaces](interfaces)
@@ -23,23 +24,24 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
   * [Transactions](transactions)
   * [Adding shops](shops)
 * [Definitions and Config files](definitions)
-* [Events](events)
-* Tracking
-  * [Variables](character-variables)
-  * [Clocks](clocks)
-  * [Timers](timers)
+
+### Data
+* [Interactions](interaction)
+* [Variables](character-variables)
+* [Clocks](clocks)
+* [Timers](timers)
+* Sounds
+
+### Advanced concepts
+* [Queues](queues)
 * [Combat](combat-scripts)
   * [Combat lifecycle](combat-lifecycle)
 * [Monster Drops](drop-tables)
-* [Queues](queues)
 * [Instances](instances)
 * [Hunt Modes](hunt-modes)
-* [Interactions](interaction)
-
-TODO:
+* [Events](events)
+* Degrading
 * Movement Modes
-* Degrading/Charges
-* Sounds
 
 # Guides
 
