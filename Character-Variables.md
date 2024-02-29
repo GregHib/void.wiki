@@ -39,6 +39,8 @@ Variables which a player has often need to be sent to the client to change somet
 * varc - Client Variable
 * varcstr - Client String Variable
 
+Any variables which need storing but don't have a known id should be stored in `variables-custom.yml`
+
 For more details read [Runelites page on the subject](https://github.com/runelite/runelite/wiki/VarPlayers,-VarBits,-and-VarClients)
 
 These variables will need specifiying in the relevant `variables-` yaml file in [./data/definitions/](https://github.com/GregHib/void/tree/main/data/definitions). Along with their id and type.
@@ -54,5 +56,3 @@ cooks_assistant:      # The string name of the variable
     started: 1
     completed: 2
 ```
-
-Any variables which need storing but don't have a known id should be stored in `variables-custom.yml`
