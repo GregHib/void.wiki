@@ -1,4 +1,4 @@
-[Kotlin Scripts](https://kotlinlang.org/docs/custom-script-deps-tutorial.html), `.kts` files, are the starting point for quickly and easily writing content in Void. They remove the hassle of creating classes and functions, and connecting them up with the rest of the game server code.
+[Kotlin Scripts](https://kotlinlang.org/docs/custom-script-deps-tutorial.html), `.kts` files, are the starting point for quickly and easily writing content in Void. They remove the hassle of creating classes, functions and connecting them up with the rest of the game server code.
 
 All scripts belong in the `game` module under `world.gregs.voidps.world` (unless otherwise specified in `game.properties`)
 
