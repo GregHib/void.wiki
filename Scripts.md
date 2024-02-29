@@ -36,7 +36,7 @@ playerSpawn { player ->
 or adding a boost when consuming an item use `consume`:
 
 ```kotlin
-consume("cup_of_tea") { player: Player ->
+consume("cup_of_tea") { player ->
     player.levels.boost(Skill.Attack, 3)
 }
 ```
