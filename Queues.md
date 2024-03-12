@@ -33,7 +33,7 @@ player.weakQueue("cast_silver", 3) {
 
 ## Strong queues
 
-Strong queues are mainly used for non-interruptable events such as [Hits](combat-scripts#calculations), emotes and dieing:
+Strong queues are mainly used for non-interruptable events such as [Hits](combat-scripts#calculations), emotes and dying:
 
 ```kotlin
 player.strongQueue("lumbridge_flag") {
