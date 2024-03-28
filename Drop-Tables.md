@@ -30,6 +30,9 @@ chicken_drop_table:             # Name of the table
       drops:
         - id: clue_scroll_easy  # Drop easy clue scroll if lands on 1 (0.3% chance)
           chance: 1
+          variable: easy_clue   # A variable to check
+          equals: false         # Check if the variable is equal to this
+          default: false        # The default value of the variable if it's not set on the player
 ```
 
 ## Types
