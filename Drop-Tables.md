@@ -59,7 +59,7 @@ cow_guaranteed_table:
 Most tables however roll a random number between 0 and `roll` and select the first drop in the list that the cumulative `chance` is within.
 
 For example take this table:
-```kotlin
+```yaml
 talisman_drop_table:
   roll: 70
   drops:
