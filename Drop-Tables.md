@@ -137,4 +137,53 @@ king_black_dragon:
   race: dragon
   examine: "One of the biggest, meanest dragons around."
 ```
+# Converting from wiki
+
+Drop tables can be converted from the osrs and rs3 wiki pages (with [some exceptions] [1]) using [DropTableConverter.kt](https://github.com/GregHib/void/blob/main/tools/src/main/kotlin/world/gregs/voidps/tools/convert/DropTableConverter.kt).
+
+Find the drops section of an npcs wiki page, in this example we'll use [Dark wizards](https://oldschool.runescape.wiki/w/Dark_wizard#Level_7_and_11_drops).
+
+Clicking on "edit source" will reveal the underlying [Wikitext](https://en.wikipedia.org/wiki/Help:Wikitext):
+
+![image](https://github.com/GregHib/void/assets/5911414/18ec004a-badb-45b1-a4e2-3a5d7d7ecca5)
+
+Copy and paste the wikitext into and run the DropTableConverter
+
+![image](https://github.com/GregHib/void/assets/5911414/0cf38ad8-b0d9-4468-824f-d63c52211727)
+
+The converter will print out the drop table in YAML with the quanities and rarities converted
+
+```yaml
+drop_table:
+  roll: 128
+  drops:
+    - id: nature_rune
+      chance: 7
+      amount: 4
+    - id: chaos_rune
+      chance: 6
+      amount: 5
+    - id: mind_rune
+      chance: 3
+      amount: 10
+    - id: body_rune
+      chance: 3
+      amount: 10
+    - id: mind_rune
+      chance: 2
+      amount: 18
+    - id: body_rune
+      chance: 2
+      amount: 18
+    - id: blood_rune
+      chance: 2
+      amount: 2
+      members: true
+    - id: cosmic_rune
+      amount: 2
+    - id: law_rune
+      amount: 3
+```
+
+[1]: While the converter can handle some 
 
