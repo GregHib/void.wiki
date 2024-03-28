@@ -24,6 +24,7 @@ chicken_drop_table:             # Name of the table
         - id: feather
           amount: 10-15         # Drop between 10 and 15 feathers if roll lands between 64-96 (25% chance)
           chance: 32
+          members: true         # Only drop on members worlds
       # Drop nothing if roll lands between 96-128 (25% chance)
     # Nested sub-table for rare drop
     - roll: 300                 # Roll between 1-300
@@ -82,7 +83,7 @@ talisman_drop_table:
 > Drops chances should never exceed the tables `roll` as that could mistakenly give some drops a 0% chance.
 
 
-### Nesting
+## Nesting
 
 Tables can also be drops themselves allowing for nesting and control over "groups" of drops.
 
@@ -100,6 +101,9 @@ giant_rat_drop_table:
           chance: 1
 ```
 
+## Variables
+
+Items can optionally have conditions for being dropped
 
 # Monster drops
 
