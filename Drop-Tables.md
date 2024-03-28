@@ -103,7 +103,23 @@ giant_rat_drop_table:
 
 ## Variables
 
-Items can optionally have conditions for being dropped
+Items can have optional conditions for being dropped by specifying a [variable](character-variables) and the value it should match
+
+```yaml
+drops:
+  - id: blood_rune
+    chance: 2
+    amount: 2
+    members: true                   # Spawn only on members worlds
+  - id: clue_scroll_elite
+    variable: elite_clue            # The variable to check
+    equals: false                   # The value to compare against equally
+    default: false                  # The default value if the variable is not set
+  - id: rats_paper
+    variable: what_lies_below_stage # The variable to check
+    within: 2-4                     # The range the variable value must be within (inclusive)
+    default: 0
+```
 
 # Monster drops
 
