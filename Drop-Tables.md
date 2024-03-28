@@ -139,7 +139,7 @@ king_black_dragon:
 ```
 # Converting from wiki
 
-Drop tables can be converted from the osrs and rs3 wiki pages (with [some exceptions] [1]) using [DropTableConverter.kt](https://github.com/GregHib/void/blob/main/tools/src/main/kotlin/world/gregs/voidps/tools/convert/DropTableConverter.kt).
+Drop tables can be converted from the osrs and rs3 wiki pages (with some [exceptions](#exceptions)) using [DropTableConverter.kt](https://github.com/GregHib/void/blob/main/tools/src/main/kotlin/world/gregs/voidps/tools/convert/DropTableConverter.kt).
 
 Find the drops section of an npcs wiki page, in this example we'll use [Dark wizards](https://oldschool.runescape.wiki/w/Dark_wizard#Level_7_and_11_drops).
 
@@ -185,5 +185,14 @@ drop_table:
       amount: 3
 ```
 
-[1]: While the converter can handle some 
+## Exceptions
 
+> [!CAUTION]
+> The converter does not verify if item ids are correct, so if the wiki has an item named "Wizard hat" it will be
+> converted to `wizard_hat` even though the `items.yml` id is `black_wizard_hat`.
+> Any incorrect ids will be printed out on server startup: `[ItemDrop] - Invalid drop id wizard_hat`.
+
+
+> [!WARNING]
+> The converter won't correctly convert most [variable conditions](#variables) such as drop limits, dynamic drop rates,
+> quest requirements or other exceptions. These will need to be added manually.
