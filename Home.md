@@ -42,6 +42,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Events](events)
 * Item Charges & Degrading
 * Movement Modes
+* [Database Storage](storage)
 
 # Guides
 
@@ -54,3 +55,5 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Build your own client](client-building)
 * [Build your own cache](cache-building)
 * [Adding a shop](shops#adding-default-shops)
+* [Save to PostgreSQL](storage#postgresql)
+* [Save to MySQL](storage#driver-support)
