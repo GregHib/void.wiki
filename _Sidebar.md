@@ -24,3 +24,4 @@
 * [Events](./events)
 * [Instances](./instances)
 * [Hunt Modes](./hunt-modes)
+* [Storage](./storage)
