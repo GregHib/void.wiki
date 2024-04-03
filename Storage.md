@@ -36,7 +36,7 @@ implementation("com.mysql:mysql-connector-j:8.3.0")
 Which will create `/game/build/distributions/void-dev.zip` for you to use.
 
 
-3. In `game.properties` set the driver class name 
+3. In `game.properties` set the driver class name and jdbc url (as well as login credentials)
 
 ```properties
 database_driver=com.mysql.jdbc.Driver
@@ -46,3 +46,4 @@ database_jdbc_url=jdbc:mysql://localhost:3306/game
 > [!TIP]
 > This information can be found by googling "mysql jdbc driver maven" and "mysql jdbc driver class name"
 
+Now when you run your game it will connect to the database specified in the JDBC url, load and store player data there.
