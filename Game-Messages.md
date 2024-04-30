@@ -220,3 +220,12 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `You hand your Shantay pass to the guard and pass through the gate.`, `You have started The Temple at Senntisten quest.` | [youtube](https://youtu.be/EMbozBewf04?si=DKViC_YH0v5blpYc&t=108)|
 |`You have recharged your Summoning points.` | [youtube](https://youtu.be/TKIKxekhrEk?si=ND2HKYs1PbBnA659&t=2)|
 | `You don't have any jewellery that the totem can recharge.` | [youtube](https://youtu.be/T9lD_ui9p9o?si=r1cKBUdzssTHFall&t=26)|
+
+
+## Coal bag
+| Message | Link |
+|---|---|
+| `You add the coal to your bag.`, `You withdraw some coal.` | [youtube](https://youtu.be/g7wkGrezwyo?si=vwiA_xj4Ws7SmAQT&t=35) |
+| `Your coal bag is already full.` | [youtube](https://youtu.be/i95enh-MZ4A?si=oy8rxtRoIAsZKYKb&t=97) |
+| `Your coal bag is empty.`, `Your coal bag has 3 pieces of coal in it.` | [youtube](https://youtu.be/MS7BbwnsnMQ?si=dGJmyEq6DoWZL6jD&t=304) |
+| `There is no coal in your bag to withdraw.` | [youtube](https://youtu.be/0-n-mEkMJJI?si=cjzDRT2478pKs1J8&t=15) |
