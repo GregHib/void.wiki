@@ -31,6 +31,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * [Clocks](clocks)
 * [Timers](timers)
 * Sounds
+* Teleports
 
 ### Advanced concepts
 * [Queues](queues)
@@ -43,6 +44,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * Item Charges & Degrading
 * Movement Modes
 * [Database Storage](storage)
+* Delta's
 
 # Guides
 
