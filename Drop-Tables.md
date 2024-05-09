@@ -103,8 +103,9 @@ giant_rat_drop_table:
         - id: giant_rat_bone
           chance: 1
 ```
+## Conditionals
 
-## Variables
+### Variables
 
 Items can have optional conditions for being dropped by specifying a [variable](character-variables) and the value it should match
 
@@ -124,7 +125,7 @@ drops:
     default: 0
 ```
 
-## Items
+### Items
 
 Drops can also have optional conditions if a player owns (has on them or in their bank) or does not own a particular item using the `owns` or `lacks` fields. 
 
