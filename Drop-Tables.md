@@ -121,6 +121,22 @@ drops:
     default: 0
 ```
 
+## Items
+
+Drops can also have optional conditions if a player owns (has on them or in their bank) or does not own a particular item using the `owns` or `lacks` fields. 
+
+```yaml
+drops:
+  - id: small_pouch
+    chance: 6
+    lacks: small_pouch   # Only drop if the player doesn't have a small pouch already
+  - id: medium_pouch
+    chance: 6
+    charges: 45
+    owns: small_pouch    # Only drop if player owns a small pouch
+    lacks: medium_pouch* # But not if the player owns any type of medium pouch (i.e. medium_pouch or medium_pouch_damaged)
+```
+
 # Monster drops
 
 You can specify a drop table for a monster simply by naming a table in either a `<npc_id>_drop_table`, or `<npc_race>_drop_table` format.
