@@ -5,35 +5,38 @@ Players are rewarded for killing monsters with Item that are dropped on the floo
 Drop tables are defined inside [`drops.yml`](https://github.com/GregHib/void/blob/main/data/spawns/drops.yml)
 
 ```yaml
-chicken_drop_table:             # Name of the table
-  type: all                     # How to pick from this table
-  drops:                        # List of potential drops
+chicken_drop_table:                       # Name of the table
+  type: all                               # How to pick from this table
+  drops:                                  # List of potential drops
     # Nested sub table for 100% drops
-    - type: all                 # Drop every item in this sub-table
+    - type: all                           # Drop every item in this sub-table
       # Default roll is 1
       drops:
-        - id: raw_chicken       # Default 100% chance to drop 1
+        - id: raw_chicken                 # Default 100% chance to drop 1
         - id: bones
     # Nested sub-table for main drop
-    - roll: 128                 # Roll a random number between 1-128
+    - roll: 128                           # Roll a random number between 1-128
       # Default type "first" stops after one drop
       drops:
         - id: feather
           amount: 5
-          chance: 64            # Drop 5 feathers if roll lands between 1-64 (50% chance)
+          chance: 64                      # Drop 5 feathers if roll lands between 1-64 (50% chance)
         - id: feather
-          amount: 10-15         # Drop between 10 and 15 feathers if roll lands between 64-96 (25% chance)
+          amount: 10-15                   # Drop between 10 and 15 feathers if roll lands between 64-96 (25% chance)
           chance: 32
-          members: true         # Only drop on members worlds
+          members: true                   # Only drop on members worlds
       # Drop nothing if roll lands between 96-128 (25% chance)
     # Nested sub-table for rare drop
-    - roll: 300                 # Roll between 1-300
+    - roll: 300                           # Roll between 1-300
       drops:
-        - id: clue_scroll_easy  # Drop easy clue scroll if lands on 1 (0.3% chance)
+        - id: clue_scroll_easy            # Drop easy clue scroll if lands on 1 (0.3% chance)
           chance: 1
-          variable: easy_clue   # A variable to check
-          equals: false         # Check if the variable is equal to this
-          default: false        # The default value of the variable if it's not set on the player
+          lacks: clue_scroll_easy*        # Drop only if player doesn't already own an easy clue scroll
+        - id: super_large_egg
+          chance: 1
+          variable: cooks_assistant_egg   # A variable to check
+          equals: false                   # Check if the variable is equal to this
+          default: false                  # The default value of the variable if it's not set on the player
 ```
 
 ## Types
