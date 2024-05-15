@@ -34,4 +34,4 @@ on<HuntFloorItem>({ it.id == "ash_cleaner" && mode == "ash_finder" }) { npc: NPC
 > Hunt events are: `HuntFloorItem`, `HuntNPC`, `HuntObject`, `HuntPlayer`
 
 > [!NOTE]
-> Read more about hunt modes #307
+> [Read more about hunt modes](https://github.com/GregHib/void/issues/307)
