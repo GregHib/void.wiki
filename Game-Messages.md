@@ -197,6 +197,7 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 |---|---|
 |`Your pouch is full.`, `You feel a powerful force take hold of you...`, `You bind the temple's power into Nature runes.`, `Your pouch has no essence left in it.`, `You need a hatchet to chop down this tree.`, `You do not have a hatchet that you have the Woodcutting level to use.` |[youtube](https://youtu.be/kesE3bv9uRA?si=Wyy_tJlL9WXhOiOu&t=35)|
 |`You fail to distract them enough to get past.`, `You are not agile enough to get through the gap.`, `Your pouch has decayed through use.`, `Can you repair my pouches?<br> I think they might be degrading.`, `A simple transfiguration spell should resolve that for<br>you.<br>Now leave me be!` | [youtube](https://youtu.be/BLfNqdkXgNw?si=VTJdWbi2pDDK1cTx&t=12) |
+| `Your pouch has decayed through use.` | [youtube](https://youtu.be/lbhjhyaQMZc?si=kRJAA_iiNSKJM-Ci&t=217) |
 
 # Farming
 | Message | Link |
