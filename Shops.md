@@ -39,3 +39,17 @@ Npcs with the `Trade` option will open shops listed in their npcs.yml automatica
 ```kotlin
 player.events.emit(OpenShop("zekes_superior_scimitars"))
 ```
+
+## General stores
+
+To add a general store which all players can see and most tradeable items can be sold to, simply make sure the container name ends with `general_store`. For example
+```yaml
+lumbridge_general_store:
+  id: 24
+  shop: true
+  defaults:
+    - empty_pot: 30
+    - jug: 10
+    - shears: 10
+    # etc...
+```
