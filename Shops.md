@@ -42,7 +42,8 @@ player.events.emit(OpenShop("zekes_superior_scimitars"))
 
 ## General stores
 
-To add a general store which all players can see and most tradeable items can be sold to, simply make sure the container name ends with `general_store`. For example
+To add a general store which all players can see and most tradable items can be sold to, simply make sure the container name ends with `general_store`, for example:
+
 ```yaml
 lumbridge_general_store:
   id: 24
