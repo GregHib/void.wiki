@@ -34,7 +34,7 @@ Spawn the shopkeep in the right place in npc-spawns.yml
 
 ## Opening a shop
 
-Shops can be opened by a player using the `OpenShop` event
+Npcs with the `Trade` option will open shops listed in their npcs.yml automatically however when opened via dialogue options the `OpenShop` event should be used:
 
 ```kotlin
 player.events.emit(OpenShop("zekes_superior_scimitars"))
