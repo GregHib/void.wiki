@@ -230,3 +230,12 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 | `Your coal bag is already full.` | [youtube](https://youtu.be/i95enh-MZ4A?si=oy8rxtRoIAsZKYKb&t=97) |
 | `Your coal bag is empty.`, `Your coal bag has 3 pieces of coal in it.` | [youtube](https://youtu.be/MS7BbwnsnMQ?si=dGJmyEq6DoWZL6jD&t=304) |
 | `There is no coal in your bag to withdraw.` | [youtube](https://youtu.be/0-n-mEkMJJI?si=cjzDRT2478pKs1J8&t=15) |
+
+
+## Agility
+
+
+| Message | Link |
+|---|---|
+| `The rope swing is being used at the moment.` | [youtube](https://www.youtube.com/watch?v=VDhirmRmsHo) |
+| `You walk carefully across the slippery log...`, `... and make it safely to the other side.`, `... but you lose your footing and fall into the water.`, `Something in the water bites you.` | [youtube](https://youtu.be/CQbXl4dh6cY?si=X3H0dSTuudle1k3k&t=166) |
