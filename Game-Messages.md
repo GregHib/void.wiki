@@ -234,8 +234,9 @@ No message for lighting candles. |[youtube](https://www.youtube.com/watch?v=FqD5
 
 ## Agility
 
-
+### Barbarian
 | Message | Link |
 |---|---|
 | `The rope swing is being used at the moment.` | [youtube](https://www.youtube.com/watch?v=VDhirmRmsHo) |
 | `You walk carefully across the slippery log...`, `... and make it safely to the other side.`, `... but you lose your footing and fall into the water.`, `Something in the water bites you.` | [youtube](https://youtu.be/CQbXl4dh6cY?si=X3H0dSTuudle1k3k&t=166) |
+| `You skillfully swing across.`, `You climb the netting...`, `You put your foot on the ledge and try to edge across...`, `You skillfully edge across the gap.`, `You climb the low wall...` | [youtube](https://youtu.be/YKpB7AXnZ-Y?si=Mt0ZuItW4tcARqxL&t=98) |
