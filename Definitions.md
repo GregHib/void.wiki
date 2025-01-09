@@ -16,7 +16,7 @@ val itemDefinitions: ItemDefinitions = get()
 ```
 
 > [!CAUTION]
-> `by inject()` cannot be safely used inside of classes
+> `by inject()` cannot be safely used inside of classes and objects
 
 
 ## Definition Extras
