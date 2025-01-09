@@ -15,6 +15,10 @@ Or in functions with:
 val itemDefinitions: ItemDefinitions = get()
 ```
 
+> [!CAUTION]
+> `by inject()` cannot be safely used inside of classes
+
+
 ## Definition Extras
 
 Void goes beyond standard definitions and links [YAML](https://yaml.org/) configuration files to each definition making it easy to define [String Identifiers](string-identifiers) and additional data.
