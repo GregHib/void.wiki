@@ -1,4 +1,4 @@
-Queues are a way of executing some code after a set amount of time, unlike [Timers](timers) a Queue only runs once. Some queues allow being paused by [delays](https://osrs-docs.com/docs/mechanics/delays/) which means they are often used in interface interactions where delays/suspending is required.
+Queues are an alternative to [delays](https://osrs-docs.com/docs/mechanics/delays/) for executing code after a set amount of time. In most cases a delay should be used when [interacting](interaction) however in some cases, like during interface interactions, you may need to use a queue to delay to a later point in time. Unlike [Timers](timers) a Queue only runs once.
 
 There are 4 types of [Queues](https://github.com/GregHib/void/blob/a4af3f90fdc33c890935abc9531f903e06b1a6d0/engine/src/main/kotlin/world/gregs/voidps/engine/queue/ActionPriority.kt#L3): 
 * [Weak](#weak-queues) - Removed by interuptions and String queues
