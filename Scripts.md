@@ -2,7 +2,7 @@
 
 All scripts belong in the `game` module under `world.gregs.voidps.world` (unless otherwise specified in `game.properties`)
 
-![Screenshot 2024-02-21 202918](https://github.com/GregHib/void/assets/5911414/9a8ad1b6-8b7c-436a-b642-fc00c2f7f1ef)
+![image](https://github.com/user-attachments/assets/bef39a5f-4e96-4c45-ba0a-23f7bf0a2a69)
 ![Screenshot 2024-02-21 203331](https://github.com/GregHib/void/assets/5911414/95d87916-fb6c-4a59-a01e-6c369928341d)
 
 ## Creating a script
