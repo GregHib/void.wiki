@@ -36,13 +36,13 @@ Melee and ranged attacks are handled by `weaponSwing`:
 
 ```kotlin
 weaponSwing("granite_maul*", Priority.LOW) { player ->
-    player.setAnimation("granite_maul_attack")
+    player.anim("granite_maul_attack")
     player.hit(target)
     delay = 7
 }
 
 weaponSwing("*chinchompa", style = "range", priority = Priority.LOW) { player ->
-    player.setAnimation("chinchompa_short_fuse")
+    player.anim("chinchompa_short_fuse")
     player.shoot(id = player.ammo, target = target)
     player.hit(target, delay = Hit.throwDelay(player.tile.distanceTo(target)))
     delay = player["attack_speed", 4]
@@ -53,8 +53,8 @@ Magic attacks are handled by `spellSwing`:
 
 ```kotlin
 spellSwing("magic_dart", Priority.LOW) { player ->
-    player.setAnimation("magic_dart")
-    player.setGraphic("magic_dart_cast")
+    player.anim("magic_dart")
+    player.gfx("magic_dart_cast")
     player.shoot(id = player.spell, target = target)
     val distance = player.tile.distanceTo(target)
     player.hit(target, delay = Hit.magicDelay(distance))
@@ -103,7 +103,7 @@ Block animations are handled by `block`:
 
 ```kotlin
 block("granite_maul*") {
-    target.setAnimation("granite_maul_block", delay)
+    target.anim("granite_maul_block", delay)
     blocked = true
 }
 ```
@@ -130,7 +130,7 @@ Hit is the final stage when hit marks are shown, hit graphics are displayed and 
 ```kotlin
 combatHit { player ->
     if (player.softTimers.contains("power_of_light")) {
-        player.setGraphic("power_of_light_hit")
+        player.gfx("power_of_light_hit")
     }
 }
 ```
@@ -139,12 +139,12 @@ combatHit { player ->
 weaponHit("*chinchompa", "range") { character ->
     source as Player
     source.playSound("chinchompa_explode", delay = 40)
-    character.setGraphic("chinchompa_hit")
+    character.gfx("chinchompa_hit")
 }
 ```
 
 ```kotlin
 specialAttackHit("korasis_sword") { character ->
-    character.setGraphic("disrupt_hit")
+    character.gfx("disrupt_hit")
 }
 ```
