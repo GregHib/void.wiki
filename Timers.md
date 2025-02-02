@@ -53,8 +53,8 @@ timerStart("overload") { player: Player ->
     player.queue(name = "overload_hits") {
         repeat(5) {
             player.directHit(100)
-            player.setAnimation("overload")
-            player.setGraphic("overload")
+            player.anim("overload")
+            player.gfx("overload")
             pause(2)
         }
     }
