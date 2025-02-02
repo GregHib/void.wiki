@@ -51,9 +51,9 @@ player.softQueue("remove_ammo") {
 }
 ```
 
-## World queues
+# World queues
 
-World queues work slightly differently than character queues as they are designed for more for scheduling singular events to occur against real time. For example distractions & diversions, or starting minigames like castle wars. As such any World action queued will override any previous action queued with the same name.
+World queues work slightly differently than character queues as they are designed for more for scheduling singular events to occur against real time. For example distractions & diversions, or starting mini-games like castle wars. As such any World action queued will override any previous action queued with the same name.
 
 ```kotlin
 World.queue("shooting_star_event_timer", TimeUnit.MINUTES.toTicks(minutes)) {
