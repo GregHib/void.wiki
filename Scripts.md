@@ -65,3 +65,72 @@ Here's a few common ones:
 | Item changed | `itemChange(EquipSlot.Weapon, "worn_equipment", Priority.HIGH) { player -> }` |
 | [Combat Hit](combat-scripts#calculations) | `combatHit { player -> }`, `npcCombatHit { npc -> }`, `characterCombatHit { character -> }` |
 | Special attack | `specialAttack("staff_of_light*") { player -> }` |
+
+## Script debugging
+
+Normally you should have no problems adding and removing scripts but sometimes you might see the message on startup:
+
+> DEBUG [ContentLoader] No auto-generated script file found, falling back to manual search.
+
+This is not an issue however it will make startup slightly bit slower, it can be fixed by switching to the gradle builder or by adding a pre-build task to your build config:
+
+### Switch to gradle build and run
+
+`File | Settings | Build, Execution, Deployment | Build Tools | Gradle`
+And change your `build and run` executor from IntelliJ to Gradle.
+
+![image](https://github.com/user-attachments/assets/e07fe595-3057-4611-ab78-55723f1e96e2)
+
+This will automatically compile a list of scripts (found in game/src/main/resources/scripts.txt) each time you rebuild/run the game.
+
+### Adding build config pre-build task
+
+Edit your Main build configuration
+
+![image](https://github.com/user-attachments/assets/d02a841c-0ad5-49c9-84f9-092efadbbaa0)
+
+Under `Before launch` add a `Run Gradle task`
+
+![image](https://github.com/user-attachments/assets/f6e4c3a5-4c33-4e0d-b02c-2844f8c42220)
+
+Select the `:game` project and fill out the `Tasks` field with the name "collectSourcePaths"
+ 
+![image](https://github.com/user-attachments/assets/6d804f50-7cfa-483b-87fa-ef10fc4d81aa)
+
+Click okay and drag the task before the `Build`:
+
+![image](https://github.com/user-attachments/assets/ffbcc7f6-0d34-4c4e-8987-38227d912b5a)
+
+Apply and enter.
+
+### Broken script
+
+If the server crashes on startup with an error similar to this message:
+```kotlin
+ERROR [ContentLoader] Failed to load script: content.script.name.Broken
+java.lang.ClassNotFoundException: content.script.name.Broken
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:421)
+	at java.base/java.lang.Class.forName(Class.java:412)
+	at ContentLoader.loadScript(ContentLoader.kt:47)
+	at ContentLoader.load(ContentLoader.kt:28)
+	at Main.preload(Main.kt:86)
+	at Main.main(Main.kt:46)
+ERROR [ContentLoader] Make sure the scripts package is correct.
+```
+
+It most likely means the script mentioned is missing a `package content.ScriptName` as mentioned in [Create a script](#creating-a-script).
+
+If however this isn't the case then it's possible your scripts.txt file got out of sync. You can fix this by running
+```gradle
+gradle collectSourcePaths
+```
+
+```bash
+./gradlew collectSourcePaths
+```
+
+Or manually deleting the scripts.txt file in `game/src/main/resources/`, `/game/out/production/resources/` or `/game/build/resources/main/`
