@@ -36,11 +36,16 @@ player.weakQueue("cast_silver", 3) {
 Strong queues are mainly used for non-interruptable events such as [Hits](combat-scripts#calculations), emotes and dying:
 
 ```kotlin
-player.strongQueue("lumbridge_flag") {
-    target.anim("lumbridge_flag")
-    player.animDelay("lumbridge_flag_raise")
+player.strongQueue("teleport") {
+    player.playSound("teleport")
+    player.gfx("teleport_$type")
+    player.animDelay("teleport_$type")
+    player.tele(tile)
 }
 ```
+
+> [!NOTE]
+> Teleports don't have to be implemented manually, see [Teleport](https://github.com/GregHib/void/blob/main/game/src/main/kotlin/content/skill/magic/spell/Teleport.kt).
 
 ## Soft queues
 
