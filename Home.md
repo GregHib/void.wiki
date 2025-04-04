@@ -45,6 +45,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * Movement Modes
 * [Database Storage](storage)
 * Delta's
+* Drops and variables
 
 # Guides
 
