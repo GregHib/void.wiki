@@ -14,10 +14,10 @@ This means having two non-stackable items like a `bronze_dagger` will take up tw
 
 Each inventory has a stack mode which can change the stacking behaviour, banks for example will always stack items even if they are non-stackable.
 
-```yaml
-bank:
-  id: 95
-  stack: Always
+```toml
+[bank]
+id = 95
+stack = "Always"
 ```
 
 ![Screenshot 2024-02-19 175815](https://github.com/GregHib/void/assets/5911414/c93b557f-5b6b-4e47-938f-210ac869bf16)
