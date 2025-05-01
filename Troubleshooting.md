@@ -45,7 +45,7 @@ Cache files couldn't be found. Make sure you correctly extracted the cache files
 ## Missing config files
 
 ```
-Caused by: java.io.FileNotFoundException: .\data\definitions\animations.yml (The system cannot find the file specified)
+Caused by: java.io.FileNotFoundException: .\data\definitions\animations.toml (The system cannot find the file specified)
         at java.base/java.io.FileInputStream.open0(Native Method)
         at java.base/java.io.FileInputStream.open(FileInputStream.java:219)
         at java.base/java.io.FileInputStream.<init>(FileInputStream.java:158)
