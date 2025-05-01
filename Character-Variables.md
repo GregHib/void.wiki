@@ -39,20 +39,17 @@ Variables which a player has often need to be sent to the client to change somet
 * varc - Client Variable
 * varcstr - Client String Variable
 
-Any variables which need storing but don't have a known id should be stored in `variables-custom.yml`
+Any variables which need storing but don't have a known id should be stored in `*.vars.toml`
 
 For more details read [Runelites page on the subject](https://github.com/runelite/runelite/wiki/VarPlayers,-VarBits,-and-VarClients)
 
-These variables will need specifiying in the relevant `variables-` yaml file in [./data/definitions/](https://github.com/GregHib/void/tree/main/data/definitions). Along with their id and type.
+These variables will need specifying in the relevant `.vars.toml` config file in [./data/](https://github.com/GregHib/void/tree/main/data/). Along with their id and type.
 
 ```kotlin
-cooks_assistant:      # The string name of the variable
-  id: 29              # The variable id to send to the cleint
-  persist: true       # Save the value on logout
-  format: map         # The format the value is stored in (might differ from the format sent to the client)
-  default: unstarted  # The default value if left unset
-  values:             # Map for converting values before sending to client
-    unstarted: 0
-    started: 1
-    completed: 2
+[cooks_assistant]     # The string name of the variable
+id = 29               # The variable id to send to the cleint
+persist = true        # Save the value on logout
+format = "map"        # The format the value is stored in (might differ from the format sent to the client)
+default = "unstarted" # The default value if left unset
+values = { unstarted = 0, started = 1, completed = 2 } # Map for converting values before sending to client
 ```
