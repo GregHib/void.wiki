@@ -21,7 +21,7 @@ val itemDefinitions: ItemDefinitions = get()
 
 ## Definition Extras
 
-Void goes beyond standard definitions and links [YAML](https://yaml.org/) configuration files to each definition making it easy to define [String Identifiers](string-identifiers) and additional data.
+Void goes beyond standard definitions and links [TOML](https://toml.io/en/) configuration files to each definition making it easy to define [String Identifiers](string-identifiers) and additional data.
 
 
 Anything added to an npc beyond the integer id is added to the respective [`definitions.extras`](https://github.com/GregHib/void/blob/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/Extra.kt) map where they can later be accessed in a similar way to [Variables](character-variables).
