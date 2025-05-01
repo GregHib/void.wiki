@@ -43,7 +43,7 @@ player.events.emit(OpenShop("zekes_superior_scimitars"))
 
 To add a general store which all players can see and most tradable items can be sold to, simply make sure the inventory name ends with `general_store`, for example:
 
-```yaml
+```toml
 [lumbridge_general_store]
 id = 24
 defaults = [
