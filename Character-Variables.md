@@ -45,7 +45,7 @@ For more details read [Runelites page on the subject](https://github.com/runelit
 
 These variables will need specifying in the relevant `.vars.toml` config file in [./data/](https://github.com/GregHib/void/tree/main/data/). Along with their id and type.
 
-```kotlin
+```toml
 [cooks_assistant]     # The string name of the variable
 id = 29               # The variable id to send to the cleint
 persist = true        # Save the value on logout
