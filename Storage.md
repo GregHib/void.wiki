@@ -1,4 +1,4 @@
-By default void saves players to `/data/saves/*.json` however when running in a production environment you might want to store in a database rather than json files, void support [PostgreSQL](#postgresql) out of the box, and [other SQL databases](#driver-support) with a little modification.
+By default void saves players to `/data/saves/*.toml` however when running in a production environment you might want to store in a database rather than toml files, void support [PostgreSQL](#postgresql) out of the box, and [other SQL databases](#driver-support) with a little modification.
 
 ## Postgresql
 
