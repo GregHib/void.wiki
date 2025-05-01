@@ -26,12 +26,12 @@ Void goes beyond standard definitions and links [YAML](https://yaml.org/) config
 
 Anything added to an npc beyond the integer id is added to the respective [`definitions.extras`](https://github.com/GregHib/void/blob/main/cache/src/main/kotlin/world/gregs/voidps/cache/definition/Extra.kt) map where they can later be accessed in a similar way to [Variables](character-variables).
 
-```kotlin
-hans:
-  id: 0
-  wander_radius: 4
-  race: human
-  examine: "Servant of the Duke of Lumbridge."
+```toml
+[hans]
+id = 0
+wander_radius = 4
+categories = ["human"]
+examine = "Servant of the Duke of Lumbridge."
 ```
 
 ```kotlin
