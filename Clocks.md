@@ -48,10 +48,10 @@ objectOperate("Close", "door_*") {
 ```
 
 By adding the `stuck_door` clock as a [persistant variable](character-variables) to the `variables-custom.yml` file we make sure that the player can't reset the clock by logging out and back in.
-```yaml
-stuck_door:
-  format: int
-  persist: true
+```toml
+[stuck_door]
+format = "int"
+persist = true
 ```
 
 > [!TIP]
