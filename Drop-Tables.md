@@ -2,41 +2,40 @@ Players are rewarded for killing monsters with Item that are dropped on the floo
 
 # Tables
 
-Drop tables are defined inside [`drops.yml`](https://github.com/GregHib/void/blob/main/data/spawns/drops.yml)
+Drop tables are defined inside [`.drops.toml`](https://github.com/GregHib/void/blob/main/data/entity/npc/animal/chicken/chicken.drops.toml) files
 
-```yaml
-chicken_drop_table:        # Name of the table
-  type: all                # How to pick from this table
-  drops:                   # List of potential drops
-    # Nested sub table for 100% drops
-    - type: all            # Drop every item in this sub-table
-      # Default roll is 1
-      drops:
-        - id: raw_chicken  # Default 100% chance to drop 1
-        - id: bones
-    # Nested sub-table for main drop
-    - roll: 128            # Roll a random number between 1-128
-      # Default type "first" stops after one drop
-      drops:
-        - id: feather
-          amount: 5
-          chance: 64       # Drop 5 feathers if roll lands between 1-64 (50% chance)
-        - id: feather
-          amount: 10-15    # Drop between 10 and 15 feathers if roll lands between 64-96 (25% chance)
-          chance: 32
-          members: true    # Only drop on members worlds
-      # Drop nothing if roll lands between 96-128 (25% chance)
-    # Nested sub-table for rare drop
-    - roll: 300                    # Roll between 1-300
-      drops:
-        - id: clue_scroll_easy     # Drop easy clue scroll if lands on 1 (0.3% chance)
-          chance: 1
-          lacks: clue_scroll_easy* # Drop only if player doesn't already own an easy clue scroll
-        - id: super_large_egg
-          chance: 1
-          variable: cooks_assistant_egg # Variable to check
-          equals: false                 # Check if the variable is equal to this
-          default: false                # The default value of the variable if it's not set on the player
+```toml
+[chicken_drop_table]                  # Name of the table
+type = "all"                          # How to pick from this table
+drops = [                             # List of potential drops
+    { table = "chicken_primary" },    # Nested sub table for 100% drops
+    { table = "chicken_secondary" },  # Nested sub table for main drops          
+    { table = "chicken_tertiary" },   # Nested sub table for extra drops
+]
+
+
+[chicken_primary]           # Sub table for 100% drops
+type = "all"                # Drop every item in this sub-table
+# Default roll is 1
+drops = [
+    { id = "raw_chicken" }, # Default 100% chance to drop 1
+    { id = "bones" }
+]
+
+[chicken_secondary] # Sub-table for main drop
+roll = 128          # Roll a random number between 1-128
+# Default type "first" stops after one drop
+drops = [
+    { id = "feather", amount = 5, chance = 64 },  # Drop 5 feathers if roll lands between 1-64 (50% chance)
+    { id = "feather", amount = 15, chance = 32 }, # Drop between 10 and 15 feathers if roll lands between 64-96 (25% chance)
+]                                                 # Drop nothing if roll lands between 96-128 (25% chance)
+
+[chicken_tertiary]
+roll = 300 # Roll between 1-300
+drops = [
+    { id = "clue_scroll_easy", lacks = "clue_scroll_easy*" }, # Drop only if player doesn't already own an easy clue scroll
+    { id = "super_large_egg", variable = "cooks_assistant_egg", equals = false, default = false }, # Check variable is equal or return default if variable isn't set on the player
+]
 ```
 
 ## Types
@@ -48,13 +47,14 @@ There are two table types by default a tables type will be `first`.
 
 Tables with type `all` will drop every item or call every sub-table listed, as such no `chance` parameter is required as all items have a 100% chance of being selected.
 
-```yaml
-cow_guaranteed_table:
-    type: all
-    drops:
-        - id: cowhide
-        - id: raw_beef
-        - id: bones
+```toml
+[cow_primary]
+type = "all"
+drops = [
+    { id = "cowhide" },
+    { id = "raw_beef" },
+    { id = "bones" }
+]
 ```
 
 ### Type: First
@@ -62,18 +62,15 @@ cow_guaranteed_table:
 Most tables however roll a random number between 0 and `roll` and select the first drop in the list that the cumulative `chance` is within.
 
 For example take this table:
-```yaml
-talisman_drop_table:
-  roll: 70
-  drops:
-    - id: air_talisman
-      chance: 10
-    - id: body_talisman
-      chance: 10
-    - id: earth_talisman
-      chance: 10
-    - id: fire_talisman
-      chance: 10
+```toml
+[talisman_drop_table]
+roll = 70
+drops = [
+  { id = "air_talisman", chance = 10 },
+  { id = "body_talisman", chance = 10 },
+  { id = "earth_talisman", chance = 10 },
+  { id = "fire_talisman", chance = 10 },
+]
 ```
 
 * First we roll a random number between 0-70. Let's say 22.
@@ -91,17 +88,26 @@ talisman_drop_table:
 Tables can also be drops themselves allowing for nesting and control over "groups" of drops.
 
 The following example will always drop `bones` and `raw_rat_meat` but `giant_rat_bones` will only have a 25% of being dropped
-```yaml
-giant_rat_drop_table:
-  type: all
-  drops:
-    - drops:
-        - id: bones
-        - id: raw_rat_meat
-    - roll: 4
-      drops:
-        - id: giant_rat_bone
-          chance: 1
+```toml
+[giant_rat_drop_table]
+type = "all"
+drops = [
+    { table = "giant_rat_primary" },
+    { table = "giant_rat_secondary" }
+]
+
+[giant_rat_primary]
+type = "all"
+drops = [
+    { id = "bones" },
+    { id = "raw_rat_meat" }
+]
+
+[giant_rat_secondary]
+roll = 4
+drops = [
+    { id = "giant_rat_bone" }
+]
 ```
 ## Conditionals
 
@@ -109,36 +115,23 @@ giant_rat_drop_table:
 
 Items can have optional conditions for being dropped by specifying a [variable](character-variables) and the value it should match
 
-```yaml
-drops:
-  - id: blood_rune
-    chance: 2
-    amount: 2
-    members: true                   # Spawn only on members worlds
-  - id: clue_scroll_elite
-    variable: elite_clue            # The variable to check
-    equals: false                   # The value to compare against equally
-    default: false                  # The default value if the variable is not set
-  - id: rats_paper
-    variable: what_lies_below_stage # The variable to check
-    within: 2-4                     # The range the variable value must be within (inclusive)
-    default: 0
+```toml
+drops = [
+  { id = "blood_rune", amount = 2, chance = 2, members = true }, # Spawn only on members worlds
+  { id = "clue_scroll_elite", lacks = "clue_scroll_elite*" }, # Dropped only if the player lacks an item in their inventory, equipment, bank or familiar
+  { id = "rats_paper", variable = "what_lies_below_stage", within_min = 2, within_max = 4, default = 0 }, # The range the variable must be within (inclusive)
+]
 ```
 
 ### Items
 
 Drops can also have optional conditions if a player owns (has on them or in their bank) or does not own a particular item using the `owns` or `lacks` fields. 
 
-```yaml
-drops:
-  - id: small_pouch
-    chance: 6
-    lacks: small_pouch   # Only drop if the player doesn't have a small pouch already
-  - id: medium_pouch
-    chance: 6
-    charges: 45
-    owns: small_pouch    # Only drop if player owns a small pouch
-    lacks: medium_pouch* # But not if the player owns any type of medium pouch (i.e. medium_pouch or medium_pouch_damaged)
+```toml
+drops = [
+  { id = "small_pouch", chance = 6, lacks = "small_pouch" },   # Only drop if the player doesn't have a small pouch already
+  { id = "medium_pouch", chance = 6, charges = 45, owns = "small_pouch", lacks = "medium_pouch*" }, # But not if the player owns any type of medium pouch (i.e. medium_pouch or medium_pouch_damaged)
+]
 ```
 
 # Monster drops
@@ -147,16 +140,18 @@ You can specify a drop table for a monster simply by naming a table in either a 
 
 The more specific table name will be used first, for example the King Black Dragon will use the `king_black_dragon_drop_table` even though it is classified as one of the dragon race in `npcs.yml`, where a Green Dragon will use `dragon_drop_table` as a `green_dragon_drop_table` doesn't exist.
 
-```yaml
-green_dragon:
-  id: 941
-  race: dragon
-  examine: "Must be related to Elvarg."
-king_black_dragon:
-  id: 50
-  race: dragon
-  examine: "One of the biggest, meanest dragons around."
+```toml
+[green_dragon]
+id = 941
+categories = ["dragon"]
+examine = "Must be related to Elvarg."
+
+[king_black_dragon]
+id = 50
+categories = ["dragon"]
+examine = "One of the biggest, meanest dragons around."
 ```
+
 # Converting from wiki
 
 Drop tables can be converted from the osrs and rs3 wiki pages (with some [exceptions](#exceptions)) using [DropTableConverter.kt](https://github.com/GregHib/void/blob/main/tools/src/main/kotlin/world/gregs/voidps/tools/convert/DropTableConverter.kt).
@@ -171,38 +166,22 @@ Copy and paste the wikitext into and run the DropTableConverter
 
 ![image](https://github.com/GregHib/void/assets/5911414/0cf38ad8-b0d9-4468-824f-d63c52211727)
 
-The converter will print out the drop table in YAML with the quanities and rarities converted
+The converter will print out the drop table in TOML with the quanities and rarities converted
 
-```yaml
-drop_table:
-  roll: 128
-  drops:
-    - id: nature_rune
-      chance: 7
-      amount: 4
-    - id: chaos_rune
-      chance: 6
-      amount: 5
-    - id: mind_rune
-      chance: 3
-      amount: 10
-    - id: body_rune
-      chance: 3
-      amount: 10
-    - id: mind_rune
-      chance: 2
-      amount: 18
-    - id: body_rune
-      chance: 2
-      amount: 18
-    - id: blood_rune
-      chance: 2
-      amount: 2
-      members: true
-    - id: cosmic_rune
-      amount: 2
-    - id: law_rune
-      amount: 3
+```toml
+[drop_table]
+roll = 128
+drops = [
+  { id = "nature_rune", amount = 4, chance = 7 },
+  { id = "chaos_rune", amount = 5, chance = 6 },
+  { id = "mind_rune", amount = 10, chance = 3 },
+  { id = "body_rune", amount = 10, chance = 3 },
+  { id = "mind_rune", amount = 18, chance = 2 },
+  { id = "body_rune", amount = 18, chance = 2 },
+  { id = "blood_rune", amount = 2, chance = 2, members = true },
+  { id = "cosmic_rune", amount = 2 },
+  { id = "law_rune", amount = 3 },
+]
 ```
 
 ## Exceptions
