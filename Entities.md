@@ -349,7 +349,9 @@ val floorItem = floorItems.add(tile, "ashes", revealTicks = 90, disappearTicks =
 Reoccuring floor items should be added to [`/data/*.item-spawns.toml`](https://github.com/GregHib/void/blob/main/data/minigame/blast_furnace/blast_furnace.item-spawns.toml) config files:
 
 ```toml
+spawns = [
   { id = "spade", x = 1951, y = 4964, delay = 100, members = true },
+]
 ```
 
 ## Removing floor items
