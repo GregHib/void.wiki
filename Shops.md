@@ -28,7 +28,9 @@ examine = "An expert on axes."
 Spawn the shopkeeper in the right place in a `*.npc-spawns.toml` file
 
 ```toml
+spawns = [
   { id = "bob", x = 3228, y = 3203, level = 0, direction = "SOUTH" },
+]
 ```
 
 ## Opening a shop
