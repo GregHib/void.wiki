@@ -4,23 +4,23 @@ Hunt modes are use for mechanics such as aggression and hunter npcs getting caug
 
 ## Hunt modes
 
-Hunt modes are specified in `hunt-mode.yml`:
-```yaml
-cowardly:                    # Name of the hunt mode
-  type: player                # Target entity type
-  check_visual: line_of_sight # Only select targets that can be seen directly
-  check_not_too_strong: true  # Targets combat level must be less than double of npc 
-  check_not_combat: true      # Target can't be in combat
-  check_not_combat_self: true # NPC can't be in combat
-  check_not_busy: true        # Target can't be doing something
+Hunt modes are specified in [`hunt_modes.toml`](https://github.com/GregHib/void/blob/main/data/entity/npc/hunt_modes.toml):
+```toml
+[cowardly]                     # Name of the hunt mode
+type = "player"                # Target entity type
+check_visual = "line_of_sight" # Only select targets that can be seen directly
+check_not_combat = true        # Target can't be in combat
+check_not_combat_self = true   # NPC can't be in combat
+check_not_too_strong = true    # Targets combat level must be less than double of npc 
+check_not_busy = true          # Target can't be doing something
 ```
-And a hunt mode is assigned to an npc in `npcs.yml`:
+And a hunt mode is assigned to an npc in it's `.npcs.toml` file:
 
-```yaml
-giant_spider:
-  id: 59
-  hunt_mode: cowardly # Hunt mode name
-  hunt_range: 1       # Check for entities up to 1 tile away
+```toml
+[giant_spider]
+id = 59
+hunt_mode = "cowardly" # Hunt mode name
+hunt_range = 1         # Check for entities up to 1 tile away
 ```
 
 When a valid target is found a hunt event will be emitted:
