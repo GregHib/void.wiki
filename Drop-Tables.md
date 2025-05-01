@@ -138,7 +138,7 @@ drops = [
 
 You can specify a drop table for a monster simply by naming a table in either a `<npc_id>_drop_table`, or `<npc_race>_drop_table` format.
 
-The more specific table name will be used first, for example the King Black Dragon will use the `king_black_dragon_drop_table` even though it is classified as one of the dragon race in `npcs.yml`, where a Green Dragon will use `dragon_drop_table` as a `green_dragon_drop_table` doesn't exist.
+The more specific table name will be used first, for example the King Black Dragon will use the `king_black_dragon_drop_table` even though it is classified as one of the dragon race in `*.npcs.tom`, where a Green Dragon will use `dragon_drop_table` as a `green_dragon_drop_table` doesn't exist.
 
 ```toml
 [green_dragon]
