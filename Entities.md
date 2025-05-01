@@ -169,7 +169,7 @@ One off npc spawns can be added using NPCs:
 val cow = npcs.add("cow_brown", Tile(3200, 3200), Direction.NORTH)
 ```
 
-Where permanent npcs and respawning monsters should be added to [`/data/*.npc-spawns.yml`](https://github.com/GregHib/void/blob/1eadaeb621a4b6d4f775093bf51ed5a1fb4799cb/data/area/asgarnia/falador/falador.npc-spawns.toml#L20)
+Where permanent npcs and respawning monsters should be added to [`/data/*.npc-spawns.toml`](https://github.com/GregHib/void/blob/1eadaeb621a4b6d4f775093bf51ed5a1fb4799cb/data/area/asgarnia/falador/falador.npc-spawns.toml#L20)
 
 ```toml
 spawns = [
@@ -303,7 +303,7 @@ objectOperate("Slash", "web*") {
 
 # Floor Items
 
-Floor items are items that are either spawned with `item-spawns.yml`, [dropped](drop-tables) by [Monsters](#npcs) or by other [Players](#players). They can be picked up to move them into a [Players](#players) [Inventory](inventories).
+Floor items are items that are either spawned with `*.item-spawns.toml`, [dropped](drop-tables) by [Monsters](#npcs) or by other [Players](#players). They can be picked up to move them into a [Players](#players) [Inventory](inventories).
 
 An item that is dropped will only be shown to the person it was dropped by/for and after `revealTicks` it will be shown to all [Players](#players), `disappearTicks` after that it will be permanently deleted from the world.
 
