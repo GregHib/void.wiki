@@ -188,7 +188,7 @@ drops = [
 
 > [!CAUTION]
 > The converter doesn't verify item ids, so an item named "Wizard hat" will be
-> converted to `wizard_hat` even though the `items.yml` id is `black_wizard_hat`.
+> converted to `wizard_hat` even though the `.items.toml` id is `black_wizard_hat`.
 > Any incorrect ids will be printed out on server startup: `[ItemDrop] - Invalid drop id wizard_hat`.
 
 
