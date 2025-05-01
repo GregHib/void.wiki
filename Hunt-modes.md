@@ -1,4 +1,4 @@
-Hunt modes are used by [NPCs](entities#npcs) to select targets from a collection of nearby [Entities](entities). Properties defined in `hunt-modes.yml` determines under what conditions entities can be targeted, which entities can be targeted, how often a new target is selected.
+Hunt modes are used by [NPCs](entities#npcs) to select targets from a collection of nearby [Entities](entities). Properties defined in `hunt_modes.toml` determines under what conditions entities can be targeted, which entities can be targeted, how often a new target is selected.
 
 Hunt modes are use for mechanics such as aggression and hunter npcs getting caught in traps.
 
