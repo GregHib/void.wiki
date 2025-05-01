@@ -7,9 +7,9 @@ There are 3 types of rights a player can have:
 ## Modifying rights
 
 ### File
-Logout of the account, and in the player account JSON file found in `/data/saves/<player-name>.json` you can modify or add the "rights" variable to the "variables" map. Valid values are "none", "mod" or "admin". Save the file then log-back into the game.
+Logout of the account, and in the player account TOML file found in `/data/saves/<player-name>.toml` you can modify or add the "rights" variable to the "variables" section. Valid values are "none", "mod" or "admin". Save the file then log-back into the game.
 
-![image](https://github.com/GregHib/void/assets/5911414/13a6f619-8d9b-4ab2-98be-377d3ffa209e)
+![image](https://github.com/user-attachments/assets/d72b1f2c-e596-4c86-9be4-49c42d70e2d1)
 
 ### Properties
 
