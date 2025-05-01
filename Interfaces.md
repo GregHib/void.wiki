@@ -85,24 +85,27 @@ The pop-up menu displayed when right click on interfaces is known as the context
 
 Interfaces are defined in `interfaces.yml` and types in `interface-types.yml`.
 
-```yaml
-price_checker:                # Name of the interface to be used as an id
-  id: 206                     # The interface id
-  type: main_screen           # The type of interface - location to attach the interface - interface-types.yml
-  components:                 # List of named components
-    overall: 20               # Text component name and it's id
-    total: 21
-    limit: 22
-    items:                    # A container component
-      id: 18                  # Components id
-      inventory: trade_offer  # The id of the item container linked to this component
-      options:                # Item right click options
-        Remove-1: 0           # Option and the index in the context menu
-        Remove-5: 1
-        Remove-10: 2
-        Remove-All: 3
-        Remove-X: 4
-        Examine: 9
+```toml
+[price_checker]                # Name of the interface to be used as an id
+id = 206                       # The interface id
+type = "main_screen"           # The type of interface - location to attach the interface - interface_types.toml
+components = {                 # Map of named components
+  overall = 20,                # Text component name and it's id
+  total = 21,
+  limit = 22,
+  items = {                    # A container component
+    id = 18,                   # Components id
+    inventory = "trade_offer", # The id of the item container linked to this component
+    options = {                # Item right click options
+      Remove-1 = 0,            # Option and the index in the context menu
+      Remove-5 = 1,
+      Remove-10 = 2,
+      Remove-All = 3,
+      Remove-X = 4,
+      Examine = 9,
+    }
+  }
+}
 ```
 
 ## Clicking
