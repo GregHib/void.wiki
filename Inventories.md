@@ -1,6 +1,6 @@
 # Inventories
 
-Inventories are a fixed size grid of slots capable of holding an amount of items e.g. `Item("bucket_noted", 15)`. The player backpack (aka *the* inventory), worn equipment, and beast of burden are examples of inventories used by players. [Shops](shops) are an example of inventories used by npcs. Inventory definitions are found in [`inventories.yml`](https://github.com/GregHib/void/blob/main/data/definitions/inventories.yml).
+Inventories are a fixed size grid of slots capable of holding an amount of items e.g. `Item("bucket_noted", 15)`. The player backpack (aka *the* inventory), worn equipment, and beast of burden are examples of inventories used by players. [Shops](shops) are an example of inventories used by npcs. Inventory definitions are found in [`*.invs.toml`](https://github.com/GregHib/void/blob/main/data/entity/player/bank/bank.invs.toml) files.
 
 ## Item stack behaviour
 
