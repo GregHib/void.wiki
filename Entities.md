@@ -172,7 +172,9 @@ val cow = npcs.add("cow_brown", Tile(3200, 3200), Direction.NORTH)
 Where permanent npcs and respawning monsters should be added to [`/data/*.npc-spawns.yml`](https://github.com/GregHib/void/blob/1eadaeb621a4b6d4f775093bf51ed5a1fb4799cb/data/area/asgarnia/falador/falador.npc-spawns.toml#L20)
 
 ```toml
+spawns = [
   { id = "cow_brown", x = 2921, y = 3287 },
+]
 ```
 
 [Scripts](scripts) can subscribe to npc spawns with:
