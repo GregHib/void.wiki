@@ -83,7 +83,7 @@ The pop-up menu displayed when right click on interfaces is known as the context
 
 # Implementation
 
-Interfaces are defined in `interfaces.yml` and types in `interface-types.yml`.
+Interfaces are defined in `*.ifaces.toml` files and types in `interface_types.toml`.
 
 ```toml
 [price_checker]                # Name of the interface to be used as an id
