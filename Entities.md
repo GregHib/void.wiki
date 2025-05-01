@@ -169,10 +169,10 @@ One off npc spawns can be added using NPCs:
 val cow = npcs.add("cow_brown", Tile(3200, 3200), Direction.NORTH)
 ```
 
-Where permanent npcs and respawning monsters should be added to [`/data/spawns/npc-spawns.yml`](https://github.com/GregHib/void/blob/main/data/spawns/npc-spawns.yml)
+Where permanent npcs and respawning monsters should be added to [`/data/*.npc-spawns.yml`](https://github.com/GregHib/void/blob/1eadaeb621a4b6d4f775093bf51ed5a1fb4799cb/data/area/asgarnia/falador/falador.npc-spawns.toml#L20)
 
-```yaml
-- { id: cow_brown, x: 2921, y: 3287 }
+```toml
+  { id = "cow_brown", x = 2921, y = 3287 },
 ```
 
 [Scripts](scripts) can subscribe to npc spawns with:
@@ -269,10 +269,12 @@ val obj = objects.add("fire", tile, shape = ObjectShape.CENTRE_PIECE_STRAIGHT, r
 > [!WARNING]
 > Adding a object will override existing objects with the same `ObjectLayer`.
 
-Permanent changes should be added to [`/data/spawns/object-spawns.yaml`](https://github.com/GregHib/void/blob/main/data/spawns/object-spawns.yml) to be spawned every time the world loads:
+Permanent changes should be added to [`/data/*.obj-spawns.toml`](https://github.com/GregHib/void/blob/main/data/area/misthalin/edgeville/edgeville.obj-spawns.toml) files to be spawned every time the world loads:
 
-```yaml
-- { id: crate, x: 3081, y: 3488, type: 10, rotation: 1 }
+```toml
+spawns = [
+  { id = "crate", x = 3081, y = 3488, type = 10, rotation = 1 },
+]
 ```
 
 ## Removing objects
@@ -344,10 +346,10 @@ Items can be spawned onto the floor with:
 val floorItem = floorItems.add(tile, "ashes", revealTicks = 90, disappearTicks = 60)
 ```
 
-Reoccuring floor items should be added to [`/data/spawns/item-spawns.yml`](https://github.com/GregHib/void/blob/main/data/spawns/item-spawns.yml):
+Reoccuring floor items should be added to [`/data/*.item-spawns.toml`](https://github.com/GregHib/void/blob/main/data/minigame/blast_furnace/blast_furnace.item-spawns.toml) config files:
 
-```yaml
-- { id: spade, x: 1951, y: 4964, delay: 100, members: true }
+```toml
+  { id = "spade", x = 1951, y = 4964, delay = 100, members = true },
 ```
 
 ## Removing floor items
