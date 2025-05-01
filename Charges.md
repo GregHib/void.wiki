@@ -12,7 +12,7 @@ An item charge being reduced to zero can:
   3. Do nothing
 
 
-```yaml
+```toml
 [item]
 id = 1234
 charges = 12345         # maximum number of charges
