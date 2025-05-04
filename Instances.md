@@ -72,7 +72,6 @@ suspend fun CharacterContext.cutscene() {
 
     cutscene.end(this) // Make sure the instance is freed
 }
-}
 
 
 
