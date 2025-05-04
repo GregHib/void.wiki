@@ -59,24 +59,19 @@ Cutscenes frequently use this combination of [Instance](#instance) and [Dynamic 
 
 ```kotlin
 suspend fun CharacterContext.cutscene() {
-    val instance = startCutscene(region) // Start a cutscene
+    val cutscene = startCutscene("the_cutscene_name", region)
 
-    // ... setup the cutscene here
+    // ... setup the cutscene here 
 
     // Optional: set a listener which frees up the region if the player logs out halfway through
-    setCutsceneEnd(instance) 
+    cutscene.onEnd {
+        // Action on early exit e.g. logout
+    }
 
     // play the cutscene
 
-    endCutscene(instance) // Make sure the instance is freed
+    cutscene.end(this) // Make sure the instance is freed
 }
-
-
-fun CharacterContext.setCutsceneEnd(instance: Region) {
-    // Start a queue which if interrupted closes the cutscene
-    player.queue("demon_slayer_delrith_cutscene_end", 1, LogoutBehaviour.Accelerate) {
-        endCutscene(instance) // Make sure the instance is freed
-    }
 }
 
 
