@@ -2,6 +2,9 @@ Hunt modes are used by [NPCs](entities#npcs) to select targets from a collection
 
 Hunt modes are use for mechanics such as aggression and hunter npcs getting caught in traps.
 
+> [!NOTE]
+> Aggression is usually `hunt_mode = "cowardly"` meaning aggressive so long as within a combat level threshold. "aggressive" is used exclusively for being aggressive to players at all times
+
 ## Hunt modes
 
 Hunt modes are specified in [`hunt_modes.toml`](https://github.com/GregHib/void/blob/main/data/entity/npc/hunt_modes.toml):
