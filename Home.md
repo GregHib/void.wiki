@@ -49,7 +49,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 # Guides
 
-* [How do I update without needing to re-fork?](https://www.youtube.com/watch?v=wiU3TL3jM8I)
+* [How do I update my fork?](rebase)
 * [How do I make myself admin?](player-rights#modifying-rights)
 * [Creating a Script](https://github.com/GregHib/void/wiki/scripts#creating-a-script)
 * [Adding an npc](entities#adding-npcs)
