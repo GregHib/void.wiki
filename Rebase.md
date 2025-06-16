@@ -8,9 +8,12 @@ Rebasing is a way of taking you existing changes and applying them on-top of the
 
 ![image](https://github.com/user-attachments/assets/e6898611-690b-4b40-a799-94f1ac8dd623)
 
-2. Rebase onto `Remote | origin/main` branch
+2. Checkout the branch you want to update
 
-![image](https://github.com/user-attachments/assets/130eee10-d624-402e-adbd-b9bc6edfb15b)
+![image](https://github.com/user-attachments/assets/09a62e49-67f8-456b-93b7-03880e601992)
 
+3. Rebase onto `Remote | origin/main` branch
+
+![image](https://github.com/user-attachments/assets/e5f82731-da52-42d7-a96a-a0c8d62cc982)
 
 [IntelliJ guide on Merge, rebase and cherry-picking](https://www.jetbrains.com/help/idea/apply-changes-from-one-branch-to-another.html)
