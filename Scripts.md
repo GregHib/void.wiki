@@ -8,7 +8,7 @@ Anything registered in `init` is called when the server starts.
 ```kotlin
 class Cows : Script {
     init {
-        npcSpawn("cow_*") {
+        npcSpawn("cow") {
             softTimers.start("eat_grass")
         }
     }
@@ -16,7 +16,7 @@ class Cows : Script {
 ```
 
 > [!NOTE]
-> The string `"cow_*"` matches any NPC whose ID starts with cow_. Most script functions accept simple [wildcard patterns](wildcards) like this.
+> See [Event Handlers](event-handlers) to learn about `npcSpawn` and other ways to write content.
 
 ## Creating a script
 
