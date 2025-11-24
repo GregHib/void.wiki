@@ -28,7 +28,7 @@ Enter the class name and select the `Class` option
 
 <img width="343" height="276" alt="image" src="https://github.com/user-attachments/assets/83dbb4ef-dccc-4353-a16a-23fcc4f7cab6" />
 
-A class will be created
+A class will be created:
 
 <img width="750" height="226" alt="image" src="https://github.com/user-attachments/assets/f117eacb-80f9-41c6-8f0f-5c2ca68e2b6f" />
 
@@ -41,13 +41,15 @@ Now you can write your content using event handlers // TODO
 
 That's it! Scripts are discovered automatically next time your run the server.
 
-## Notes
+*Next up*: [adding event handlers](event-handlers)
+
+### Notes
 - Keep scripts focused to one [entity](entity) or one behaviour if an entity has a lot of options
 - Make sure scripts are located in the `content.` package (unless otherwise specified in [properties](properties))
 - Scripts are organised by location first, by type second
 
 
-# Troubleshooting
+## Troubleshooting
 
 It's possible script detection fails and a deleted or moved script can't be found. If this occurs you'll see a startup error like this:
 
