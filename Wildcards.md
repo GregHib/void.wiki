@@ -46,4 +46,4 @@ interfaceOption("*", "worn_equipment:*_slot") { }
 ```
 
 > [!NOTE]
-> For a more technical understand of how wildcards work see [Wildcard System](wildcard-system)
+> For a more technical understand of how wildcards work see [Wildcard System](wildcard-system).
