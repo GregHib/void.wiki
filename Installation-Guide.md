@@ -8,7 +8,7 @@
 
 [Client Release Page Link](https://github.com/GregHib/void-client/releases)
 
-<img width="1216" height="905" alt="image" src="https://github.com/user-attachments/assets/50ac051a-60a2-4005-8b35-a0f0ccb34100" />
+<img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/50ac051a-60a2-4005-8b35-a0f0ccb34100" />
 
 # Step 3: Download the latest cache .7zip
 
@@ -16,14 +16,14 @@ Make sure it's the newest date/latest version
 
 [Cache List Link](https://mega.nz/folder/ZMN2AQaZ#4rJgfzbVW0_mWsr1oPLh1A)
 
-<img width="1226" height="687" alt="image" src="https://github.com/user-attachments/assets/3c470fba-0cd2-43f4-bf2e-4a467b767970" />
+<img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/3c470fba-0cd2-43f4-bf2e-4a467b767970" />
 
 
 # Step 4: Extract the void.zip contents
 
-<img width="1129" height="851" alt="image" src="https://github.com/user-attachments/assets/5995999c-0e29-404e-9c30-4c3cae1c5aea" />
+<img width="600" height="425" alt="image" src="https://github.com/user-attachments/assets/5995999c-0e29-404e-9c30-4c3cae1c5aea" />
 
-<img width="882" height="672" alt="image" src="https://github.com/user-attachments/assets/7c11ea26-3915-4dc9-92f7-f08c3c802535" />
+<img width="450" height="350" alt="image" src="https://github.com/user-attachments/assets/7c11ea26-3915-4dc9-92f7-f08c3c802535" />
 
 # Step 4: Find the cache folder
 
