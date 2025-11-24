@@ -2,7 +2,7 @@
 
 [Server Release Page Link](https://github.com/GregHib/void/releases)
 
-<img width="1218" height="1189" alt="image" src="https://github.com/user-attachments/assets/6cc9a961-88fb-4a63-bce4-25482e8b91aa" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/6cc9a961-88fb-4a63-bce4-25482e8b91aa" />
 
 # Step 2: Download the latest client .jar
 
