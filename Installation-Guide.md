@@ -1,6 +1,6 @@
 
 Requirements:
-- Java installed (https://adoptium.net/en-GB/temurin/releases?package=jre)
+- Java installed [Eclipse Java Download Link](https://adoptium.net/en-GB/temurin/releases?package=jre)
 - 410MB storage space
 - File extraction tool like WinRar, 7Zip or Windows 7/8/10/11 has one built in
 
