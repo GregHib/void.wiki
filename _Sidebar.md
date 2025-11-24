@@ -3,7 +3,7 @@
 # Players
 - [Installation](./installation-guide)
 - [Commands](./commands)
-- [Properties](./properties)
+- [Game Settings](./game-settings)
 - [Common Issues](./troubleshooting)
 
 # Content Creation
