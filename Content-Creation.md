@@ -21,7 +21,7 @@ A basic script can be just a few lines in a .kt file:
 class Greeter : Script {
     init {
         npcOperate("Talk-to", "villager") {
-            say("Welcome to the village!")
+            npc<Happy>("Welcome to the village!")
         }
     }
 }
