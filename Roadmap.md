@@ -1,0 +1,37 @@
+General long term direction, see [project](https://github.com/GregHib/void/pull/765) for the latest active work (poke me if this isn't up-to-date)
+
+## In Progress
+
+- Wiki improvements
+- [Farming](https://github.com/GregHib/void/issues/749)
+
+## Coming Up (In no particular order)
+
+- [Hunter](https://github.com/GregHib/void/issues/750)
+- Barrows
+- Chaos elemental
+- Kalphite Queen
+- Ancient Effigies
+- Evil Tree
+- Corporeal Beast
+- Magic Carpet rides
+- [More Slayer Masters](https://github.com/GregHib/void/issues/503)
+
+## Not happening for a while
+
+- Fight Caves
+- Pest Control
+- Improved AI Bots [#209](https://github.com/GregHib/void/issues/209)
+- Better Bot movement [#114](https://github.com/GregHib/void/issues/114)
+- Clue Scrolls
+- More Quests
+
+## Recently Completed
+
+- Full content script rewrite [#751](https://github.com/GregHib/void/issues/751)
+- Ring of life & Phoenix necklaces [#781](https://github.com/GregHib/void/pull/781)
+- Plague City Quest [#778](https://github.com/GregHib/void/pull/778)
+- Audit logs [#775](https://github.com/GregHib/void/pull/775)
+- Penguin Hide & Seek [#765](https://github.com/GregHib/void/pull/765)
+- Dagannoth Kings [#764](https://github.com/GregHib/void/pull/764)
+- Sorceress' Garden [#763](https://github.com/GregHib/void/pull/763)
