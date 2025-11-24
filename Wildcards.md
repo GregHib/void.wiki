@@ -34,7 +34,7 @@ Useful when matching a few unrelated IDs:
 - `bronze_arrows,iron_darts,steel_knives`
 
 
-# Uses
+# Where You'll Use Wildcards
 
 Wildcards are used anywhere an id is accepted in [event-handler](event-handlers)
 
