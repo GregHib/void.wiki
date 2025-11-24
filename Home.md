@@ -5,20 +5,25 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 > [!WARNING]
 > Some guides aren't up-to-date as Void is current undergoing some big changes regarding content scripts
 
-# Getting setup
+# For Players
 
 * [Playing the game](https://github.com/GregHib/void#installation-guide)
-* [Developer Setup](https://github.com/GregHib/void#development)
+* [How do I make myself admin?](player-rights#modifying-rights)
 
-# Guidelines
+# For Developers
+
+## Setup
+* [Developer Setup](https://github.com/GregHib/void#development)
+* [Contributing guidelines](https://github.com/GregHib/void/blob/main/CONTRIBUTING.md)
+
+## Guidelines
 
 * [Philosophy](philosophy)
 * [String Ids](string-identifiers)
-* [Contributing guidelines](https://github.com/GregHib/void/blob/main/CONTRIBUTING.md)
 
-# Writing your own content
+## Writing your own content
 
-### Basic concepts
+#### Basic concepts
 * [Scripts](scripts)
 * [Entities](entities)
 * [Interactions](interaction)
@@ -29,14 +34,14 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
   * [Adding shops](shops)
 * [Definitions and Config files](definitions)
 
-### Data
+#### Data
 * [Variables](character-variables)
 * [Clocks](clocks)
 * [Timers](timers)
 * Sounds
 * Teleports
 
-### Advanced concepts
+#### Advanced concepts
 * [Queues](queues)
 * [Combat](combat-scripts)
   * [Combat lifecycle](combat-lifecycle)
@@ -50,10 +55,9 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 * Delta's
 * Drops and variables
 
-# Guides
+## Guides
 
 * [How do I update my fork?](rebase)
-* [How do I make myself admin?](player-rights#modifying-rights)
 * [Creating a Script](https://github.com/GregHib/void/wiki/scripts#creating-a-script)
 * [Adding an npc](entities#adding-npcs)
 * [Adding an object](entities#adding-object)
