@@ -22,6 +22,11 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
 - Core Concepts
   - [Scripts](scripts)
   - [Entities](entities)
+    - [Players](players)
+    - [Bots](bots)
+    - [NPCs](npcs)
+    - [Objects](game-objects)
+    - [Floor Items](floor-items)
   - [Event Handlers](event-handlers)
   - [Interactions](interaction)
   - [Wildcards](wildcards)
