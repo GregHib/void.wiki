@@ -3,6 +3,14 @@ Game objects make up the entire game world from scenery and rocks on the floor, 
 Objects are all stored in the [`GameObjects`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/GameObjects.kt) map which can be access from scripts with:
 
 ```kotlin
+class MyContent(
+    val objects: GameObjects
+) : Script
+```
+
+Or
+
+```kotlin
 val objects: GameObjects by inject()
 ```
 
