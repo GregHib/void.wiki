@@ -23,7 +23,7 @@ Avoid properties for:
 You can access properties in [scripts](scripts) using the `Settings[...]` operator:
 
 ```kotlin
-val ticks = Settings["world.npcs.sheep.regrowTicks", 50]
+val x = Settings["world.home.x", 0]
 ```
 
 The second argument is the default value if the property is missing or invalid.
