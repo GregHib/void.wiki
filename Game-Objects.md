@@ -94,7 +94,7 @@ One object can also be replaced with another temporarily or permanently
 
 ```kotlin
 objectOperate("Slash", "web*") {
-    setAnimation("dagger_slash")
+    anim("dagger_slash")
     target.replace("web_slashed", ticks = TimeUnit.MINUTES.toTicks(1)) // Replace the object for 100 ticks
 }
 ```
