@@ -6,6 +6,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
 - Getting Started
   - [Installation](installation-guide)
   - [First launch](installation-guide#step-6-launch-the-server)
+  - [Game Settings](properties)
 - Player Commands
   - [How to make yourself admin](player-rights#modifying-rights)
   - [Spawning items](commands#item)
