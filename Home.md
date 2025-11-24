@@ -46,7 +46,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Update your fork](rebase)
   - [Creating a Script](https://github.com/GregHib/void/wiki/scripts#creating-a-script)
   - [Adding an npc](npcs#adding-npcs)
-  - [Adding an object](objects#adding-object)
+  - [Adding an object](game-objects#adding-object)
   - [Adding a item spawn](floor-items#adding-floor-items)
   - [Build your own client](client-building)
   - [Build your own cache](cache-building)
