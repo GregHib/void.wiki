@@ -1,9 +1,22 @@
-[Kotlin Scripts](https://kotlinlang.org/docs/custom-script-deps-tutorial.html), `.kts` files, are the starting point for quickly and easily writing content in Void. They remove the hassle of creating classes, functions and connecting them up with the rest of the game server code.
+Scripts are the backbone of content in Void they allow you to easily attach code to events that occur within the game engine.
+A script is any Kotlin class within the `game` module that implements the `Script` interface.
 
-All scripts belong in the `game` module under `world.gregs.voidps.world` (unless otherwise specified in `game.properties`)
+Anything registered in `init` is called when the server starts.
 
-![image](https://github.com/user-attachments/assets/bef39a5f-4e96-4c45-ba0a-23f7bf0a2a69)
-![Screenshot 2024-02-21 203331](https://github.com/GregHib/void/assets/5911414/95d87916-fb6c-4a59-a01e-6c369928341d)
+## Example
+
+```kotlin
+class Cows : Script {
+    init {
+        npcSpawn("cow_*") {
+            softTimers.start("eat_grass")
+        }
+    }
+}
+```
+
+> [!NOTE]
+> The string "cow_*" matches any NPC whose ID starts with cow_. Most script functions accept simple wildcard patterns like this.
 
 ## Creating a script
 
@@ -11,120 +24,52 @@ In IntelliJ right click the directory where you'd like to place to create a kotl
 
 ![Screenshot 2024-02-21 204031](https://github.com/GregHib/void/assets/5911414/a15c451c-0071-4c22-b650-aa886f6ceb45)
 
-Select `Kotlin script` from the list of options and enter a unique name for your script; it should start with an upper case and follow [CamelCaseConventions](https://en.wikipedia.org/wiki/Camel_case). 
+Enter the class name and select the `Class` option
 
-![Screenshot 2024-02-21 204100](https://github.com/GregHib/void/assets/5911414/9fdf2df9-b118-4a4d-9774-384ee619cc11)
+<img width="343" height="276" alt="image" src="https://github.com/user-attachments/assets/83dbb4ef-dccc-4353-a16a-23fcc4f7cab6" />
 
-Now your script is created you should add the package name to the top if it isn't there already, you might also get a prompt to add it automatically.
+A class will be created
 
-![Screenshot 2024-02-21 204136](https://github.com/GregHib/void/assets/5911414/2caf49f4-4ae0-4042-9577-441d6a2674cd)
+<img width="750" height="226" alt="image" src="https://github.com/user-attachments/assets/f117eacb-80f9-41c6-8f0f-5c2ca68e2b6f" />
 
-Now your script is ready and will automatically be picked up by the game engine the next time you run the game server.
+Now you can extend the `Script` interface and add an init function
 
-## Script functions
-
-There are a number of "helper functions" when writing scripts to make the process smoother, you can find examples of these all over the [docs](home) although a number of the basic one's can be found in [Entities](entities) and [Interactions](interactions).
-
-For example if you want to send a message when a player logs in you can use `playerSpawn`:
-
-```kotlin
-playerSpawn { player ->
-    player.message("Welcome to Void.", ChatType.Welcome)
-}
-```
-
-or adding a boost when consuming an item use `consume`:
-
-```kotlin
-consume("cup_of_tea") { player ->
-    player.levels.boost(Skill.Attack, 3)
-}
-```
+<img width="436" height="247" alt="image" src="https://github.com/user-attachments/assets/4dd407e1-516c-4cf2-b33f-adc6f9a03214" />
 
 
-It really depends on what content you want to write. It is recommended you look at [existing scripts](https://github.com/GregHib/void/tree/main/game/src/main/kotlin/world/gregs/voidps/world) similar to the content you want to make in order to discover functions to use and get started quickly.
+Now you can write your content using event handlers // TODO
+
+That's it! Scripts are discovered automatically next time your run the server.
+
+## Notes
+- Keep scripts focused to one [entity](entity) or one behaviour if an entity has a lot of options
+- Make sure scripts are located in the `content.` package (unless otherwise specified in [properties](properties))
+- Scripts are organised by location first, by type second
 
 
-Here's a few common ones:
+# Troubleshooting
 
-| Function name | Example usage |
-|---|---|
-| [Spawn](entities) | `worldSpawn {}`, `playerSpawn { player -> }`, `npcSpawn { npc -> }` |
-| Move | `move { player -> }`, `npcMove { npc -> }` |
-| [Interface](interfaces) Option | `interfaceOption("Open", "task_list", "task_system") {}` |
-| [Interface](interfaces) Opened | `interfaceOpen("price_checker") { player -> }` |
-| [Interface](interfaces) Closed | `interfaceClose("clan_chat_setup") { player -> }` |
-| [NPC Option](interaction) | `npcOperate("Talk-to", "aubury") {}`, `npcApproach("Collect", "banker*") {}` |
-| Commands | `command("test") {}`, `modCommand("players") {}`, `adminCommand("master") {}` |
-| [Timer](timers) Start | `timerStart("overload") { player: Player -> }`, `npcTimerStart("eat_grass") { npc -> }` |
-| [Timer](timers) Tick | `timerTick("overload") { player: Player -> }`, `npcTimerTick("eat_grass") { npc -> }` |
-| [Timer](timers) Stop | `timerStop("overload") { player: Player -> }`, `npcTimerStop("eat_grass") { npc -> }` |
-| Variable set | `variableSet("attack_style", "long_range") { player -> }` |
-| Item added | `itemAdded("avas_*", EquipSlot.Cape, "worn_equipment") { player -> }` |
-| Item removed | `itemRemoved("staff_of_light*", EquipSlot.Weapon, "worn_equipment") { player -> }` |
-| Item changed | `itemChange(EquipSlot.Weapon, "worn_equipment", Priority.HIGH) { player -> }` |
-| [Combat Hit](combat-scripts#calculations) | `combatHit { player -> }`, `npcCombatHit { npc -> }`, `characterCombatHit { character -> }` |
-| Special attack | `specialAttack("staff_of_light*") { player -> }` |
+It's possible script detection fails and a deleted or moved script can't be found. If this occurs you'll see a startup error like this:
 
-## Script debugging
-
-Normally you should have no problems adding and removing scripts but sometimes you might see the message on startup:
-
-> DEBUG [ContentLoader] No auto-generated script file found, falling back to manual search.
-
-This is not an issue however it will make startup slightly bit slower, it can be fixed by switching to the gradle builder or by adding a pre-build task to your build config:
-
-### Switch to gradle build and run
-
-`File | Settings | Build, Execution, Deployment | Build Tools | Gradle`
-And change your `build and run` executor from IntelliJ to Gradle.
-
-![image](https://github.com/user-attachments/assets/e07fe595-3057-4611-ab78-55723f1e96e2)
-
-This will automatically compile a list of scripts (found in game/src/main/resources/scripts.txt) each time you rebuild/run the game.
-
-### Adding build config pre-build task
-
-Edit your Main build configuration
-
-![image](https://github.com/user-attachments/assets/d02a841c-0ad5-49c9-84f9-092efadbbaa0)
-
-Under `Before launch` add a `Run Gradle task`
-
-![image](https://github.com/user-attachments/assets/f6e4c3a5-4c33-4e0d-b02c-2844f8c42220)
-
-Select the `:game` project and fill out the `Tasks` field with the name "collectSourcePaths"
- 
-![image](https://github.com/user-attachments/assets/6d804f50-7cfa-483b-87fa-ef10fc4d81aa)
-
-Click okay and drag the task before the `Build`:
-
-![image](https://github.com/user-attachments/assets/ffbcc7f6-0d34-4c4e-8987-38227d912b5a)
-
-Apply and enter.
-
-### Broken script
-
-If the server crashes on startup with an error similar to this message:
-```kotlin
-ERROR [ContentLoader] Failed to load script: content.script.name.Broken
-java.lang.ClassNotFoundException: content.script.name.Broken
+```txt
+ERROR [ContentLoader] Failed to load script: content.area.misthalin.lumbridge.farm.Cow
+java.lang.ClassNotFoundException: content.area.misthalin.lumbridge.farm.Cow
 	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
 	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
-	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
 	at java.base/java.lang.Class.forName0(Native Method)
-	at java.base/java.lang.Class.forName(Class.java:421)
-	at java.base/java.lang.Class.forName(Class.java:412)
-	at ContentLoader.loadScript(ContentLoader.kt:47)
-	at ContentLoader.load(ContentLoader.kt:28)
-	at Main.preload(Main.kt:86)
-	at Main.main(Main.kt:46)
-ERROR [ContentLoader] Make sure the scripts package is correct.
+	at java.base/java.lang.Class.forName(Class.java:413)
+	at java.base/java.lang.Class.forName(Class.java:404)
+	at ContentLoader.loadScript(ContentLoader.kt:54)
+	at ContentLoader.load(ContentLoader.kt:26)
+	at Main.preload(Main.kt:102)
+	at Main.main(Main.kt:56)
+ERROR [ContentLoader] If the file exists make sure the scripts package is correct.
+ERROR [ContentLoader] If the file has been deleted try running 'gradle cleanScriptMetadata'.
+ERROR [ContentLoader] Otherwise make sure the return type is written explicitly.
 ```
 
-It most likely means the script mentioned is missing a `package content.ScriptName` as mentioned in [Create a script](#creating-a-script).
-
-If however this isn't the case then it's possible your scripts.txt file got out of sync. You can fix this by running
+You can fix this by running
 ```gradle
 gradle collectSourcePaths
 ```
@@ -133,4 +78,4 @@ gradle collectSourcePaths
 ./gradlew collectSourcePaths
 ```
 
-Or manually deleting the scripts.txt file in `game/src/main/resources/`, `/game/out/production/resources/` or `/game/build/resources/main/`
+Or manually deleting the `scripts.txt` file in `game/src/main/resources/`
