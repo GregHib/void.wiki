@@ -56,7 +56,7 @@ spawns = [
 Floor items can also be removed with:
 
 ```kotlin
-npcFloorItemOperate("Take") {
+npcFloorItemOperate("Take") { (target) ->
     floorItems.remove(target)
 }
 ```
