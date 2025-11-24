@@ -3,6 +3,7 @@
 # Players
 - [Installation](./installation-guide)
 - [Commands](./commands)
+- [Properties](./properties)
 - [Common Issues](./troubleshooting)
 
 # Content Creation
