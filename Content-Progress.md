@@ -48,7 +48,7 @@ Running changelog for game content (not engine work) to keeps players and creato
 - Penguin Hide & Seek
 
 ## Bots
-- Only ~35 activities for them to do in Lumbridge
+- ~35 activities for them to do in Lumbridge
 
 ## Achievement Diary's
 - Lumbridge Easy
