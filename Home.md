@@ -9,7 +9,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 * [Playing the game](installation-guide)
 * [How do I make myself admin?](player-rights#modifying-rights)
-* [How do I spawn items?](commands#items)
+* [How do I spawn items?](commands#item)
 
 # For Developers
 
