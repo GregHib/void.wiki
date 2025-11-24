@@ -35,13 +35,13 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
     - [Inventories](inventories)
       - [Transactions](transactions)
       - [Shops](shops)
-  - [Config Files](config-files)
   - [Definitions](definitions)
+  - [Config Files](config-files)
   - [Variables](character-variables)
   - [Clocks](clocks)
   - [Timers](timers)
   - Sounds
-  - Teleports
+  - [Teleports](config-files#teleports)
 - Guides
   - [Update your fork](rebase)
   - [Creating a Script](https://github.com/GregHib/void/wiki/scripts#creating-a-script)
