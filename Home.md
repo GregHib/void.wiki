@@ -15,7 +15,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Common issues](troubleshooting)
 
 # Content Creation
-- Overview
+- [Overview](content-creation)
 - Setup
   - [IDE Setup](https://github.com/GregHib/void#development)
   - [Git Basics](rebase)
