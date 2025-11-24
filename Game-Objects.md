@@ -53,8 +53,6 @@ Or in functions with:
 val objects: GameObjects = get()
 ```
 
-## Finding objects
-
 The `GameObjects` map can be searched by `Tile` and id, layer or shape:
 
 ```kotlin
