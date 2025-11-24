@@ -41,7 +41,7 @@ Now you can write your content using event handlers // TODO
 
 That's it! Scripts are discovered automatically next time your run the server.
 
-*Next up*: [adding event handlers](event-handlers)
+**Next up**: [adding event handlers](event-handlers)
 
 ### Notes
 - Keep scripts focused to one [entity](entity) or one behaviour if an entity has a lot of options
