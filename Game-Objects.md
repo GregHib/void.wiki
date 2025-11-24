@@ -31,6 +31,8 @@ spawns = [
 ]
 ```
 
+## Finding Objects
+
 Objects are all stored in the [`GameObjects`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/GameObjects.kt) map which can be access from scripts with:
 
 ```kotlin
