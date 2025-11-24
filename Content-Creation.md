@@ -4,7 +4,7 @@ This page gives you a quick sense of what you can do and how to get started with
 
 ## Data Files
 
-Almost all game data lives in `.toml` files located inside the `/data/` folder. TOML is just `key = value` format, much like [Game Settings](game-settings).
+Almost all game data lives in `.toml` files located inside the `/data/` folder. TOML is just a `key = value` format, much like [Game Settings](game-settings).
 
 These files control names, stats, behaviours, prices, spawn locations, etc.
 
