@@ -16,6 +16,8 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
 
 # Content Creation
 - [Overview](content-creation)
+  - [Content Added](content-progress)
+  - [Content Planned](roadmap)
 - Setup
   - [IDE Setup](https://github.com/GregHib/void#development)
   - [Git Basics](rebase)
