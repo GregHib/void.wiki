@@ -1,5 +1,4 @@
-The game uses a standard `.properties` file (`game/src/main/resources/game.properties`) for server and world configuration.
-
+The game uses a standard [`game.properties`](https://github.com/GregHib/void/blob/main/game/src/main/resources/game.properties) file for server and world configuration.
 
 ## What is a property
 
