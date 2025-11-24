@@ -9,8 +9,8 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Game Settings](properties)
 - Player Commands
   - [How to make yourself admin](player-rights#modifying-rights)
-  - [Spawning items](commands#item)
   - [Using commands](commands)
+  - [Spawning items](commands#item)
 - Troubleshooting
   - [Common issues](troubleshooting)
 
