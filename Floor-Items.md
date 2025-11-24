@@ -1,5 +1,3 @@
-# Floor Items
-
 Floor items are items that are either spawned with `*.item-spawns.toml`, [dropped](drop-tables) by [Monsters](npcs) or by other [Players](players). They can be picked up to move them into a [Players](players) [Inventory](inventories).
 
 An item that is dropped will only be shown to the person it was dropped by/for and after `revealTicks` it will be shown to all [Players](players), `disappearTicks` after that it will be permanently deleted from the world.
