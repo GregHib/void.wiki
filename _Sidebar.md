@@ -1,4 +1,6 @@
 ### [**Home**](./home)
+- [Roadmap](./roadmap)
+- [Content Progress](./content-progress)
 
 # Players
 - [Installation](./installation-guide)
