@@ -44,3 +44,6 @@ objectOperate("Open", "*_chest") { }
 itemOnNPCOperate("bucket,bucket_of_milk", "dairy_cow") { }
 interfaceOption("*", "worn_equipment:*_slot") { }
 ```
+
+> [!NOTE]
+> For a more technical understand of how wildcards work see [Wildcard System](wildcard-system)
