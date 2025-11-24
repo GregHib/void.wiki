@@ -39,8 +39,6 @@ val playersNearby = players[Zone(402, 403)] // Get all players in 8x8 area
 
 ## Adding players
 
-There should be no need to add new players as it is already handled by the LoginServer, if you do happen to need access, see [PlayerAccountLoader](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/client/PlayerAccountLoader.kt).
-
 You can subscribe to new players being spawned with:
 ```kotlin
 playerSpawn {
