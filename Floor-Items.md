@@ -2,18 +2,15 @@ Floor items are items that are either spawned with `*.item-spawns.toml`, [droppe
 
 An item that is dropped will only be shown to the person it was dropped by/for and after `revealTicks` it will be shown to all [Players](players), `disappearTicks` after that it will be permanently deleted from the world.
 
-| Data | Description |
-|---|---|
-| Id | The type of item as a [String identifier](string-identifiers). |
-| Amount | The amount of the item in this [stack](inventories#item-stack-behaviour). |
-| [Definition](definitions) | Definition data about this particular type of item. |
-| Tile | The position of the item represented as an x, y, level coordinate. |
-| Reveal ticks | Number of ticks before an item is made public for everyone. |
-| Disappear ticks | Number of ticks before the item is permanently deleted. |
-| Owner | The original owner of the item. |
-
-
 Much the same as other entities, `FloorItems` contains and can be used to control all the floor items in the world, it can be accessed from scripts with:
+
+```kotlin
+class MyContent(
+    val floorItems: FloorItems
+) : Script
+```
+
+Or
 
 ```kotlin
 val floorItems: FloorItems by inject()
@@ -60,3 +57,15 @@ npcFloorItemOperate("Take") { (target) ->
     floorItems.remove(target)
 }
 ```
+
+## Floor item data
+
+| Data | Description |
+|---|---|
+| Id | The type of item as a [String identifier](string-identifiers). |
+| Amount | The amount of the item in this [stack](inventories#item-stack-behaviour). |
+| [Definition](definitions) | Definition data about this particular type of item. |
+| Tile | The position of the item represented as an x, y, level coordinate. |
+| Reveal ticks | Number of ticks before an item is made public for everyone. |
+| Disappear ticks | Number of ticks before the item is permanently deleted. |
+| Owner | The original owner of the item. |
