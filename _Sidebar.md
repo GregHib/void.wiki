@@ -1,4 +1,5 @@
-- [Home](./home)
+[Home](./home)
+
 # Players
 - [Installation](./installation-guide)
 - [Commands](./commands)
