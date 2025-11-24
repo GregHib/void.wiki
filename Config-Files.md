@@ -1,4 +1,4 @@
-Config files are `.toml` files stored in /data/ directory that can store pretty much any data - often related to a specific entity and only used to define [string ids](string-ids).
+Config files are `.toml` files stored in /data/ directory that can store pretty much any data - often related to a specific entity and only used to define [string ids](string-identifiers).
 
 Below is a list of configuration types, a description and example.
 
