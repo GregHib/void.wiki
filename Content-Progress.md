@@ -52,9 +52,19 @@ Running changelog for game content (not engine work) to keeps players and creato
 ## Achievement Diary's
 - Lumbridge Easy
 
-## Misc
-- Shops - nearly all
+
+## Players
 - Grand Exchange
 - Clan Chat 
-- Assisting
 - Trading
+- Assisting
+
+## Objects
+- Doors - most done
+- Teleports - most done
+
+## NPCs
+- Shops - nearly all
+- Spawns - most done
+- Animations - some missing
+- Combat - a lot missing
