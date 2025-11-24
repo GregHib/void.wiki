@@ -52,6 +52,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Philosophy](philosophy)
   - [String Ids](string-identifiers)
 - Technical Concepts
+  - [Wildcard system](wildcard-system)
   - [Queues](queues)
   - [Combat](combat-scripts)
     - [Combat lifecycle](combat-lifecycle)
