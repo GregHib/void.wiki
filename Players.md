@@ -63,8 +63,7 @@ playerDespawn {
 [Scripts](scripts) can subscribe to player options with:
 
 ```kotlin
-playerOperate("Req Assist") {
-}
+playerOperate("Req Assist") { }
 ```
 
 > [!TIP]
