@@ -1,8 +1,6 @@
-The game uses a standard [`game.properties`](https://github.com/GregHib/void/blob/main/game/src/main/resources/game.properties) file for server and world configuration.
+Properties are [Game Settings](game-settings) used to configure and customise a world by a server operator in the [`game.properties`](https://github.com/GregHib/void/blob/main/game/src/main/resources/game.properties) file.
 
 ## What is a property
-
-Properties are [Game Settings](game-settings) used to configure and customise a server.
 
 Use properties for:
 - Server-wide behaviour (xp rates, movement rules)
