@@ -1,4 +1,4 @@
-Properties listed in the [`game.properties`](https://github.com/GregHib/void/blob/main/game/src/main/resources/game.properties) file allows you to customise the server to your liking.
+Game settings are listed in the [`game.properties`](https://github.com/GregHib/void/blob/main/game/src/main/resources/game.properties) file allows you to customise the server to your liking.
 
 The most common and useful ones to players will be:
 
