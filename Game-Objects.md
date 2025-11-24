@@ -1,5 +1,36 @@
 Game objects make up the entire game world from scenery and rocks on the floor, to castle walls and trees there are over 3.5 million game objects across the world. The majority of objects are inactive and never change, other objects are active and can be interacted with by [Players](players).
 
+## Configuration
+
+Objects have one type of [config file](config-files#objects) for storing information ending in `.objs.toml`
+
+```toml
+[crashed_star_falling_object]
+id = 38659
+examine = "It's a crashed star."
+
+[crashed_star_tier_9]
+id = 38660
+collect_for_next_layer = 15
+mining = {
+  level = 90,
+  ores = [ "stardust" ],
+  gems = true
+}
+examine = "This is a size-9 star."
+```
+
+This information can be obtained using `obj.def["examine", ""]` see [definition extras](definitions#definition-extras) for more info.
+
+### Spawns
+Permanent object changes should be added to [`/data/*.obj-spawns.toml`](https://github.com/GregHib/void/blob/main/data/area/misthalin/edgeville/edgeville.obj-spawns.toml) files to be spawned every time the world loads:
+
+```toml
+spawns = [
+  { id = "crate", x = 3081, y = 3488, type = 10, rotation = 1 },
+]
+```
+
 Objects are all stored in the [`GameObjects`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/GameObjects.kt) map which can be access from scripts with:
 
 ```kotlin
@@ -45,14 +76,6 @@ val obj = objects.add("fire", tile, shape = ObjectShape.CENTRE_PIECE_STRAIGHT, r
 ```
 > [!WARNING]
 > Adding a object will override existing objects with the same `ObjectLayer`.
-
-Permanent changes should be added to [`/data/*.obj-spawns.toml`](https://github.com/GregHib/void/blob/main/data/area/misthalin/edgeville/edgeville.obj-spawns.toml) files to be spawned every time the world loads:
-
-```toml
-spawns = [
-  { id = "crate", x = 3081, y = 3488, type = 10, rotation = 1 },
-]
-```
 
 ## Removing objects
 
