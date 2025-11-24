@@ -16,7 +16,7 @@ class Cows : Script {
 ```
 
 > [!NOTE]
-> The string "cow_*" matches any NPC whose ID starts with cow_. Most script functions accept simple wildcard patterns like this.
+> The string `"cow_*"` matches any NPC whose ID starts with cow_. Most script functions accept simple [wildcard patterns](wildcards) like this.
 
 ## Creating a script
 
