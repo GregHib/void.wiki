@@ -3,7 +3,7 @@ Players are the characters controlled by people, they are used to explore the wo
 
 ## Finding players
 
-Most code used throughout the game will already have access to the Player in question, in the situations where one player needs to find or reference another player they can be searched for in the worlds list of [`Players`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/player/Players.kt#L9).
+Most code will already have access to the player in question, in the situations where one player needs to find or reference another player they can be searched for in the worlds list of [`Players`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/player/Players.kt#L9).
 
 The `Players` list can be accessed by any [scripts](scripts) class constructor:
 
