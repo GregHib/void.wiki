@@ -1,3 +1,9 @@
+
+Requirements:
+- Java installed (https://adoptium.net/en-GB/temurin/releases?package=jre)
+- 410MB storage space
+- File extraction tool like WinRar, 7Zip or Windows 7/8/10/11 has one built in
+
 # Step 1: Download the latest server .zip
 
 [Server Release Page Link](https://github.com/GregHib/void/releases)
