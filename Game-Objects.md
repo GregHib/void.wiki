@@ -1,0 +1,86 @@
+
+Game objects make up the entire game world from scenery rocks on the floor, to castle walls and trees there are over 3.5 million game objects across the world. The majority of objects are inactive and never change, other objects are active and can be interacted with by [Players](players).
+
+
+Due to the shear number of objects in the world they are stored with little information compared to other entities, a game object stores:
+
+
+Objects are all stored in the [`GameObjects`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/GameObjects.kt) map which can be access from scripts with:
+
+
+```kotlin
+val objects: GameObjects by inject()
+```
+
+Or in functions with:
+
+```kotlin
+val objects: GameObjects = get()
+```
+
+## Finding objects
+
+The `GameObjects` map can be searched by `Tile` and id, layer or shape:
+
+```kotlin
+val tile = Tile(3200, 3200)
+val objectsUnder = objects.get(tile) // Get all objects on a tile
+
+val gameObject = objects.get(tile, "large_door_opened") // Get specific object by id
+
+val gameObject = objects.getShape(tile, ObjectShape.WALL_CORNER) // Get specific object by shape
+
+val gameObject = objects.getLayer(tile, ObjectLayer.WALL_DECORATION) // Get specific object by layer
+```
+
+## Adding objects
+
+New objects can be spawned with `GameObjects` `add()` function allowing scripts to modify the world at any time
+
+```kotlin
+// Temporarily add a fire for 60 ticks
+val obj = objects.add("fire", tile, shape = ObjectShape.CENTRE_PIECE_STRAIGHT, rotation = 0, ticks = 60)
+```
+> [!WARNING]
+> Adding a object will override existing objects with the same `ObjectLayer`.
+
+Permanent changes should be added to [`/data/*.obj-spawns.toml`](https://github.com/GregHib/void/blob/main/data/area/misthalin/edgeville/edgeville.obj-spawns.toml) files to be spawned every time the world loads:
+
+```toml
+spawns = [
+  { id = "crate", x = 3081, y = 3488, type = 10, rotation = 1 },
+]
+```
+
+## Removing objects
+
+Objects can also be removed temporarily or permanently
+
+```kotlin
+objectOperate("Pick", "wheat") {
+    target.remove(30) // Remove the object for 30 ticks
+    message("You pick some wheat.")
+}
+```
+
+## Replacing objects
+
+One object can also be replaced with another temporarily or permanently
+
+```kotlin
+objectOperate("Slash", "web*") {
+    setAnimation("dagger_slash")
+    target.replace("web_slashed", ticks = TimeUnit.MINUTES.toTicks(1)) // Replace the object for 100 ticks
+}
+```
+
+## Object Data
+
+
+| Data | Description |
+|---|---|
+| Id | The type of object as a [String identifier](string-identifiers). |
+| Tile | The position of the object as an x, y, level coordinate. |
+| [Definition](definitions) | Definition data about this particular type of object. |
+| [Shape](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/ObjectShape.kt) | The type of object, used for layering and interaction path finding. |
+| Rotation | A number between 0-3 which represents the direction the object is facing. |
