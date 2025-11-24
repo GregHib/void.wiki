@@ -4,7 +4,7 @@ An item that is dropped will only be shown to the person it was dropped by/for a
 
 ## Configuration
 
-## Definitions
+### Definitions
 
 [`*.items.toml`](https://github.com/GregHib/void/blob/main/data/skill/farming/basket.items.toml)
 
