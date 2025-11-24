@@ -7,7 +7,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 # For Players
 
-* [Playing the game](https://github.com/GregHib/void#installation-guide)
+* [Playing the game](installation-guide)
 * [How do I make myself admin?](player-rights#modifying-rights)
 
 # For Developers
