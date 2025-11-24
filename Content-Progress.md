@@ -27,6 +27,7 @@ Running changelog for game content (not engine work) to keeps players and creato
 - King Black Dragon
 - Godwars Dungeon (Not Nex)
 - Giant Mole
+- Dagannoth Kings
 
 ## Transport
 - Charter Ships
