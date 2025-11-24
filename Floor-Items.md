@@ -2,6 +2,42 @@ Floor items are items that are either spawned with `*.item-spawns.toml`, [droppe
 
 An item that is dropped will only be shown to the person it was dropped by/for and after `revealTicks` it will be shown to all [Players](players), `disappearTicks` after that it will be permanently deleted from the world.
 
+## Configuration
+
+## Definitions
+
+[`*.items.toml`](https://github.com/GregHib/void/blob/main/data/skill/farming/basket.items.toml)
+
+```toml
+[basket]
+id = 5376
+price = 1
+limit = 1000
+weight = 0.028
+examine = "An empty fruit basket."
+
+[basket_noted]
+id = 5377
+
+[apples_1]
+id = 5378
+weight = 0.056
+empty = "basket"
+examine = "A fruit basket filled with apples."
+```
+
+
+### Spawns
+
+Permanent and re-spawning floor items should be added to [`/data/*.item-spawns.toml`](https://github.com/GregHib/void/blob/main/data/minigame/blast_furnace/blast_furnace.item-spawns.toml) [config files](config-files#items):
+
+```toml
+spawns = [
+  { id = "spade", x = 1951, y = 4964, delay = 100, members = true },
+]
+```
+
+## Finding floor items
 Much the same as other entities, `FloorItems` contains and can be used to control all the floor items in the world, it can be accessed from scripts with:
 
 ```kotlin
@@ -22,8 +58,6 @@ Or in functions with:
 val floorItems: FloorItems = get()
 ```
 
-## Find floor items
-
 Floor items can be found searched for by `Tile` or `Zone`:
 
 ```kotlin
@@ -38,14 +72,6 @@ Items can be spawned onto the floor with:
 
 ```kotlin
 val floorItem = floorItems.add(tile, "ashes", revealTicks = 90, disappearTicks = 60)
-```
-
-Reoccurring floor items should be added to [`/data/*.item-spawns.toml`](https://github.com/GregHib/void/blob/main/data/minigame/blast_furnace/blast_furnace.item-spawns.toml) config files:
-
-```toml
-spawns = [
-  { id = "spade", x = 1951, y = 4964, delay = 100, members = true },
-]
 ```
 
 ## Removing floor items
