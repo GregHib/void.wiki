@@ -1,12 +1,6 @@
-
-Game objects make up the entire game world from scenery rocks on the floor, to castle walls and trees there are over 3.5 million game objects across the world. The majority of objects are inactive and never change, other objects are active and can be interacted with by [Players](players).
-
-
-Due to the shear number of objects in the world they are stored with little information compared to other entities, a game object stores:
-
+Game objects make up the entire game world from scenery and rocks on the floor, to castle walls and trees there are over 3.5 million game objects across the world. The majority of objects are inactive and never change, other objects are active and can be interacted with by [Players](players).
 
 Objects are all stored in the [`GameObjects`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/GameObjects.kt) map which can be access from scripts with:
-
 
 ```kotlin
 val objects: GameObjects by inject()
@@ -76,6 +70,7 @@ objectOperate("Slash", "web*") {
 
 ## Object Data
 
+Due to the shear number of objects in the world they are stored with little information compared to other entities, a game object stores:
 
 | Data | Description |
 |---|---|
