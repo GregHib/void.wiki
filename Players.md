@@ -99,4 +99,4 @@ playerOperate("Req Assist") {
 ```
 
 > [!TIP]
-> See [interactions](interactions) for more info including the difference between operate and approach interactions.
+> See [interactions](interaction) for more info including the difference between operate and approach interactions.
