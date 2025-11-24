@@ -36,7 +36,7 @@ Useful when matching a few unrelated IDs:
 
 # Where You'll Use Wildcards
 
-Wildcards are used anywhere an id is accepted in [event-handler](event-handlers)
+Wildcards are used anywhere an ID is accepted in [event handlers](event-handlers).
 
 ```kotlin
 npcSpawn("cow_*") { }
