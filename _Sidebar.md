@@ -1,5 +1,6 @@
 # Intro
 * [Home](./home)
+* [Install Guide](./installation-guide)
 * [Getting Started](https://github.com/GregHib/void#development)
 * [Troubleshooting](./troubleshooting)
 * [Philosophy](./philosophy)
