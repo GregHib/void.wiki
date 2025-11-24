@@ -22,7 +22,9 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
 - Core Concepts
   - [Scripts](scripts)
   - [Entities](entities)
+  - [Event Handlers](event-handlers)
   - [Interactions](interaction)
+  - [Wildcards](wildcards)
   - [Interfaces](interfaces)
   - [Dialogues](dialogues)
   - [Inventories](inventories)
