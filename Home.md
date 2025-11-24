@@ -7,7 +7,7 @@ It's designed to be fast, lighweight and easy to write content for, a modern bas
 
 # Getting setup
 
-* [Playing the game](https://github.com/GregHib/void#quick-setup)
+* [Playing the game](https://github.com/GregHib/void#installation-guide)
 * [Developer Setup](https://github.com/GregHib/void#development)
 
 # Guidelines
