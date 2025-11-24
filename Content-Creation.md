@@ -1,4 +1,4 @@
-Void’s content system is designed to be approachable at every skill level. Whether you just want to tweak a few values or build full-blown mechanics, you can work entirely in simple text-based `.toml` files, lightweight Kotlin scripts, or a mix of both.
+Void’s content system is designed to be approachable at every skill level. Whether you just want to tweak a few values or build full-blown mechanics, you can work entirely in simple text-based `.toml` [config files](config-files), lightweight [scripts](scripts), or a mix of both.
 
 This page gives you a quick sense of what you can do and how to get started without being a programmer.
 
