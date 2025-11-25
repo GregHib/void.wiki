@@ -7,7 +7,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Agility: A few [uncommon courses not added](https://github.com/GregHib/void/issues/484)
 - Farming: in-progress
 - Slayer: Durael added but not others
-- Thieving: [Few bits missing](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
+- Thieving: [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
 - Hunter: [coming soon.](roadmap)
 - Summoning: pouches & scrolls creation added
 - Dungeoneering: not started
