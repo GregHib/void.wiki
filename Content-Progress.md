@@ -1,4 +1,4 @@
-Running changelog for game content (not engine work) to keeps players and creators aware of what exists and what hasn't been added yet.
+On-going list of game content added to keep people aware of what exists and what hasn't been added yet.
 
 ## Skills
 
