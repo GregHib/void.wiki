@@ -12,6 +12,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Summoning: pouches & scrolls creation added
 - Dungeoneering: not started
 - Construction: not started
+- Magic: A lot of non-combat spells not added yet
 
 ## Quests
 
@@ -59,6 +60,11 @@ On-going list of game content added to keep people aware of what exists and what
 - Clan Chat 
 - Trading
 - Assisting
+- Combat
+  - PvP
+  - PvM
+  - All weapons
+  - All special attacks
 
 ## Objects
 - Doors - most done
