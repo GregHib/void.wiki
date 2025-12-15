@@ -13,7 +13,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Dungeoneering: not started
 - Construction: not started
 - Magic: A lot of non-combat spells not added yet
-- Cooking: No brewing
+- Cooking: No ale brewing
 
 ## Quests
 
