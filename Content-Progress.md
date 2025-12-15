@@ -5,7 +5,7 @@ On-going list of game content added to keep people aware of what exists and what
 <img width="240" height="333" alt="skill-progress" src="https://github.com/user-attachments/assets/01bb801d-b8b9-4323-a2b0-a898f53a66f8" />
 
 - Agility: A few [uncommon courses not added](https://github.com/GregHib/void/issues/484)
-- Farming: in-progress, no calquat patches
+- Farming: in-progress, no calquat patches, no herblore habitat
 - Slayer: Durael added but not others
 - Thieving: [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
 - Hunter: [coming soon.](roadmap)
