@@ -3,7 +3,6 @@ General long term direction, see [project](https://github.com/GregHib/void/pull/
 ## In Progress
 
 - Wiki improvements
-- [Farming](https://github.com/GregHib/void/issues/749)
 
 ## Coming Up (In no particular order)
 
@@ -28,6 +27,7 @@ General long term direction, see [project](https://github.com/GregHib/void/pull/
 
 ## Recently Completed
 
+- Farming [#814](https://github.com/GregHib/void/issues/814)
 - Full content script rewrite [#751](https://github.com/GregHib/void/issues/751)
 - Ring of life & Phoenix necklaces [#781](https://github.com/GregHib/void/pull/781)
 - Plague City Quest [#778](https://github.com/GregHib/void/pull/778)
