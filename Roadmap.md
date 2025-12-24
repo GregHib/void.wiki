@@ -1,8 +1,8 @@
-General long term direction, see [project](https://github.com/GregHib/void/pull/765) for the latest active work (poke me if this isn't up-to-date)
+General long term direction, see [project](https://github.com/users/GregHib/projects/3) for the latest active work (poke me if this isn't up-to-date)
 
 ## In Progress
 
-- Wiki improvements
+- Definition improvements
 
 ## Coming Up (In no particular order)
 
@@ -27,6 +27,7 @@ General long term direction, see [project](https://github.com/GregHib/void/pull/
 
 ## Recently Completed
 
+- Wiki improvements
 - Farming [#814](https://github.com/GregHib/void/issues/814)
 - Full content script rewrite [#751](https://github.com/GregHib/void/issues/751)
 - Ring of life & Phoenix necklaces [#781](https://github.com/GregHib/void/pull/781)
