@@ -3,6 +3,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 ## In Progress
 
 - Definition improvements
+- Magic Carpet rides
 
 ## Coming Up (In no particular order)
 
@@ -13,7 +14,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - Ancient Effigies
 - Evil Tree
 - Corporeal Beast
-- Magic Carpet rides
 - [More Slayer Masters](https://github.com/GregHib/void/issues/503)
 
 ## Not happening for a while
