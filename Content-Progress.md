@@ -2,7 +2,7 @@ On-going list of game content added to keep people aware of what exists and what
 
 ## Skills
 
-<img width="240" height="333" alt="skill-progress" src="https://github.com/user-attachments/assets/01bb801d-b8b9-4323-a2b0-a898f53a66f8" />
+<img width="240" height="333" alt="skill-progress" src="https://github.com/user-attachments/assets/f294683c-1d15-4c8a-af8f-1f943e10e9d2" />
 
 - Agility: A few [uncommon courses not added](https://github.com/GregHib/void/issues/484), [shortcuts only up to level 40](https://github.com/GregHib/void/pull/639)
 - Farming: [missing calquat/mushroom patches and some disease chances](https://github.com/GregHib/void/issues/749)
