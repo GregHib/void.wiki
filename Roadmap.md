@@ -3,7 +3,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 ## In Progress
 
 - Definition improvements
-- Magic Carpet rides
 
 ## Coming Up (In no particular order)
 
@@ -27,6 +26,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## Recently Completed
 
+- Magic Carpet rides [#820](https://github.com/GregHib/void/pull/820)
 - Wiki improvements
 - Farming [#814](https://github.com/GregHib/void/issues/814)
 - Full content script rewrite [#751](https://github.com/GregHib/void/issues/751)
