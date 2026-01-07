@@ -8,11 +8,11 @@ Then replace the `storage=files` line in `game.properties` with `storage=databas
 
 ```properties
 storage=database
-database_username=postgres # The database username
-database_password=password # The database password
-database_driver=org.postgresql.Driver # The database driver - see JDBC
-database_jdbc_url=jdbc:postgresql://localhost:5432/game?reWriteBatchedInserts=true
-database_pool=4 # Number of connections to use
+storage.database.username=postgres # The database username
+storage.database.password=password # The database password
+storage.database.driver=org.postgresql.Driver # The database driver - see JDBC
+storage.database.jdbcUrl=jdbc:postgresql://localhost:5432/game?reWriteBatchedInserts=true
+stoage.database.poolSize=4 # Number of connections to use
 ```
 
 ### JDBC
@@ -41,8 +41,8 @@ Which will create `/game/build/distributions/void-dev.zip` for you to use.
 3. In `game.properties` set the driver class name and jdbc url (as well as login credentials)
 
 ```properties
-database_driver=com.mysql.jdbc.Driver
-database_jdbc_url=jdbc:mysql://localhost:3306/game
+storage.database.driver=com.mysql.jdbc.Driver
+storage.database.jdbcUrl=jdbc:mysql://localhost:3306/game
 ```
 
 > [!TIP]
