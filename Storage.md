@@ -4,10 +4,10 @@ By default void saves players to `/data/saves/*.toml` however when running in a 
 
 Storage using Postgresql is simple, first you must build the server with the database module by passing `-PincludeDb = true` in your gradle build command, or adding `includeDb = true` in the gradle.properties file before building your server or jar file.
 
-Then replace the `storage=files` line in `game.properties` with `storage=database` and fill out the following details about your database:
+Then replace the `storage.type=files` line in `game.properties` with `storage.type=database` and fill out the following details about your database:
 
 ```properties
-storage=database
+storage.type=database
 storage.database.username=postgres # The database username
 storage.database.password=password # The database password
 storage.database.driver=org.postgresql.Driver # The database driver - see JDBC
