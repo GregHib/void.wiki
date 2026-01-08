@@ -41,7 +41,7 @@ Which will create `/game/build/distributions/void-dev.zip` for you to use.
 3. In `game.properties` set the driver class name and jdbc url (as well as login credentials)
 
 ```properties
-storage.database.driver=com.mysql.jdbc.Driver
+storage.database.driver=com.mysql.cj.jdbc.Driver
 storage.database.jdbcUrl=jdbc:mysql://localhost:3306/game
 ```
 
