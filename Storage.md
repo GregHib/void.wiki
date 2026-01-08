@@ -45,6 +45,8 @@ storage.database.driver=com.mysql.cj.jdbc.Driver
 storage.database.jdbcUrl=jdbc:mysql://localhost:3306/game
 ```
 
+4. For some non-concurrent databases
+
 > [!TIP]
 > This information can be found by googling "mysql jdbc driver maven" and "mysql jdbc driver class name"
 
