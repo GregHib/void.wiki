@@ -20,6 +20,8 @@ Java database connectivity (JDBC) is a specification for connecting to multiple 
 By default Void only comes bundled with the Postgresql Driver but can support all major database providers.
 
 ## Driver Support
+> [!CAUTION]
+> MySql is no longer supported due to lack of ARRAY type support
 
 Follow these steps to add support for your desired database, for this example we will add support for MySQL:
 
