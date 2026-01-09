@@ -2,6 +2,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## In Progress
 
+- More slayer monsters
 - Definition improvements
 
 ## Coming Up (In no particular order)
@@ -26,6 +27,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## Recently Completed
 
+- Combat config improvements [#825](https://github.com/GregHib/void/pull/825)
 - Magic Carpet rides [#820](https://github.com/GregHib/void/pull/820)
 - Wiki improvements
 - Farming [#814](https://github.com/GregHib/void/issues/814)
