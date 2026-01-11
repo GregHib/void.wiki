@@ -34,7 +34,16 @@ target_hit = { offense = "slash", max = 10 } # Damage roll applied to target
 multi_target_area = "boss_dungeon"           # Area to select multi-targets from (single target if blank)
 
 ## On Impact
-impact_anim = "" # TODO
+impact_anim = "anim_id"                   # TODO
+impact_gfx = "gfx_id"                     #
+impact_sound = "sound_id"                 #
+miss_gfx = "gfx_id"                       #
+miss_sound = "sound_id"                   #
+impact_regardless = false                 #
+impact_drain { id = "skill", amount = 1 } #
+impact_freeze = 10                        #
+impact_poison = 10                        #
+impact_message = "You have been frozen!"  #
 ```
 
 > See [CombatDefinition](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/data/config/CombatDefinition.kt) for more detailed documentation.
@@ -44,7 +53,8 @@ impact_anim = "" # TODO
 combat_def = "combat_id"
 max_hit_crush = 100 # Max hit's can be overridden
 ```
-
+## Multiples
+Hits, drains, sounds, gfxs, projectiles
 ## Sounds
 
 ```toml
