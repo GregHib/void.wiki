@@ -34,16 +34,16 @@ target_hit = { offense = "slash", max = 10 } # Damage roll applied to target
 multi_target_area = "boss_dungeon"           # Area to select multi-targets from (single target if blank)
 
 ## On Impact
-impact_anim = "anim_id"                   # TODO
-impact_gfx = "gfx_id"                     #
-impact_sound = "sound_id"                 #
-miss_gfx = "gfx_id"                       #
-miss_sound = "sound_id"                   #
-impact_regardless = false                 #
-impact_drain { id = "skill", amount = 1 } #
-impact_freeze = 10                        #
-impact_poison = 10                        #
-impact_message = "You have been frozen!"  #
+impact_anim = "anim_id"                   # Animation to play once hit
+impact_gfx = "gfx_id"                     # Graphic to play once hit
+impact_sound = "sound_id"                 # Sound to play on target once hit
+miss_gfx = "gfx_id"                       # Graphic to play on hit if no damage dealt
+miss_sound = "sound_id"                   # Sound to play on hit if no damage dealt
+impact_regardless = false                 # Whether to switch between impact_/miss_ on hit or always use impact_gfx/sounds
+impact_drain = { id = "skill", amount = 1 } # Targets skill(s) to drain on impact
+impact_freeze = 10                        # Ticks to freeze target for
+impact_poison = 10                        # Damage to poison target with
+impact_message = "You have been frozen!"  # Message to send target on impact
 ```
 
 > See [CombatDefinition](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/data/config/CombatDefinition.kt) for more detailed documentation.
@@ -53,21 +53,34 @@ impact_message = "You have been frozen!"  #
 combat_def = "combat_id"
 max_hit_crush = 100 # Max hit's can be overridden
 ```
+
 ## Multiples
-Hits, drains, sounds, gfxs, projectiles
+Lots of fields can have more than one value e.g. hits, drains, sounds, gfxs, projectiles. 
+
+```toml
+sounds = [
+    { id = "sound_id" },
+    { id = "sound_id_2" },
+] 
+```
+
 ## Sounds
 
 ```toml
-sound = { id = "", radius = 5 }
+sound = { id = "sound_id", radius = 5 }
 ```
 
 ## Graphics
 
 ```toml
-gfx = { id = "", area = true }
+gfx = { id = "gfx_id", area = true }
 ```
-## Hits
+
+## Mixed type hits
+Hits can also mix their offensive and defensive types. 
+
+For example [Magical-Ranged](https://oldschool.runescape.wiki/w/Magical_ranged) hits roll accuracy against magic but can be blocked via protect from missiles and show as a ranged hitsplat. 
 
 ```toml
-hits = []
+hit = { offense = "range", defence = "magic", min = 100, max = 150 } 
 ```
