@@ -34,16 +34,16 @@ target_hit = { offense = "slash", max = 10 } # Damage roll applied to target
 multi_target_area = "boss_dungeon"           # Area to select multi-targets from (single target if blank)
 
 ## On Impact
-impact_anim = "anim_id"                   # Animation to play once hit
-impact_gfx = "gfx_id"                     # Graphic to play once hit
-impact_sound = "sound_id"                 # Sound to play on target once hit
-miss_gfx = "gfx_id"                       # Graphic to play on hit if no damage dealt
-miss_sound = "sound_id"                   # Sound to play on hit if no damage dealt
-impact_regardless = false                 # Whether to switch between impact_/miss_ on hit or always use impact_gfx/sounds
+impact_anim = "anim_id"                     # Animation to play once hit
+impact_gfx = "gfx_id"                       # Graphic to play once hit
+impact_sound = "sound_id"                   # Sound to play on target once hit
+miss_gfx = "gfx_id"                         # Graphic to play on hit if no damage dealt
+miss_sound = "sound_id"                     # Sound to play on hit if no damage dealt
+impact_regardless = false                   # Whether to switch between impact_/miss_ on hit or always use impact_gfx/sounds
 impact_drain = { id = "skill", amount = 1 } # Targets skill(s) to drain on impact
-impact_freeze = 10                        # Ticks to freeze target for
-impact_poison = 10                        # Damage to poison target with
-impact_message = "You have been frozen!"  # Message to send target on impact
+impact_freeze = 10                          # Ticks to freeze target for
+impact_poison = 10                          # Damage to poison target with
+impact_message = "You have been frozen!"    # Message to send target on impact
 ```
 
 > See [CombatDefinition](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/data/config/CombatDefinition.kt) for more detailed documentation.
