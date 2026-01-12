@@ -2,6 +2,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## In Progress
 
+- Fight caves
 - More slayer monsters
 - Definition improvements
 
@@ -18,7 +19,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## Not happening for a while
 
-- Fight Caves
 - Pest Control
 - Improved AI Bots [#209](https://github.com/GregHib/void/issues/209)
 - Better Bot movement [#114](https://github.com/GregHib/void/issues/114)
