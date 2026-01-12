@@ -27,6 +27,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## Recently Completed
 
+- Chaos Elemental [#828](https://github.com/GregHib/void/pull/828)
 - Accurate combat mechanics [#826](https://github.com/GregHib/void/pull/826)
 - Combat config improvements [#825](https://github.com/GregHib/void/pull/825)
 - Magic Carpet rides [#820](https://github.com/GregHib/void/pull/820)
