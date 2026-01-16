@@ -30,6 +30,8 @@ On-going list of game content added to keep people aware of what exists and what
 - Godwars Dungeon (Not Nex)
 - Giant Mole
 - Dagannoth Kings
+- Chaos Elemental
+- Jad
 
 ## Transport
 - Charter Ships
@@ -45,6 +47,7 @@ On-going list of game content added to keep people aware of what exists and what
 
 ## Minigames
 - Sorceress' Garden
+- TzHaar Fight Caves
 
 ## Distractions & Diversions
 - Shooting Star
