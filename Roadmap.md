@@ -2,7 +2,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## In Progress
 
-- Fight caves
 - More slayer monsters
 - Definition improvements
 
@@ -10,7 +9,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 - [Hunter](https://github.com/GregHib/void/issues/750)
 - Barrows
-- Chaos elemental
 - Kalphite Queen
 - Ancient Effigies
 - Evil Tree
@@ -27,6 +25,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## Recently Completed
 
+- Fight caves [#832](https://github.com/GregHib/void/pull/832)
 - Chaos Elemental [#828](https://github.com/GregHib/void/pull/828)
 - Accurate combat mechanics [#826](https://github.com/GregHib/void/pull/826)
 - Combat config improvements [#825](https://github.com/GregHib/void/pull/825)
