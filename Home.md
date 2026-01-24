@@ -47,6 +47,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - Sounds
   - [Teleports](config-files#teleports)
 - Guides
+  - [How to read an error](Reading-errors)
   - [Update your fork](rebase)
   - [Creating a Script](https://github.com/GregHib/void/wiki/scripts#creating-a-script)
   - [Adding an npc](npcs#adding-npcs)
