@@ -20,7 +20,9 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Content Planned](roadmap)
 - Setup
   - [IDE Setup](https://github.com/GregHib/void#development)
-  - [Git Basics](rebase)
+  - Git Basics
+    - [Updating](update)
+    - [Rebasing](rebase)
 - Core Concepts
   - [Scripts](scripts)
     - [Event Handlers](event-handlers)
