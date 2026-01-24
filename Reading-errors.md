@@ -186,6 +186,6 @@ Caused by: java.lang.IllegalArgumentException: Duplicate item id found 'dragon_s
 <li>treasure_trail.items.toml</li>
 <li>Rename the duplicate</li>
 </ul>
-<details>
+</details>
 
 
