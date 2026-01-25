@@ -25,6 +25,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## Recently Completed
 
+- Fremennik Slayer Dungeon [#851](https://github.com/GregHib/void/pull/851)
 - Fight caves [#832](https://github.com/GregHib/void/pull/832)
 - Chaos Elemental [#828](https://github.com/GregHib/void/pull/828)
 - Accurate combat mechanics [#826](https://github.com/GregHib/void/pull/826)
