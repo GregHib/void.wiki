@@ -52,6 +52,8 @@ The BotManager is responsible for:
 # Navigation Graph
 The Navigation Graph is a simplified representation of the world which bots can use to efficiently plan how to walk between locations like cities.
 
+<img width="1280" height="796" alt="image" src="https://github.com/user-attachments/assets/6bd47cb9-28db-4f3a-bfb4-e45106ee8c31" />
+
 ## Edges
 
 ## Virtual (teleport) edges
