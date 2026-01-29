@@ -14,6 +14,8 @@ On-going list of game content added to keep people aware of what exists and what
 - Construction: not started
 - Magic: A lot of non-combat spells not added yet
 - Cooking: No ale brewing
+- Fishing: [Not all fishing spots added](https://github.com/GregHib/void/issues/859)
+
 
 ## Quests
 
