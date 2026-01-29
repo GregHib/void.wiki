@@ -55,6 +55,13 @@ On-going list of game content added to keep people aware of what exists and what
 - Shooting Star
 - Penguin Hide & Seek
 
+## Dungeons
+- Lumbridge swamp dungeon
+- Varrock dungeon
+- Edgeville dungeon
+- Fremennik Slayer Dungeon
+- TzHaar City
+
 ## Bots
 - ~35 activities for them to do in Lumbridge
 
