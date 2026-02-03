@@ -1,3 +1,5 @@
+All code submitted must be ran through spotless. To run spotless:
+
 1. Open gradle tab
 2. Press "Execute Gradle Task" button
 3. Enter spotlessApply
