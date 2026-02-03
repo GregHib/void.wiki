@@ -48,7 +48,6 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Teleports](config-files#teleports)
 - Guides
   - [How to read an error](Reading-errors)
-  - [How to auto-format code](How-to-auto-format-code)
   - [Update your fork](rebase)
   - [Creating a Script](https://github.com/GregHib/void/wiki/scripts#creating-a-script)
   - [Adding an npc](npcs#adding-npcs)
@@ -57,6 +56,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Build your own client](client-building)
   - [Build your own cache](cache-building)
   - [Adding a shop](shops#adding-default-shops)
+  - [How to auto-format code](Code-formatting)
   - [Save to PostgreSQL](storage#postgresql)
   - [Save to MySQL](storage#driver-support)
 
