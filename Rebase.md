@@ -4,13 +4,15 @@ Rebasing is a way of taking you existing changes and applying them on-top of the
 
 # How to update your main branch
 
+Make sure you're on the branch you want to update.
+
 1. Fetch the latest changes
 
 ![image](https://github.com/user-attachments/assets/e6898611-690b-4b40-a799-94f1ac8dd623)
 
-2. Checkout the branch you want to update
+2. Update the mainthe branch you want to update
 
-![image](https://github.com/user-attachments/assets/09a62e49-67f8-456b-93b7-03880e601992)
+<img width="1141" height="676" alt="image" src="https://github.com/user-attachments/assets/5afcff58-752e-461e-aedd-f054ce56898d" />
 
 3. Rebase onto `Remote | origin/main` branch
 
