@@ -10,7 +10,7 @@ Make sure you're on the branch you want to update.
 
 ![image](https://github.com/user-attachments/assets/e6898611-690b-4b40-a799-94f1ac8dd623)
 
-2. Update the mainthe branch you want to update
+2. Update the main branch
 
 <img width="1141" height="676" alt="image" src="https://github.com/user-attachments/assets/5afcff58-752e-461e-aedd-f054ce56898d" />
 
