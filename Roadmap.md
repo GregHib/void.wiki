@@ -20,6 +20,8 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - Pest Control
 - Improved AI Bots [#209](https://github.com/GregHib/void/issues/209)
 - Better Bot movement [#114](https://github.com/GregHib/void/issues/114)
+- Hunter
+- Construction
 - Clue Scrolls
 - More Quests
 
