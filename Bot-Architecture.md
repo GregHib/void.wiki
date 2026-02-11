@@ -8,9 +8,7 @@ Core concepts:
 - Conditions (Requirement checks)
 - Resolvers (Requirement handlers)
 - Navigation
-
-Other terms:
-- Behaviours - Activities, Resolvers or Shortcuts
+- Behaviours - Joint term for Activities, Resolvers or Shortcuts
 
 
 # Architecture
@@ -43,6 +41,7 @@ High-level activities around the map assigned to bots based on their available i
 - Products
   States or outcomes produced upon completion.
 
+Activities are written in `*.bots.toml` config files.
 
 # Resolvers
 
@@ -55,7 +54,6 @@ Examples:
 - Equipping an inventory item
 - Moving to a location
 - Withdrawing items from a bank
-
 
 # Conditions
 
@@ -99,8 +97,12 @@ Can include:
 
 Edges with unmet requirements aren't evaluated.
 
+Edges are written in `*.nav-edges.toml` config files.
+
 # Shortcuts
 
 An activity only evaluated as virtual starting points to navigate from.
 
 E.g. Comparing using runes and jewellery to teleport to a nearby location vs running directly.
+
+Shortcuts are written in `*.shortcuts.toml` config files.
