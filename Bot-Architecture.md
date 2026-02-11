@@ -1,4 +1,4 @@
-Player Bots are used to fill the game world and keep it feeling alive and active.
+Void has Player Bots to keep the game world constantly feeling active and alive.
 
 To support hundreds or thousands of bots each bot runs a simple [Finite State Machine (FSM)](https://en.wikipedia.org/wiki/Finite-state_machine) that attempts a single action per tick. Instead of expensive planning algorithms bots chain resolving requirements over time in order to complete activities.
 
