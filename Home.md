@@ -76,6 +76,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Events](events)
   - Item Charges & Degrading
   - Movement Modes
+  - [Bot Architecture](bot-architecture)
   - [Database Storage](storage)
   - Delta's
   - Drops and variables
