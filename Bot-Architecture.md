@@ -83,7 +83,8 @@ Coordinates all bot behaviour, handling allocation of activities and resolvers a
 
 Simplified representation of the game world used for efficient path planning between distant locations (e.g. cities).
 
-<img width="1280" height="796" alt="image" src="https://github.com/user-attachments/assets/6bd47cb9-28db-4f3a-bfb4-e45106ee8c31" />
+<img width="915" height="595" alt="image" src="https://github.com/user-attachments/assets/18da6dab-25d3-4e2b-a463-22c8950403bb" />
+
 
 Supports discovery of nearby locations of interest like banks, shops or other areas.
 
