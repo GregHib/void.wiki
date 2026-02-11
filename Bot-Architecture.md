@@ -1,61 +1,106 @@
-Player Bots
+Player Bots are used to fill the game world and keep it feeling alive and active.
 
-Bots operate by executing [Activities](#activities) using [Actions](#actions), requiring [Facts](#facts) and a [Navigation](#navigation) system.
+To support hundreds or thousands of bots each bot runs a simple [Finite State Machine (FSM)](https://en.wikipedia.org/wiki/Finite-state_machine) that attempts a single action per tick. Instead of expensive planning algorithms bots chain resolving requirements over time in order to complete activities.
+
+Core concepts:
+- Activities (High level goals)
+- Actions (Small FSM units of work)
+- Conditions (Requirement checks)
+- Resolvers (Requirement handlers)
+- Navigation
+
+Other terms:
+- Behaviours - Activities, Resolvers or Shortcuts
+
+
+# Architecture
+
+## Behaviour Stack
+Each bot maintains a stack of Behaviours, processed from Resolvers at the top to the original Activity at the bottom.
+
+```
+-> Withdraw Coins (Resolver)
+-> Buy Axe (Resolver)
+-> Go to Axe Shop (Resolver)
+-> Get Hatchet (Resolver)
+Chop Trees (Activity)
+```
+
+If a behaviour requirement is unmet a resolver is added to the top.
+When a behaviour is complete it is removed.
 
 # Activities
+High-level activities around the map assigned to bots based on their available items, skill levels and current world state.
 
-Activities are high-level goals for bots.
-- Capacity - Number of bots that can do this activity at any given time
-- Requirements - Facts required to be considered for this activity
-- Resolvables - Facts which can be resolved prior to starting an activity
-- Actions - How to complete the activity
-- Products - Facts that become true after successfully completing an activity
+- Capacity
+  Max number of bots that can perform the activity at once.
+- Requirements
+  Conditions have to be met to be assigned the activity.
+- Setup/Resolvables
+  Conditions that can be satisfied with Resolvers before the activity starts.
+- Actions
+  Steps required to complete the activity.
+- Products
+  States or outcomes produced upon completion.
+
 
 # Resolvers
-Resolvers are special kinds of activities which are automatically executed when a resolve-able requirement is unmet.
 
-E.g. acquiring items from banks or shops, moving to a location, preparing equipment and load outs.
+Resolvers are specialised activities which can be triggered when a setup requirement is unmet.
 
-# Facts
+Resolvers can be configured in `*.setups.toml` config files or some common resolvers are automatically produced by DynamicResolvers.kt.
 
-Facts are piece of state represented in the game world about a bot. They are used either as conditionals e.g. requires 15 woodcutting, or outcomes of an activity or resolver e.g. produces oak_logs
+Examples:
+- Buying an item from a shop
+- Equipping an inventory item
+- Moving to a location
+- Withdrawing items from a bank
 
-Facts are reuse across activities, resolvers and navigation to avoid duplication.
 
-# Instructions
+# Conditions
 
-Instructions are how player entities are controlled by player's clients and is also the base way that bots control their players too.
+Conditions determine whether a bot satisfies a requirement and provide a identifiers for finding resolvers that could satisfy it.
+
+Examples:
+- Has at least level 15 Woodcutting
+- Owns a specific item
+- Has a specific variable set
+- Is at a specific location
+
+Conditions are used for requirements, setups and by navigation edges.
 
 # Actions
 
-Actions are small behaviours which the bot can perform. 
+Small self-contained FSMs that produce instructions, check world state and handle branching logic and failures.
 
-- Wait(ticks)
-- Fight(target)
-- GoTo(area)
-- GoToNearest(areaTag)
-- InteractNPC(option, npc)
-- InteractObject(option, object)
-- InteractPlayer(option, player)
-- InteractFloorItem(option, item)
-- InterfaceOption(option, npc)
+An action runs until it succeeds, fails or times-out due to not producing enough producers recently.
 
-# Manager
+# Instructions
+The lowest-level event for player entities used by player clients and bots to control player characters
 
-The BotManager is responsible for:
-- Maintaining bot state
-- Selecting activities to run
-- Scheduling actions required by activities
-- Tracking failures
-
+# Bot Manager
+Coordinates all bot behaviour, handling allocation of activities and resolvers and checks and updates the state of the top behaviour for every bot each tick.
 
 # Navigation Graph
-The Navigation Graph is a simplified representation of the world which bots can use to efficiently plan how to walk between locations like cities.
+
+Simplified representation of the game world used for efficient path planning between distant locations (e.g. cities).
 
 <img width="1280" height="796" alt="image" src="https://github.com/user-attachments/assets/6bd47cb9-28db-4f3a-bfb4-e45106ee8c31" />
 
+Supports discovery of nearby locations of interest like banks, shops or other [areas](#areas).
+
 ## Edges
+Defines how bots move between nodes in the navigation graph.
 
-## Virtual (teleport) edges
+Can include:
+- Movement cost (weight)
+- Requirements (e.g. key, coins)
+- Actions (e.g. open door, use portal)
 
+Edges with unmet requirements aren't evaluated.
 
+# Shortcuts
+
+An activity only evaluated as virtual starting points to navigate from.
+
+E.g. Comparing using runes and jewellery to teleport to a nearby location vs running directly.
