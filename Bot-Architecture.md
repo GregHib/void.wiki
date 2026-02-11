@@ -85,7 +85,7 @@ Simplified representation of the game world used for efficient path planning bet
 
 <img width="1280" height="796" alt="image" src="https://github.com/user-attachments/assets/6bd47cb9-28db-4f3a-bfb4-e45106ee8c31" />
 
-Supports discovery of nearby locations of interest like banks, shops or other [areas](#areas).
+Supports discovery of nearby locations of interest like banks, shops or other areas.
 
 ## Edges
 Defines how bots move between nodes in the navigation graph.
