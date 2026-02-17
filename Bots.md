@@ -1,8 +1,10 @@
-As Void is not currently hosted online and have other people playing it supplements players with a number of bot controlled [players](players) to make the world feel more alive and active even when playing offline and locally.
+As Void can have a number of bot controlled [players](players) to make the world feel more alive and active even when playing offline and locally.
+
+<img width="767" height="535" alt="image" src="https://github.com/user-attachments/assets/405f2ed3-f404-4948-b1f5-ae8df3e95023" />
 
 You can customise the number of bots spawned in your world in [Game Settings](game-settings#bots).
 
-Bot configuration are split into 5 parts total; the most important two being `*.bots.toml` and `*.setups.toml`, with `*.templates.toml` shared across them. The remaining two `*.nav-edges.toml` and `*.shortcuts.toml` are used for bot navigation only.
+Bot configuration is split into 5 parts total; the most important two being `*.bots.toml` and `*.setups.toml`, with `*.templates.toml` shared across them. The remaining two `*.nav-edges.toml` and `*.shortcuts.toml` are used for bot navigation only.
 
 # Activities
 
