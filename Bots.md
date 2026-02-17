@@ -1,6 +1,6 @@
 As Void can have a number of bot controlled [players](players) to make the world feel more alive and active even when playing offline and locally.
 
-<img width="767" height="535" alt="image" src="https://github.com/user-attachments/assets/405f2ed3-f404-4948-b1f5-ae8df3e95023" />
+<img width="767" height="535" alt="Screenshot 2026-02-17 200659" src="https://github.com/user-attachments/assets/f6f0ec08-0df6-4bfe-b60b-f52ec6a8c4eb" />
 
 You can customise the number of bots spawned in your world in [Game Settings](game-settings#bots).
 
