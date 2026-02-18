@@ -6,7 +6,7 @@ On-going list of game content added to keep people aware of what exists and what
 
 - Agility: A few [uncommon courses not added](https://github.com/GregHib/void/issues/484), [shortcuts only up to level 40](https://github.com/GregHib/void/pull/639)
 - Farming: [missing calquat/mushroom patches and some disease chances](https://github.com/GregHib/void/issues/749)
-- Slayer: Durael added but not others
+- Slayer: Durael added but [not others](https://github.com/GregHib/void/issues/503)
 - Thieving: [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
 - Hunter: [coming soon.](roadmap)
 - Summoning: [started](https://github.com/GregHib/void/issues/894) - pouches & scrolls creation added so far
@@ -14,7 +14,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Construction: not started
 - Magic: A lot of non-combat spells not added yet
 - Cooking: No ale brewing
-- Fishing: [Not all fishing spots added](https://github.com/GregHib/void/issues/859) no barbarian fishing
+- Fishing: No barbarian fishing
 
 
 ## Quests
