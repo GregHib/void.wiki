@@ -39,7 +39,6 @@ On-going list of game content added to keep people aware of what exists and what
 - Charter Ships
 - Spirit Tree
 - Fairy Ring
-- Wilderness Level
 - Wilderness Obelisks
 - Shortcuts
 - Gnome Gliders
@@ -63,7 +62,7 @@ On-going list of game content added to keep people aware of what exists and what
 - TzHaar City
 
 ## Bots
-- ~35 activities for them to do in Lumbridge
+- Up to ~150 activities for them to do around Lumbridge, Draynor and Varrock
 
 ## Achievement Diary's
 - Lumbridge Easy
