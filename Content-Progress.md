@@ -18,8 +18,7 @@ On-going list of game content added to keep people aware of what exists and what
 
 
 ## Quests
-
-<img width="240" height="482" alt="405-5-F30i7-J" src="https://github.com/user-attachments/assets/fd865c00-f786-4a15-9e02-839a03f54993" />
+<img width="240" height="482" alt="quests-progress" src="https://github.com/user-attachments/assets/61abe44b-22e6-4d2c-84d4-0e122f5d4ad7" />
 
 ### Mini-quests
 
@@ -62,7 +61,7 @@ On-going list of game content added to keep people aware of what exists and what
 - TzHaar City
 
 ## Bots
-- Up to ~150 activities for them to do around Lumbridge, Draynor and Varrock
+- Up to ~150 skill based activities for them to do around Lumbridge, Draynor and Varrock
 
 ## Achievement Diary's
 - Lumbridge Easy
