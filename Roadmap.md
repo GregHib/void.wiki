@@ -18,8 +18,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 ## Not happening for a while
 
 - Pest Control
-- Improved AI Bots [#209](https://github.com/GregHib/void/issues/209)
-- Better Bot movement [#114](https://github.com/GregHib/void/issues/114)
 - Hunter
 - Construction
 - Clue Scrolls
@@ -27,6 +25,10 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## Recently Completed
 
+- Imp Catcher quest [#903](https://github.com/GregHib/void/pull/903)
+- Wise Old Man tasks [#901](https://github.com/GregHib/void/pull/901)
+- Improved AI Bots [#889](https://github.com/GregHib/void/pull/889)
+- Stronghold of Player Safety [#884](https://github.com/GregHib/void/pull/884)
 - Fremennik Slayer Dungeon [#851](https://github.com/GregHib/void/pull/851)
 - Fight caves [#832](https://github.com/GregHib/void/pull/832)
 - Chaos Elemental [#828](https://github.com/GregHib/void/pull/828)
