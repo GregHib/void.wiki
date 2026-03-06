@@ -38,32 +38,12 @@ spawns = [
 ```
 
 ## Finding floor items
-Much the same as other entities, `FloorItems` contains and can be used to control all the floor items in the world, it can be accessed from scripts with:
+Much the same as other entities, `FloorItems` contains and can be used to control all the floor items in the world, it can be found searched for by `Tile` or `Zone`:
 
 ```kotlin
-class MyContent(
-    val floorItems: FloorItems
-) : Script
-```
+val itemsUnder = FloorItems.at(Tile(3200, 3200)) // Get all items on a tile
 
-Or
-
-```kotlin
-val floorItems: FloorItems by inject()
-```
-
-Or in functions with:
-
-```kotlin
-val floorItems: FloorItems = get()
-```
-
-Floor items can be found searched for by `Tile` or `Zone`:
-
-```kotlin
-val itemsUnder = floorItems[Tile(3200, 3200)] // Get all items on a tile
-
-val itemsNearby = floorItems[Zone(402, 403)] // Get all items in 8x8 area
+val itemsNearby = FloorItems.at(Zone(402, 403)) // Get all items in 8x8 area
 ```
 
 ## Adding floor items
@@ -71,7 +51,7 @@ val itemsNearby = floorItems[Zone(402, 403)] // Get all items in 8x8 area
 Items can be spawned onto the floor with:
 
 ```kotlin
-val floorItem = floorItems.add(tile, "ashes", revealTicks = 90, disappearTicks = 60)
+val floorItem = FloorItems.add(tile, "ashes", revealTicks = 90, disappearTicks = 60)
 ```
 
 ## Removing floor items
@@ -80,7 +60,7 @@ Floor items can also be removed with:
 
 ```kotlin
 npcFloorItemOperate("Take") { (target) ->
-    floorItems.remove(target)
+    FloorItems.remove(target)
 }
 ```
 
