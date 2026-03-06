@@ -281,41 +281,6 @@ drops = [
 ]
 ```
 
-
-### Enums
-
-[Enums](enums)
-
-[picking.enums.toml](https://github.com/GregHib/void/blob/main/data/entity/obj/picking.enums.toml)
-
-```toml
-[pickable_message]
-keyType = "object"
-valueType = "string"
-defaultString = ""
-values = {
-    cabbage_draynor_manor = "You pick a cabbage.",
-    potato = "You pick a potato.",
-    wheat = "You pick some wheat.",
-    cabbage = "You pick a cabbage.",
-    flax = "You pick some flax.",
-    onion = "You pick an onion.",
-}
-
-[pickable_respawn_delay]
-keyType = "object"
-valueType = "int"
-defaultInt = -1
-values = {
-    cabbage_draynor_manor = 45,
-    potato = 30,
-    wheat = 30,
-    cabbage = 45,
-    flax = 5,
-    onion = 30,
-}
-```
-
 ### Patrols
 
 [port_sarim.patrols.toml](https://github.com/GregHib/void/blob/main/data/area/asgarnia/port_sarim/port_sarim.patrols.toml)
@@ -517,6 +482,40 @@ defaults = [
     { id = "amulet_of_strength", amount = 0 },
     { id = "amulet_of_power", amount = 0 },
 ]
+```
+
+## Enums
+
+[Enums](enums)
+
+[picking.enums.toml](https://github.com/GregHib/void/blob/main/data/entity/obj/picking.enums.toml)
+
+```toml
+[pickable_message]
+keyType = "object"
+valueType = "string"
+defaultString = ""
+values = {
+    cabbage_draynor_manor = "You pick a cabbage.",
+    potato = "You pick a potato.",
+    wheat = "You pick some wheat.",
+    cabbage = "You pick a cabbage.",
+    flax = "You pick some flax.",
+    onion = "You pick an onion.",
+}
+
+[pickable_respawn_delay]
+keyType = "object"
+valueType = "int"
+defaultInt = -1
+values = {
+    cabbage_draynor_manor = 45,
+    potato = 30,
+    wheat = 30,
+    cabbage = 45,
+    flax = 5,
+    onion = 30,
+}
 ```
 
 
