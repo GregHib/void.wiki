@@ -46,41 +46,21 @@ spawns = [
 One-off npc spawns (like for quests or bosses) can be added using `NPCs`:
 
 ```kotlin
-val cow = npcs.add("cow_brown", Tile(3200, 3200), Direction.NORTH)
+val cow = NPCs.add("cow_brown", Tile(3200, 3200), Direction.NORTH)
 ```
 
 ## Finding NPCs
 
-Much like [Players](players#finding-players) NPCs can be found using the world [`NPCs`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/npc/NPCs.kt) list which can be accessed by any [scripts](scripts) class constructor:
+Much like [Players](players#finding-players) NPCs can be found using the world [`NPCs`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/npc/NPCs.kt) and can be searched for by id, index, `Tile` or `Zone`:
 
 ```kotlin
-class MyContent(
-    val npcs: NPCs
-) : Script {
-```
+val npc = NPCs.indexed(42) // Get npc at an index
 
-Or with:
+val npc = NPCs.find(tile, "chicken") // Get a specific npc by id
 
-```kotlin
-val npcs: NPCs by inject()
-```
+val npcsUnder = NPCs.at(Tile(3200, 3200)) // Get all npcs under a tile
 
-Or in functions with:
-
-```kotlin
-val npcs: NPCs = get()
-```
-
-And the also can be searched for by id, index, `Tile` or `Zone`:
-
-```kotlin
-val npc = npcs.get(42) // Get npc at an index
-
-val npc = npcs.get("chicken") // Get a specific npc by id
-
-val npcsUnder = npcs[Tile(3200, 3200)] // Get all npcs under a tile
-
-val npcsNearby = npcs[Zone(402, 403)] // Get all npcs in 8x8 area
+val npcsNearby = NPCs.at(Zone(402, 403)) // Get all npcs in 8x8 area
 ```
 
 ## Adding NPCs
