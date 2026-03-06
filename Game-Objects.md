@@ -12,11 +12,6 @@ examine = "It's a crashed star."
 [crashed_star_tier_9]
 id = 38660
 collect_for_next_layer = 15
-mining = {
-  level = 90,
-  ores = [ "stardust" ],
-  gems = true
-}
 examine = "This is a size-9 star."
 ```
 
@@ -33,37 +28,17 @@ spawns = [
 
 ## Finding Objects
 
-Objects are all stored in the [`GameObjects`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/GameObjects.kt) map which can be access from scripts with:
-
-```kotlin
-class MyContent(
-    val objects: GameObjects
-) : Script
-```
-
-Or
-
-```kotlin
-val objects: GameObjects by inject()
-```
-
-Or in functions with:
-
-```kotlin
-val objects: GameObjects = get()
-```
-
-The `GameObjects` map can be searched by `Tile` and id, layer or shape:
+Objects are all stored in the [`GameObjects`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/GameObjects.kt) map which can be searched by `Tile` and id, layer or shape:
 
 ```kotlin
 val tile = Tile(3200, 3200)
-val objectsUnder = objects.get(tile) // Get all objects on a tile
+val objectsUnder = GameObjects.at(tile) // Get all objects on a tile
 
-val gameObject = objects.get(tile, "large_door_opened") // Get specific object by id
+val gameObject = GameObjects.find(tile, "large_door_opened") // Get specific object by id
 
-val gameObject = objects.getShape(tile, ObjectShape.WALL_CORNER) // Get specific object by shape
+val gameObject = GameObjects.getShape(tile, ObjectShape.WALL_CORNER) // Get specific object by shape
 
-val gameObject = objects.getLayer(tile, ObjectLayer.WALL_DECORATION) // Get specific object by layer
+val gameObject = GameObjects.getLayer(tile, ObjectLayer.WALL_DECORATION) // Get specific object by layer
 ```
 
 ## Adding objects
@@ -72,7 +47,7 @@ New objects can be spawned with `GameObjects` `add()` function allowing scripts 
 
 ```kotlin
 // Temporarily add a fire for 60 ticks
-val obj = objects.add("fire", tile, shape = ObjectShape.CENTRE_PIECE_STRAIGHT, rotation = 0, ticks = 60)
+val obj = GameObjects.add("fire", tile, shape = ObjectShape.CENTRE_PIECE_STRAIGHT, rotation = 0, ticks = 60)
 ```
 > [!WARNING]
 > Adding a object will override existing objects with the same `ObjectLayer`.
