@@ -3,13 +3,13 @@ Definitions are collections of data stored in the game Cache, they often store d
 > [!TIP]
 > You can find the full list of definitions in [`./engine/data/definition/`](https://github.com/GregHib/void/tree/main/engine/src/main/kotlin/world/gregs/voidps/engine/data/definition)
 
-Definitions can be accessed in scripts with injection:
+Definitions can be accessed from anywhere using the format:
 
 ```kotlin
-val itemDefinitions: ItemDefinitions by inject()
+ItemDefinitions.get(itemId)
 ```
 
-Or in functions with:
+Or in functions using the old injection method:
 
 ```kotlin
 val itemDefinitions: ItemDefinitions = get()
