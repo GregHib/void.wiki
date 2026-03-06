@@ -89,23 +89,27 @@ Interfaces are defined in `*.ifaces.toml` files and types in `interface_types.to
 [price_checker]                # Name of the interface to be used as an id
 id = 206                       # The interface id
 type = "main_screen"           # The type of interface - location to attach the interface - interface_types.toml
-components = {                 # Map of named components
-  overall = 20,                # Text component name and it's id
-  total = 21,
-  limit = 22,
-  items = {                    # A container component
-    id = 18,                   # Components id
-    inventory = "trade_offer", # The id of the item container linked to this component
-    options = {                # Item right click options
-      Remove-1 = 0,            # Option and the index in the context menu
-      Remove-5 = 1,
-      Remove-10 = 2,
-      Remove-All = 3,
-      Remove-X = 4,
-      Examine = 9,
-    }
-  }
-}
+
+[.overall]                     # Text component name
+id = 20                        # Text component id
+
+[.total]
+id = 21
+
+[.limit]
+id = 22
+
+[.items]                       # A container component
+id = 18                        # Components id
+inventory = "trade_offer"      # The id of the item container linked to this component
+options = {                    # Item right click options
+  Remove-1 = 0,                # Option and the index in the context menu
+  Remove-5 = 1,
+  Remove-10 = 2,
+  Remove-All = 3,
+  Remove-X = 4,
+  Examine = 9
+} 
 ```
 
 ## Clicking
@@ -114,7 +118,7 @@ Execute code when a player clicks on a certain components option
 
 ```kotlin
 //               Option, component, interface
-interfaceOption("Remove-5", "items", "price_checker") {
+interfaceOption("Remove-5", "price_checker:items") {
   // ...
 }
 ```
