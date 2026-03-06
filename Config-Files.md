@@ -225,17 +225,14 @@ NPC Definitions
 id = 81
 hitpoints = 80
 attack_bonus = -15
-wander_radius = 12
+combat_def = "cow"
+wander_range = 12
 immune_poison = true
 slayer_xp = 8.0
-max_hit_melee = 10
-style = "crush"
 respawn_delay = 45
-drop_table = "cow"
-combat_anims = "cow"
-combat_sounds = "cow"
-categories = ["cows"]
 height = 30
+drop_table = "cow"
+categories = ["cows"]
 examine = "Converts grass to beef."
 
 [cow_brown]
@@ -284,6 +281,41 @@ drops = [
 ]
 ```
 
+
+### Enums
+
+[Enums](enums)
+
+[picking.enums.toml](https://github.com/GregHib/void/blob/main/data/entity/obj/picking.enums.toml)
+
+```toml
+[pickable_message]
+keyType = "object"
+valueType = "string"
+defaultString = ""
+values = {
+    cabbage_draynor_manor = "You pick a cabbage.",
+    potato = "You pick a potato.",
+    wheat = "You pick some wheat.",
+    cabbage = "You pick a cabbage.",
+    flax = "You pick some flax.",
+    onion = "You pick an onion.",
+}
+
+[pickable_respawn_delay]
+keyType = "object"
+valueType = "int"
+defaultInt = -1
+values = {
+    cabbage_draynor_manor = 45,
+    potato = 30,
+    wheat = 30,
+    cabbage = 45,
+    flax = 5,
+    onion = 30,
+}
+```
+
 ### Patrols
 
 [port_sarim.patrols.toml](https://github.com/GregHib/void/blob/main/data/area/asgarnia/port_sarim/port_sarim.patrols.toml)
@@ -313,17 +345,6 @@ points = [
 ```toml
 [tree]
 id = 1276
-woodcutting = {
-  log = "logs",
-  level = 1,
-  xp = 25.0,
-  deplete_rate = 1.0,
-  chance_min = 64,
-  chance_max = 200,
-  hatchet_low_dif = "16-32",
-  hatchet_high_dif = "50-100",
-  respawn = "30-60"
-}
 examine = "One of the most common trees in Gielinor."
 
 [tree_stump]
@@ -379,10 +400,9 @@ id = 434
 price = 34
 limit = 25000
 weight = 1.0
-mining = { xp = 5.0, chance_min = 75, chance_max = 300 }
 full = "soft_clay"
-examine = "Some hard dry clay."
 kept = "Wilderness"
+examine = "Some hard dry clay."
 
 [clay_noted]
 id = 435
@@ -392,9 +412,8 @@ id = 436
 price = 18
 limit = 25000
 weight = 2.267
-mining = { xp = 17.5, chance_min = 40, chance_max = 500 }
-examine = "This needs refining."
 kept = "Wilderness"
+examine = "This needs refining."
 ```
 
 ### Spawns
