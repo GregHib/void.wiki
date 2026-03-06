@@ -9,7 +9,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Slayer: Durael added but [not others](https://github.com/GregHib/void/issues/503)
 - Thieving: [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
 - Hunter: [coming soon.](roadmap)
-- Summoning: [started](https://github.com/GregHib/void/issues/894) - pouches & scrolls creation added so far
+- Summoning: [started](https://github.com/GregHib/void/issues/894) - scrolls and combat not added
 - Dungeoneering: not started
 - Construction: not started
 - Magic: A lot of non-combat spells not added yet
