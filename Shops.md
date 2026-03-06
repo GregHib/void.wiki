@@ -38,7 +38,7 @@ spawns = [
 Npcs with the `Trade` option will open shops listed in their npcs.toml automatically however when opened via dialogue options the `OpenShop` event should be used:
 
 ```kotlin
-player.events.emit(OpenShop("zekes_superior_scimitars"))
+player.openShop("zekes_superior_scimitars")
 ```
 
 ## General stores
