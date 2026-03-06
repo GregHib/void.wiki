@@ -29,8 +29,8 @@ hunt_range = 1         # Check for entities up to 1 tile away
 When a valid target is found a hunt event will be emitted:
 
 ```kotlin
-on<HuntFloorItem>({ it.id == "ash_cleaner" && mode == "ash_finder" }) { npc: NPC ->
-    npc.mode = Interact(npc, target, FloorItemOption(npc, target, "Take"))
+huntFloorItem("ash_finder") { target ->
+    interactFloorItem(target, "Take")
 }
 ```
 
