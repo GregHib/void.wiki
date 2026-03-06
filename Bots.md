@@ -6,7 +6,7 @@ You can customise the number of bots spawned in your world in [Game Settings](ga
 
 Bot configuration is split into 5 parts total; the most important two being `*.bots.toml` and `*.setups.toml`, with `*.templates.toml` shared across them. The remaining two `*.nav-edges.toml` and `*.shortcuts.toml` are used for bot navigation only.
 
-See the [bot-architecture](#bot-architecture) page for more details on how the system works.
+See the [bot-architecture](bot-architecture) page for more details on how the system works.
 
 # Activities
 
