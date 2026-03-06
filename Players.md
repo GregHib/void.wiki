@@ -5,36 +5,16 @@ Players are the characters controlled by people, they are used to explore the wo
 
 Most code will already have access to the player in question, in the situations where one player needs to find or reference another player they can be searched for in the worlds list of [`Players`](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/character/player/Players.kt#L9).
 
-The `Players` list can be accessed by any [scripts](scripts) class constructor:
-
-```kotlin
-class MyContent(
-    val players: Players
-) : Script {
-```
-
-Or by using:
-
-```kotlin
-val players: Players by inject()
-```
-
-Or from any function using:
-
-```kotlin
-val players: Players = get()
-```
-
 You can search for a player by name, index, `Tile` or `Zone`:
 
 ```kotlin
-val player = players.get(42) // Get player at an index
+val player = Players.indexed(42) // Get player at an index
 
-val player = players.get("Cow31337Killer") // Get a specific player by name
+val player = Players.find("Cow31337Killer") // Get a specific player by name
 
-val playersUnder = players[Tile(3200, 3200)] // Get all players under a tile
+val playersUnder = Players.at(Tile(3200, 3200)) // Get all players under a tile
 
-val playersNearby = players[Zone(402, 403)] // Get all players in 8x8 area
+val playersNearby = Players.at(Zone(402, 403)) // Get all players in 8x8 area
 ```
 
 ## Adding players
