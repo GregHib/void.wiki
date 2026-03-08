@@ -18,12 +18,10 @@ Start is the only part required as every timer must have an `interval`.
 
 ```kotlin
 timerStart("skull") { player: Player ->
-    // A skull lasts 1000 ticks / 10 minutes
-    interval = 1000 
-
     // Display a skull over the players head
     player.appearance.skull = player["skull", 0]
     player.flagAppearance()
+    1000 // A skull lasts 1000 ticks / 10 minutes
 }
 
 timerStop("skull") { player: Player ->
@@ -33,10 +31,10 @@ timerStop("skull") { player: Player ->
 }
 
 // A player is marked as skulled when they attack a new player in the wilderness
-combatSwing { player: Player ->
-    if (player.inWilderness && target is Player && player.isNewTarget(target)) {
+combatStart { target ->
+    if (inWilderness && target is Player && !attackers.contains(target)) {
         // Start the skull timer
-        player.softTimers.start("skull")
+        skull()
     }
 }
 ```
@@ -47,8 +45,6 @@ In this example a player starts an `overload` timer which boosts their levels ev
 ```kotlin
 // Start
 timerStart("overload") { player: Player ->
-    interval = 25 // Every 25 ticks / 15 seconds
-
     // Deal 5 hits of 100
     player.queue(name = "overload_hits") {
         repeat(5) {
@@ -58,14 +54,14 @@ timerStart("overload") { player: Player ->
             pause(2)
         }
     }
+    TimeUnit.SECONDS.toTicks(15) // Every 25 ticks / 15 seconds
 }
 
 // Every 25 ticks
 timerTick("overload") { player: Player ->
     // Cancel if 5 minutes are up.
     if (player.dec("overload_refreshes_remaining") <= 0) {
-        cancel()
-        return@timerTick
+        return@timerTick Timer.CANCEL
     }
 
     // Restore boosted levels every 25 ticks
@@ -74,6 +70,7 @@ timerTick("overload") { player: Player ->
     player.levels.boost(Skill.Defence, 5, 0.22)
     player.levels.boost(Skill.Magic, 7)
     player.levels.boost(Skill.Ranged, 4, 0.1923)
+Timer.CONTINUE
 }
 
 // Stop
@@ -106,9 +103,9 @@ consume("overload_#") { player: Player ->
 If a timer should persist after a player logs out, it must be restarted once they log back in
 
 ```kotlin
-playerSpawn { player: Player ->
-    if (player["overload_refreshes_remaining", 0] > 0) {
-        player.timers.restart("overload")
+playerSpawn {
+    if (get("overload_refreshes_remaining", 0) > 0) {
+        timers.restart("overload")
     }
 }
 ```
@@ -116,13 +113,13 @@ playerSpawn { player: Player ->
 This will call `timerStart` again, but the `restart` allows code that should only be executed on the initial start to do so.
 ```kotlin
 timerStart("overload") { player: Player ->
-    interval = 25
     if (restart) {
-        return@timerStart // If restarted don't deal damage again.
+        return@timerStart TimeUnit.SECONDS.toTicks(15) // If restarted don't deal damage again.
     }
     player.queue(name = "overload_hits") {
         // ...
     }
+    TimeUnit.SECONDS.toTicks(15)
 }
 
 ```
