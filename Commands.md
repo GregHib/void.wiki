@@ -40,10 +40,11 @@ For example:
 # Unlock
 
 Allows you to unlock different types of content
+
 It follows the format `unlock (content-type)`
 
-- activity-type - all, music, songs, music_tracks, tasks, achievements, emotes or quests
-- player-name - optional, to target another player, defaults to self.
+- activity-type - e.g. `all`, `music`, `songs`, `music_tracks`, `tasks`, `achievements`, `emotes` or `quests`
+- player-name - optional to target another player; defaults to self.
 
 Examples:
 - `unlock all`
