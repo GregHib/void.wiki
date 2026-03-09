@@ -37,4 +37,15 @@ For example:
 
 <img width="767" height="535" alt="image" src="https://github.com/user-attachments/assets/a3292605-9e6c-45f3-8a1d-4eeb0849557d" />
 
+# Unlock
 
+Allows you to unlock different types of content
+It follows the format `unlock (content-type)`
+
+- activity-type - all, music, songs, music_tracks, tasks, achievements, emotes or quests
+- player-name - optional, to target another player, defaults to self.
+
+Examples:
+- `unlock all`
+- `unlock quests`
+- `unlock music`
