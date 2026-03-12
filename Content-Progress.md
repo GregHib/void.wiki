@@ -12,7 +12,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Summoning: [started](https://github.com/GregHib/void/issues/894) - scrolls and combat not added
 - Dungeoneering: not started
 - Construction: not started
-- Magic: A lot of non-combat spells not added yet
+- Magic: [non-combat lunar spells not added yet](https://github.com/GregHib/void/issues/912)
 - Cooking: No ale brewing
 - Fishing: No barbarian fishing
 
