@@ -9,11 +9,9 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 - [Hunter](https://github.com/GregHib/void/issues/750)
 - Barrows
-- Kalphite Queen
 - Ancient Effigies
 - Evil Tree
 - Corporeal Beast
-- [More Slayer Masters](https://github.com/GregHib/void/issues/503)
 
 ## Not happening for a while
 
@@ -25,6 +23,9 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## Recently Completed
 
+- Kalphite Queen [#919](https://github.com/GregHib/void/pull/919)
+- Non-combat modern spells [#917](https://github.com/GregHib/void/pull/917)
+- All slayer masters [#907](https://github.com/GregHib/void/issues/907)
 - Imp Catcher quest [#903](https://github.com/GregHib/void/pull/903)
 - Wise Old Man tasks [#901](https://github.com/GregHib/void/pull/901)
 - Improved AI Bots [#889](https://github.com/GregHib/void/pull/889)
