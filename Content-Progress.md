@@ -6,7 +6,7 @@ On-going list of game content added to keep people aware of what exists and what
 
 - Agility: A few [uncommon courses not added](https://github.com/GregHib/void/issues/484), [shortcuts only up to level 40](https://github.com/GregHib/void/pull/639)
 - Farming: [missing calquat/mushroom patches and some disease chances](https://github.com/GregHib/void/issues/749)
-- Slayer: Slayer masters added but [not all monster tasks](https://github.com/GregHib/void/issues/503)
+- Slayer: [A few monsters missing](https://github.com/GregHib/void/issues/503)
 - Thieving: [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
 - Hunter: [coming soon.](roadmap)
 - Summoning: [started](https://github.com/GregHib/void/issues/894) - scrolls and combat not added
