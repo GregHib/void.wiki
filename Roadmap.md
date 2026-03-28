@@ -3,6 +3,8 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 ## In Progress
 
 - More slayer monsters
+  - Bork
+  - Tormented Demons
 - Definition improvements
 
 ## Coming Up (In no particular order)
@@ -12,11 +14,11 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - Ancient Effigies
 - Evil Tree
 - Corporeal Beast
+- Ernest the chicken quest
 
 ## Not happening for a while
 
 - Pest Control
-- Hunter
 - Construction
 - Clue Scrolls
 - More Quests
