@@ -41,6 +41,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
       - [Shops](shops)
   - [Definitions](definitions)
   - [Config Files](config-files)
+    - [Tables](data-tables)
   - [Variables](character-variables)
   - [Clocks](clocks)
   - [Timers](timers)
