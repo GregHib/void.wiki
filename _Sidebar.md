@@ -20,6 +20,7 @@
   - [Variables](./character-variables)
   - [Clocks](./clocks)
   - [Timers](./timers)
+  - [Tables](./data-tables)
   - [Config Files](./config-files)
   - [Definitions](./definitions)
   - [Combat](./combat-scripts)
