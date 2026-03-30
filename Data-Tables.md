@@ -55,3 +55,34 @@ val dart = Rows.get("fletching_darts.iron_dart_tip")
 val level = dart.int("level")
 val xp = dart.int("xp")
 ```
+
+## Defaults
+
+Each columns type has a default value
+
+```
+int = 0
+string = ""
+list = []
+boolean = false
+```
+
+These values can be overridden in the table header
+```toml
+[picking]
+item = "item"
+message = "string"
+chance = "int"
+chance_default = 1
+respawn = "int"
+
+[.cabbages]
+item = "cabbage"
+respawn = 45
+message = "You pick a cabbage."
+```
+
+```kotlin
+val chance = Tables.int("picking.cabbages.chance") // 1
+val respawn = Tables.int("picking.cabbages.respawn") // 0
+```
