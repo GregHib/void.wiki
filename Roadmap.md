@@ -3,7 +3,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 ## In Progress
 
 - More slayer monsters
-  - Bork
   - Tormented Demons
 - Definition improvements
 
