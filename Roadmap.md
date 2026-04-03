@@ -2,14 +2,11 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## In Progress
 
-- More slayer monsters
-  - Tormented Demons
-- Definition improvements
+- Barrows
 
 ## Coming Up (In no particular order)
 
 - [Hunter](https://github.com/GregHib/void/issues/750)
-- Barrows
 - Ancient Effigies
 - Evil Tree
 - Corporeal Beast
@@ -23,7 +20,8 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - More Quests
 
 ## Recently Completed
-- Slayer dungeons
+- Tears of Guthix quest/minigame [#938](https://github.com/GregHib/void/pull/938)
+- Slayer/ slayer dungeons
   - Living rock caverns [#934](https://github.com/GregHib/void/pull/934)
   - Chaos tunnels [#932](https://github.com/GregHib/void/pull/932)
   - Pollnivneach [#930](https://github.com/GregHib/void/pull/932)
