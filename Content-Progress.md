@@ -68,6 +68,7 @@ On-going list of game content added to keep people aware of what exists and what
 ## Minigames
 - Sorceress' Garden
 - TzHaar Fight Caves
+- Barrows
 
 ## Distractions & Diversions
 - Shooting Star
