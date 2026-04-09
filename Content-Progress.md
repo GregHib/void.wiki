@@ -53,6 +53,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Jad
 - Kalphite Queen
 - Bork
+- Barrows Brothers
 
 ## Transport
 - Charter Ships
@@ -68,7 +69,6 @@ On-going list of game content added to keep people aware of what exists and what
 ## Minigames
 - Sorceress' Garden
 - TzHaar Fight Caves
-- Barrows
 
 ## Distractions & Diversions
 - Shooting Star
