@@ -2,8 +2,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## In Progress
 
-- Barrows
-
 ## Coming Up (In no particular order)
 
 - [Hunter](https://github.com/GregHib/void/issues/750)
@@ -20,6 +18,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - More Quests
 
 ## Recently Completed
+- Barrows [#942](https://github.com/GregHib/void/pull/942)
 - Tears of Guthix quest/minigame [#938](https://github.com/GregHib/void/pull/938)
 - Slayer/ slayer dungeons
   - Living rock caverns [#934](https://github.com/GregHib/void/pull/934)
