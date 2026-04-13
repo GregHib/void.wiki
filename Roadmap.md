@@ -25,7 +25,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
   - Chaos tunnels [#932](https://github.com/GregHib/void/pull/932)
   - Pollnivneach [#930](https://github.com/GregHib/void/pull/932)
   - Ancient cavern/Kuradals [#924](https://github.com/GregHib/void/pull/924)
-- Lost City quest [#925)(https://github.com/GregHib/void/pull/925)
+- Lost City quest [#925](https://github.com/GregHib/void/pull/925)
 - Kalphite Queen [#919](https://github.com/GregHib/void/pull/919)
 - Non-combat modern spells [#917](https://github.com/GregHib/void/pull/917)
 - All slayer masters [#907](https://github.com/GregHib/void/issues/907)
