@@ -7,7 +7,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - [Hunter](https://github.com/GregHib/void/issues/750)
 - Ancient Effigies
 - Evil Tree
-- Corporeal Beast
 - Ernest the chicken quest
 
 ## Not happening for a while
@@ -18,6 +17,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - More Quests
 
 ## Recently Completed
+- Corporeal Beast [#951](https://github.com/GregHib/void/pull/951)
 - Barrows [#942](https://github.com/GregHib/void/pull/942)
 - Tears of Guthix quest/minigame [#938](https://github.com/GregHib/void/pull/938)
 - Slayer/ slayer dungeons
