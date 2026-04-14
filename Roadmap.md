@@ -2,12 +2,15 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 
 ## In Progress
 
+- [Hunter](https://github.com/GregHib/void/issues/750)
+
 ## Coming Up (In no particular order)
 
-- [Hunter](https://github.com/GregHib/void/issues/750)
 - Ancient Effigies
 - Evil Tree
 - Ernest the chicken quest
+- Dwarf multi-cannon
+- Cannon dwarves
 
 ## Not happening for a while
 
