@@ -40,6 +40,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
       - [Transactions](transactions)
       - [Shops](shops)
   - [Definitions](definitions)
+    - [Browser Tool](definition-browser)
   - [Config Files](config-files)
     - [Tables](data-tables)
   - [Variables](character-variables)
@@ -60,6 +61,8 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [How to auto-format code](Code-formatting)
   - [Save to PostgreSQL](storage#postgresql)
   - [Save to MySQL](storage#driver-support)
+- Tools
+  - [Definition Browser](definition-browser)
 
 # Developers
 - [Setup](https://github.com/GregHib/void#development)
