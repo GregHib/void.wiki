@@ -50,3 +50,7 @@ Examples:
 - `unlock all`
 - `unlock quests`
 - `unlock music`
+
+# Find
+
+Allows you to quickly find an item, object or npc id
