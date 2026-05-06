@@ -10,6 +10,7 @@
 
 # Content Creation
 - [Getting Started](https://github.com/GregHib/void#development)
+- [Cheat Sheet](./cheat-sheet)
 - Core Concepts
   - [Scripts](./scripts)
   - [Entities](./entities)
