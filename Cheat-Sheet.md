@@ -27,10 +27,12 @@
 | Check actual level | `hasMax(Skill.Constitution, 500)` | |
 | Give experience | `exp(Skill.Defence, 20.0)` | |
 | Drain skill | `hasMax(Skill.Constitution, 500)` | |
-| Enter number | `val count = intEntry("Question?")` | [Example](https://github.com/GregHib/void/blob/f1bcd0960df8ae2dd6b328a82bf6bf5bc9b62e07/game/src/main/kotlin/content/area/misthalin/zanaris/puro_puro/Elnock.kt#L175) |
-| Enter string | `val string = stringEntry("Question?")` | [Example](https://github.com/GregHib/void/blob/f1bcd0960df8ae2dd6b328a82bf6bf5bc9b62e07/game/src/main/kotlin/content/entity/player/modal/tab/Notes.kt#L28) | 
 
 ## Dialogues
+| Action | Code | Links |
+|--------|------|-------|
+| Enter number | `val count = intEntry("Question?")` | [Example](https://github.com/GregHib/void/blob/f1bcd0960df8ae2dd6b328a82bf6bf5bc9b62e07/game/src/main/kotlin/content/area/misthalin/zanaris/puro_puro/Elnock.kt#L175) |
+| Enter string | `val string = stringEntry("Question?")` | [Example](https://github.com/GregHib/void/blob/f1bcd0960df8ae2dd6b328a82bf6bf5bc9b62e07/game/src/main/kotlin/content/entity/player/modal/tab/Notes.kt#L28) | 
 
 # NPCs
 
