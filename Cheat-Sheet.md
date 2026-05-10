@@ -81,5 +81,5 @@ TODO: get in area
 
 | Action | Code | Links |
 |--------|------|-------|
-| Run code later | `World.queue("unique_name`, ticks) {}` ||
+| Run code later | `World.queue("unique_name", ticks) {}` ||
 
