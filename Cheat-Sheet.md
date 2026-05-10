@@ -71,6 +71,7 @@
 | List on tile | `GameObjects.at(tile)` | |
 | Get by shape | `GameObjects.getShape(tile, shape)` | [ObjectShape](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/ObjectShape.kt) |
 | Get by layer | `GameObjects.getLayer(tile, shape)` | [ObjectLayer](https://github.com/GregHib/void/blob/main/engine/src/main/kotlin/world/gregs/voidps/engine/entity/obj/ObjectLayer.kt) |
+| Enter door | `enterDoor(door)` | Force walk through a door without letting other players through it. [Example](https://github.com/GregHib/void/blob/a543a8b41fc8f16394fd98c57fa5ef4c2375e98c/game/src/main/kotlin/content/area/misthalin/zanaris/Gatekeeper.kt#L32) |
 
 TODO: get in area
 
