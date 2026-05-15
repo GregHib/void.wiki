@@ -3,11 +3,12 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 ## In Progress
 
 - [Hunter](https://github.com/GregHib/void/issues/750)
+- Dungeoneering
+- Evil Tree
 
 ## Coming Up (In no particular order)
 
 - Ancient Effigies
-- Evil Tree
 - Ernest the chicken quest
 - Dwarf multi-cannon
 - Cannon dwarves
