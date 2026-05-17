@@ -27,6 +27,7 @@
 | Check actual level | `hasMax(Skill.Constitution, 500)` | |
 | Give experience | `exp(Skill.Defence, 20.0)` | |
 | Drain skill | `hasMax(Skill.Constitution, 500)` | |
+| Within area | `tile in Areas["area_name"]` | |
 
 ## Dialogues
 | Action | Code | Links |
