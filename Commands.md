@@ -1,6 +1,6 @@
 This is a brief introduction to how to use the basic commands.
 
-Commands are entered in the command-console which can be opened and closed by pressing the ` key (typically located top left on a standard keyboard).
+Commands are entered in the command-console which can be opened and closed by pressing the ` key (typically located top left on an English keyboard) or alt gr+2 on European keyboards.
 
 <img width="767" height="535" alt="image" src="https://github.com/user-attachments/assets/f6e5f1e7-9e78-44f0-9b1a-ab9b1b4cb9cd" />
 
