@@ -40,7 +40,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
       - [Transactions](transactions)
       - [Shops](shops)
   - [Definitions](definitions)
-    - [Browser Tool](definition-browser)
+    - [Cache viewer](cache-viewer)
   - [Config Files](config-files)
     - [Tables](data-tables)
   - [Variables](character-variables)
