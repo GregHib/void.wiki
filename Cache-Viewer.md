@@ -1,12 +1,14 @@
-The definition browser is a tool to quickly and easily search through game [definition](definitions) data, typically when writing content.
+The cache viewer is a tool to quickly and easily search through game [definition](definitions) data, typically when writing content.
 
 If you're playing in-game it's better to use the [/find command](Commands#unlock).
 
 ## Setup
-Run the definition-browser using the following gradle command:
+A prebuilt jar can be found here: [download link](https://mega.nz/folder/FFcDgKAB#FqARRP5MSx69S15--7MZNA).
+
+Alternatively you can run the definition-browser using the following gradle command:
 
 ```bash
-./gradlew tools:run
+./gradlew tools:app:run
 ```
 
 From there you'll be presented with a screen where you should select to your `/void/data/` directory.
@@ -18,7 +20,7 @@ From there you'll be presented with a screen where you should select to your `/v
 
 ## Layout
 
-Once the cache is loaded you'll see the main interface.
+Once the cache is loaded (this can take a minute) you'll see the main interface.
 
 <img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/1065c138-6e62-4928-96df-1ff5daf49eaf" />
 
