@@ -34,6 +34,7 @@
 |--------|------|-------|
 | Enter number | `val count = intEntry("Question?")` | [Example](https://github.com/GregHib/void/blob/f1bcd0960df8ae2dd6b328a82bf6bf5bc9b62e07/game/src/main/kotlin/content/area/misthalin/zanaris/puro_puro/Elnock.kt#L175) |
 | Enter string | `val string = stringEntry("Question?")` | [Example](https://github.com/GregHib/void/blob/f1bcd0960df8ae2dd6b328a82bf6bf5bc9b62e07/game/src/main/kotlin/content/entity/player/modal/tab/Notes.kt#L28) | 
+| Warning | `if (!warning("shantay_pass")) {}` | [Example] (https://github.com/GregHib/void/blob/05f3fef86fe6f105dad762629d5876165f2b241d/game/src/main/kotlin/content/area/asgarnia/dwarven_mines/living_rock_caverns/LivingRockCaverns.kt#L24) |
 
 # NPCs
 
