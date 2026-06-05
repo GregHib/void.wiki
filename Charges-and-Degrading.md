@@ -82,8 +82,6 @@ charges_max = 1000
 charge = "nature_staff_charges"
 ```
 
----
-
 ## Multi-Stage Degradation (Barrows-style)
 
 Some items degrade through several intermediate states before becoming broken. Each stage is a separate item definition that points to the next:
@@ -115,8 +113,6 @@ degrade = "ahrims_hood_broken"
 ```
 
 The `clone` field copies all fields from the named item, so each 25% stage only needs to override `id` and `degrade`. When `ahrims_hood` (with `charges = 1`) is first equipped and its single charge is consumed, it is replaced by `ahrims_hood_100` (22,500 charges). Each subsequent depletion cycle counts down from 22,500.
-
----
 
 ## Charge API
 
@@ -171,8 +167,6 @@ inventory.clearCharges(player, slot)
 transaction { setCharge(slot, amount) }
 ```
 
----
-
 ## Examples
 
 ### Ring of Recoil - inline charges, discharged per hit received
@@ -225,8 +219,6 @@ if (Settings["runecrafting.pouch.degrade", true]) {
 ```
 
 The pouch's `charges` field counts how many more times it can be emptied before degrading to a damaged variant. The damaged variant has its own `charges` value and degrades to `"destroy"`.
-
----
 
 ## Adding a New Chargeable Item
 
