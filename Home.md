@@ -79,7 +79,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Instances](instances)
   - [Hunt Modes](hunt-modes)
   - [Events](events)
-  - Item Charges & Degrading
+  - [Item Charges & Degrading](charges-and-degrading)
   - Movement Modes
   - [Bot Architecture](bot-architecture)
   - [Database Storage](storage)
