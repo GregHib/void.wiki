@@ -2,8 +2,6 @@
 
 Charges are a number stored with an item to store to track depletion and degradation, they are configured in item definitions.
 
----
-
 ## Overview
 
 Items can have a finite number of charges that are consumed over time or through use. When charges run out, the item might degrade replacing itself with a different item (a damaged or broken variant), or being destroyed outright. 
@@ -12,8 +10,6 @@ There are two types of charges:
 
 - **Inline charges** - Stored directly using the item's stack value (`item.value`). Each item slot tracks its own charges independently.
 - **Variable charges** - Stored in a [player variable](character-variables) (`player[variable]`). Meaning all identical items in different inventories (e.g. equipped vs. banked) share the same charge value.
-
----
 
 ## Item Definition Fields
 
@@ -41,8 +37,6 @@ The `Degradation` script monitors equipped items in Hat, Weapon, Chest, Shield, 
 | `teleport` | Not handled by `Degradation`; must be managed manually by the script |
 
 Items with `deplete = "combat"` or `deplete = "equip"` start a `"degrading"` [soft timer](timers) when equipped. The timer fires every tick and calls `discharge` on the appropriate slots.
-
----
 
 ## Charge Storage: Inline vs. Variable
 
