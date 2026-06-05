@@ -159,7 +159,7 @@ questJournalOpen("cooks_assistant") { /* this: Player */ }
 shopOpen("general_store") { id -> }
 ```
 
-## [Variables] (character-variables)
+## [Variables](character-variables)
 
 Player/NPC state is stored as named variables; react to changes:
 
