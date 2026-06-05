@@ -54,3 +54,8 @@ Examples:
 # Find
 
 Allows you to quickly find an item, object or npc id
+
+# Position
+
+`displayfps` shows tile location on the screen at all times
+`pos` sends you your current tile coordinates in the game chat
