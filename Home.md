@@ -15,6 +15,7 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Common issues](troubleshooting)
 
 # Content Creation
+- [Cheat-sheet](content-cheat-sheet)
 - [Overview](content-creation)
   - [Content Added](content-progress)
   - [Content Planned](roadmap)
