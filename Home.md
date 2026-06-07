@@ -84,6 +84,6 @@ It's designed to be fast, lightweight and easy to write content for, a modern ba
   - [Bot Architecture](bot-architecture)
   - [Database Storage](storage)
   - Delta's
-  - Drops and variables
+  - [Drops and variables](drop-tables)
 - Contributing
   - [Guidelines](https://github.com/GregHib/void/blob/main/CONTRIBUTING.md)
