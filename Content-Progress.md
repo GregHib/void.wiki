@@ -2,7 +2,7 @@ On-going list of game content added to keep people aware of what exists and what
 
 ## Skills
 
-<img width="240" height="333" alt="skill-progress" src="https://github.com/user-attachments/assets/0ca6e04b-76de-4c04-8544-bcc9f11ffb5e" />
+<img width="240" height="333" alt="skill-progress" src="https://github.com/user-attachments/assets/308446da-cb9f-4aa0-ae9e-8a40c8979fa8" />
 
 - Agility: A few [uncommon courses not added](https://github.com/GregHib/void/issues/484), [shortcuts only up to level 40](https://github.com/GregHib/void/pull/639)
 - Farming: [missing calquat/mushroom patches and some disease chances](https://github.com/GregHib/void/issues/749)
@@ -17,9 +17,9 @@ On-going list of game content added to keep people aware of what exists and what
 
 
 ## Quests
-<img width="240" height="482" alt="quests-progress" src="https://github.com/user-attachments/assets/61abe44b-22e6-4d2c-84d4-0e122f5d4ad7" />
+<img width="240" height="482" alt="quests-progress" src="https://github.com/user-attachments/assets/c9b25c6a-ea06-4893-9645-1d64f32fffda" />
 
-(16 total)
+(17 total + 3 mini-quests)
 ### Free-to-play
 - Cook's Assistant
 - Demon Slayer
