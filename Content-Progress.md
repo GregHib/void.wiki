@@ -8,8 +8,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Farming: [missing calquat/mushroom patches and some disease chances](https://github.com/GregHib/void/issues/749)
 - Slayer: A few [unusual monsters not added](https://github.com/GregHib/void/issues/503)
 - Thieving: [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
-- Hunter: [coming soon.](roadmap)
-- Summoning: familiars, pets and training [added but no specials/combat yet](https://github.com/GregHib/void/issues/894)
+- Hunter: [Started](https://github.com/GregHib/void/issues/750)
 - Dungeoneering: started but not yet playable
 - Construction: not started
 - Magic: [non-combat lunar spells not added yet](https://github.com/GregHib/void/issues/912)
@@ -40,6 +39,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Tears of Guthix
 - Priest in Peril
 - Nature Spirit
+- Zogre Flesh Eaters
 
 ### Mini-quests
 
@@ -72,6 +72,7 @@ On-going list of game content added to keep people aware of what exists and what
 ## Minigames
 - Sorceress' Garden
 - TzHaar Fight Caves
+- Clan Wars (with bots)
 
 ## Distractions & Diversions
 - Shooting Star
