@@ -9,7 +9,6 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 ## Coming Up (In no particular order)
 
 - Ancient Effigies
-- Ernest the chicken quest
 - Dwarf multi-cannon
 - Cannon dwarves
 
@@ -21,6 +20,12 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - More Quests
 
 ## Recently Completed
+- Summoning [#894](https://github.com/GregHib/void/issues/894)
+- Zogre Flesh Eaters [#1009](https://github.com/GregHib/void/pull/1009)
+- Photo Booth [#1030](github.com/GregHib/void/pull/1030)
+- The Blood Pact [#1016](https://github.com/GregHib/void/pull/1016)
+- Priest In Peril & Nature Spirit [#987](https://github.com/GregHib/void/pull/987)
+- Clan Wars [#967](https://github.com/GregHib/void/pull/967)
 - Corporeal Beast [#951](https://github.com/GregHib/void/pull/951)
 - Barrows [#942](https://github.com/GregHib/void/pull/942)
 - Tears of Guthix quest/minigame [#938](https://github.com/GregHib/void/pull/938)
@@ -37,18 +42,3 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - Wise Old Man tasks [#901](https://github.com/GregHib/void/pull/901)
 - Improved AI Bots [#889](https://github.com/GregHib/void/pull/889)
 - Stronghold of Player Safety [#884](https://github.com/GregHib/void/pull/884)
-- Fremennik Slayer Dungeon [#851](https://github.com/GregHib/void/pull/851)
-- Fight caves [#832](https://github.com/GregHib/void/pull/832)
-- Chaos Elemental [#828](https://github.com/GregHib/void/pull/828)
-- Accurate combat mechanics [#826](https://github.com/GregHib/void/pull/826)
-- Combat config improvements [#825](https://github.com/GregHib/void/pull/825)
-- Magic Carpet rides [#820](https://github.com/GregHib/void/pull/820)
-- Wiki improvements
-- Farming [#814](https://github.com/GregHib/void/issues/814)
-- Full content script rewrite [#751](https://github.com/GregHib/void/issues/751)
-- Ring of life & Phoenix necklaces [#781](https://github.com/GregHib/void/pull/781)
-- Plague City Quest [#778](https://github.com/GregHib/void/pull/778)
-- Audit logs [#775](https://github.com/GregHib/void/pull/775)
-- Penguin Hide & Seek [#765](https://github.com/GregHib/void/pull/765)
-- Dagannoth Kings [#764](https://github.com/GregHib/void/pull/764)
-- Sorceress' Garden [#763](https://github.com/GregHib/void/pull/763)
