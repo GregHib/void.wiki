@@ -10,6 +10,7 @@ Reference links to evidence of exact wording.
 * RS3 OSRS Item, NPC, Object databases https://chisel.weirdgloop.org/gazproj/
 * https://mejrs.github.io/osrs?npcid=5945
 * https://mejrs.github.io/?npcid=2890
+* https://gameval.z-kris.com/
 
 # Game message
 | Message | Link |
