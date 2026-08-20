@@ -19,7 +19,7 @@ On-going list of game content added to keep people aware of what exists and what
 ## Quests
 <img width="240" height="482" alt="quests-progress" src="https://github.com/user-attachments/assets/c9b25c6a-ea06-4893-9645-1d64f32fffda" />
 
-(18 total + 3 mini-quests)
+(19 total + 3 mini-quests)
 ### Free-to-play
 - Cook's Assistant
 - Demon Slayer
@@ -41,6 +41,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Nature Spirit
 - Zogre Flesh Eaters
 - Ghosts ahoy
+- Jungle Potion
 
 ### Mini-quests
 
