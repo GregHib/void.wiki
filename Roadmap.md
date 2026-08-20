@@ -20,6 +20,10 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - More Quests
 
 ## Recently Completed
+- Jungle Potion Quest [#1173](https://github.com/GregHib/void/pull/1173)
+- Ghosts Ahoy Quest [#1171](https://github.com/GregHib/void/pull/1171)
+- Mage arena [#1108](https://github.com/GregHib/void/pull/1108)
+- Random events [#1064](https://github.com/GregHib/void/pull/1064)
 - Summoning [#894](https://github.com/GregHib/void/issues/894)
 - Zogre Flesh Eaters [#1009](https://github.com/GregHib/void/pull/1009)
 - Photo Booth [#1030](github.com/GregHib/void/pull/1030)
@@ -38,7 +42,3 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - Kalphite Queen [#919](https://github.com/GregHib/void/pull/919)
 - Non-combat modern spells [#917](https://github.com/GregHib/void/pull/917)
 - All slayer masters [#907](https://github.com/GregHib/void/issues/907)
-- Imp Catcher quest [#903](https://github.com/GregHib/void/pull/903)
-- Wise Old Man tasks [#901](https://github.com/GregHib/void/pull/901)
-- Improved AI Bots [#889](https://github.com/GregHib/void/pull/889)
-- Stronghold of Player Safety [#884](https://github.com/GregHib/void/pull/884)
