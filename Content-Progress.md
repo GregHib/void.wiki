@@ -13,6 +13,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Construction: not started
 - Cooking: No ale brewing
 - Fishing: No barbarian fishing
+- Summoning: [No loneliness](https://github.com/GregHib/void/issues/894)
 
 
 ## Quests
