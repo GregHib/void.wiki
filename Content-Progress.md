@@ -81,6 +81,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Shooting Star
 - Penguin Hide & Seek
 - Tears of Guthix
+- Effigies
 
 ## Dungeons
 - Lumbridge swamp dungeon
