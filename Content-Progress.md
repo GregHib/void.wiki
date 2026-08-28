@@ -4,16 +4,16 @@ On-going list of game content added to keep people aware of what exists and what
 
 <img width="240" height="333" alt="skill-progress" src="https://github.com/user-attachments/assets/308446da-cb9f-4aa0-ae9e-8a40c8979fa8" />
 
-- Agility: A few [uncommon courses not added](https://github.com/GregHib/void/issues/484), [shortcuts only up to level 40](https://github.com/GregHib/void/pull/639)
-- Farming: [missing calquat/mushroom patches and some disease chances](https://github.com/GregHib/void/issues/749)
-- Slayer: A few [unusual monsters not added](https://github.com/GregHib/void/issues/503)
-- Thieving: [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
-- Hunter: [Started](https://github.com/GregHib/void/issues/750)
-- Dungeoneering: started but not yet playable
-- Construction: not started
-- Cooking: No ale brewing
-- Fishing: No barbarian fishing
-- Summoning: [No loneliness](https://github.com/GregHib/void/issues/894)
+- Agility 95% - A few [uncommon courses not added](https://github.com/GregHib/void/issues/484), [shortcuts only up to level 40](https://github.com/GregHib/void/pull/639)
+- Farming 95% - [missing calquat/mushroom patches and some disease chances](https://github.com/GregHib/void/issues/749)
+- Slayer 95% - A few [unusual monsters not added](https://github.com/GregHib/void/issues/503)
+- Thieving 90% - [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
+- Hunter 25% - [Started](https://github.com/GregHib/void/issues/750)
+- Dungeoneering 5% - started but not yet playable
+- Construction 0% - not started
+- Cooking 98% - No ale brewing
+- Fishing 95% - No barbarian fishing
+- Summoning 95% - [No loneliness](https://github.com/GregHib/void/issues/894)
 
 
 ## Quests
