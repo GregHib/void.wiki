@@ -3,13 +3,11 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 ## In Progress
 
 - [Hunter](https://github.com/GregHib/void/issues/750)
-- Dungeoneering
+- [Dungeoneering](https://github.com/GregHib/void/issues/1208)
 - Evil Tree
 
 ## Coming Up (In no particular order)
 
-- Ancient Effigies
-- Dwarf multi-cannon
 - Cannon dwarves
 
 ## Not happening for a while
@@ -20,6 +18,12 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - More Quests
 
 ## Recently Completed
+- [Ancient Effigies](https://github.com/GregHib/void/pull/1221)
+- [Varrock museum](https://github.com/GregHib/void/pull/1211)
+- [Playable dungeoneering frozen floors](https://github.com/GregHib/void/pull/1206)
+- [Dwarf multi-cannon](https://github.com/GregHib/void/pull/1201)
+- [The Golem Quest](https://github.com/GregHib/void/pull/1195)
+- [Create of Fenkenstrain quest](https://github.com/GregHib/void/pull/1187)
 - Jungle Potion Quest [#1173](https://github.com/GregHib/void/pull/1173)
 - Ghosts Ahoy Quest [#1171](https://github.com/GregHib/void/pull/1171)
 - Mage arena [#1108](https://github.com/GregHib/void/pull/1108)
