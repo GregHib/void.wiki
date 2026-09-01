@@ -18,6 +18,7 @@ General long term direction, see [project](https://github.com/users/GregHib/proj
 - More Quests
 
 ## Recently Completed
+- [Hand in the Sand quest](https://github.com/GregHib/void/pull/1219)
 - [Ancient Effigies](https://github.com/GregHib/void/pull/1221)
 - [Varrock museum](https://github.com/GregHib/void/pull/1211)
 - [Playable dungeoneering frozen floors](https://github.com/GregHib/void/pull/1206)
