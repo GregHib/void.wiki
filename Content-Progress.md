@@ -8,7 +8,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Farming 95% - [missing calquat/mushroom patches and some disease chances](https://github.com/GregHib/void/issues/749)
 - Slayer 95% - A few [unusual monsters not added](https://github.com/GregHib/void/issues/503)
 - Thieving 90% - [Missing black-jacking a few other small bits](https://github.com/GregHib/void/issues/485#issuecomment-3323593516)
-- Hunter 25% - [Started](https://github.com/GregHib/void/issues/750)
+- Hunter 75% - [Most normal methods added](https://github.com/GregHib/void/issues/750)
 - Dungeoneering 5% - [only frozen floor playable](https://github.com/GregHib/void/pull/1206)
 - Construction 0% - not started
 - Cooking 98% - No ale brewing
@@ -86,6 +86,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Penguin Hide & Seek
 - Tears of Guthix
 - Effigies
+- Evil Tree
 
 ## Dungeons
 - Lumbridge swamp dungeon
