@@ -80,6 +80,7 @@ On-going list of game content added to keep people aware of what exists and what
 - Sorceress' Garden
 - TzHaar Fight Caves
 - Clan Wars (with bots)
+- Vinesweeper
 
 ## Distractions & Diversions
 - Shooting Star
